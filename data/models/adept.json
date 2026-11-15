@@ -1,0 +1,46 @@
+{
+  "name": "Adept",
+  "models": [
+    {
+      "id": "fuyu-8b",
+      "displayName": "Fuyu 8B",
+      "family": "Fuyu",
+      "releaseDate": "2023-10-17",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "多模态视觉语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "adept-act-1",
+      "displayName": "Adept ACT-1",
+      "family": "ACT",
+      "releaseDate": "2022-09-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图形界面操作模型。"
+    }
+  ]
+}

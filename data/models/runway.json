@@ -1,0 +1,294 @@
+{
+  "name": "Runway",
+  "models": [
+    {
+      "id": "runway-gen-1",
+      "displayName": "Gen-1",
+      "family": "Gen",
+      "releaseDate": "2023-02-06",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "视频到视频生成模型，支持风格化与结构保持。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "runway-gen-2",
+      "displayName": "Gen-2",
+      "family": "Gen",
+      "releaseDate": "2023-03-20",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文生视频与图生视频模型，支持多种运动控制。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "runway-gen-3-alpha",
+      "displayName": "Gen-3 Alpha",
+      "family": "Gen-3",
+      "releaseDate": "2024-06-17",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "新一代视频生成模型，提升动作一致性与画面质感。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "runway-gen-3-alpha-turbo",
+      "displayName": "Gen-3 Alpha Turbo",
+      "family": "Gen-3",
+      "releaseDate": "2024-07-29",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Gen-3 Alpha 的加速版本，面向快速迭代。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "runway-gen-4",
+      "displayName": "Gen-4",
+      "family": "Gen-4",
+      "releaseDate": "2025-03-31",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "视频生成模型，强化角色与场景跨镜头一致性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "runway-gen-4-turbo",
+      "displayName": "Gen-4 Turbo",
+      "family": "Gen-4",
+      "releaseDate": "2025-04-07",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Gen-4 的快速版本，降低生成延迟。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "runway-gen-4-image",
+      "displayName": "Gen-4 Image",
+      "family": "Gen-4",
+      "releaseDate": "2025-04-03",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "图像生成模型，支持参考图引导的角色与风格一致性。"
+    },
+    {
+      "id": "runway-gen-4.5",
+      "displayName": "Gen-4.5",
+      "family": "Gen-4.5",
+      "releaseDate": "2025-12-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "视频生成模型，提升物理运动与镜头语言表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "runway-act-one",
+      "displayName": "Act-One",
+      "family": "Act",
+      "releaseDate": "2024-10-22",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "通过表演视频驱动角色表情与口型的生成模型。"
+    },
+    {
+      "id": "runway-act-two",
+      "displayName": "Act-Two",
+      "family": "Act",
+      "releaseDate": "2025-07-24",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "表演迁移模型，支持更广的镜头与动作范围。"
+    },
+    {
+      "id": "runway-aleph",
+      "displayName": "Aleph",
+      "family": "Aleph",
+      "releaseDate": "2025-07-24",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "视频编辑模型，支持按提示词修改已有视频内容。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "runway-frames",
+      "displayName": "Frames",
+      "family": "Frames",
+      "releaseDate": "2025-01-30",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "图像生成模型，面向风格一致的分镜与参考帧创作。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

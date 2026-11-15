@@ -1,0 +1,1184 @@
+{
+  "name": "Microsoft",
+  "models": [
+    {
+      "id": "dialogpt",
+      "displayName": "DialoGPT",
+      "family": "DialoGPT",
+      "releaseDate": "2019-11-05",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "345M",
+      "description": "面向多轮对话的预训练模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "dialogpt-small",
+      "displayName": "DialoGPT Small",
+      "family": "DialoGPT",
+      "releaseDate": "2019-11-05",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "117M",
+      "description": "对话生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "dialogpt-medium",
+      "displayName": "DialoGPT Medium",
+      "family": "DialoGPT",
+      "releaseDate": "2019-11-05",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "345M",
+      "description": "对话生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "dialogpt-large",
+      "displayName": "DialoGPT Large",
+      "family": "DialoGPT",
+      "releaseDate": "2019-11-05",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "762M",
+      "description": "对话生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "turing-nlg",
+      "displayName": "Turing-NLG",
+      "family": "Turing",
+      "releaseDate": "2020-02-13",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "17B",
+      "description": "大规模自然语言生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "kosmos-1",
+      "displayName": "Kosmos-1",
+      "family": "Kosmos",
+      "releaseDate": "2023-02-27",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "多模态语言理解模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "kosmos-2",
+      "displayName": "Kosmos-2",
+      "family": "Kosmos",
+      "releaseDate": "2023-06-19",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "支持图像指代理解的多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "phi-1",
+      "displayName": "Phi-1",
+      "family": "Phi",
+      "releaseDate": "2023-06-20",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "面向代码生成的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "phi-1.5",
+      "displayName": "Phi-1.5",
+      "family": "Phi",
+      "releaseDate": "2023-09-11",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "面向常识推理的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "orca-2-7b",
+      "displayName": "Orca 2 7B",
+      "family": "Orca",
+      "releaseDate": "2023-11-15",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "推理增强的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "orca-2-13b",
+      "displayName": "Orca 2 13B",
+      "family": "Orca",
+      "releaseDate": "2023-11-15",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "推理增强的中等规模模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "phi-2",
+      "displayName": "Phi-2",
+      "family": "Phi",
+      "releaseDate": "2023-12-12",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.7B",
+      "description": "小型语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "kosmos-2.5",
+      "displayName": "Kosmos-2.5",
+      "family": "Kosmos",
+      "releaseDate": "2024-02-06",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "面向文档与图表的多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "orca-math-7b",
+      "displayName": "Orca-Math 7B",
+      "family": "Orca",
+      "releaseDate": "2024-02-26",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "面向数学推理的模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "wizardlm-2-8x22b",
+      "displayName": "WizardLM-2 8x22B",
+      "family": "WizardLM-2",
+      "releaseDate": "2024-04-15",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "141B",
+      "description": "混合专家指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "wizardlm-2-70b",
+      "displayName": "WizardLM-2 70B",
+      "family": "WizardLM-2",
+      "releaseDate": "2024-04-15",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "大规模指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "wizardlm-2-7b",
+      "displayName": "WizardLM-2 7B",
+      "family": "WizardLM-2",
+      "releaseDate": "2024-04-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "轻量指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3-mini-4k-instruct",
+      "displayName": "Phi-3 Mini 4K Instruct",
+      "family": "Phi-3",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.8B",
+      "description": "轻量指令跟随模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3-mini-128k-instruct",
+      "displayName": "Phi-3 Mini 128K Instruct",
+      "family": "Phi-3",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.8B",
+      "description": "长上下文轻量指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3-small-8k-instruct",
+      "displayName": "Phi-3 Small 8K Instruct",
+      "family": "Phi-3",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "中等规模指令跟随模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3-small-128k-instruct",
+      "displayName": "Phi-3 Small 128K Instruct",
+      "family": "Phi-3",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "长上下文中等规模模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3-medium-4k-instruct",
+      "displayName": "Phi-3 Medium 4K Instruct",
+      "family": "Phi-3",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "较大规模指令跟随模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3-medium-128k-instruct",
+      "displayName": "Phi-3 Medium 128K Instruct",
+      "family": "Phi-3",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "长上下文较大规模模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3-vision-128k-instruct",
+      "displayName": "Phi-3 Vision 128K Instruct",
+      "family": "Phi-3",
+      "releaseDate": "2024-05-21",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "4.2B",
+      "description": "支持图像理解的多模态模型。"
+    },
+    {
+      "id": "florence-2",
+      "displayName": "Florence-2",
+      "family": "Florence",
+      "releaseDate": "2024-06-11",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "0.23B / 0.77B",
+      "description": "统一视觉基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3.5-mini-instruct",
+      "displayName": "Phi-3.5 Mini Instruct",
+      "family": "Phi-3.5",
+      "releaseDate": "2024-08-20",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.8B",
+      "description": "多语言轻量指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3.5-moe-instruct",
+      "displayName": "Phi-3.5 MoE Instruct",
+      "family": "Phi-3.5",
+      "releaseDate": "2024-08-20",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "41.9B total / 6.6B active",
+      "description": "混合专家指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-3.5-vision-instruct",
+      "displayName": "Phi-3.5 Vision Instruct",
+      "family": "Phi-3.5",
+      "releaseDate": "2024-08-20",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "4.2B",
+      "description": "多模态指令模型。"
+    },
+    {
+      "id": "phi-4",
+      "displayName": "Phi-4",
+      "family": "Phi-4",
+      "releaseDate": "2024-12-12",
+      "contextWindow": 16384,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "推理增强的小型语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "magma-8b",
+      "displayName": "Magma 8B",
+      "family": "Magma",
+      "releaseDate": "2025-02-25",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "面向多模态智能体的基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-4-mini-instruct",
+      "displayName": "Phi-4 Mini Instruct",
+      "family": "Phi-4",
+      "releaseDate": "2025-02-26",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.8B",
+      "description": "长上下文轻量指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-4-multimodal-instruct",
+      "displayName": "Phi-4 Multimodal Instruct",
+      "family": "Phi-4",
+      "releaseDate": "2025-02-26",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "5.6B",
+      "description": "文本、视觉与语音多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "bitnet-b1.58-2b-4t",
+      "displayName": "BitNet b1.58 2B4T",
+      "family": "BitNet",
+      "releaseDate": "2025-04-15",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "三值量化原生训练模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-4-reasoning",
+      "displayName": "Phi-4 Reasoning",
+      "family": "Phi-4",
+      "releaseDate": "2025-04-30",
+      "contextWindow": 32768,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "带显式推理链的模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-4-reasoning-plus",
+      "displayName": "Phi-4 Reasoning Plus",
+      "family": "Phi-4",
+      "releaseDate": "2025-04-30",
+      "contextWindow": 32768,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "推理强度更高的模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-4-mini-reasoning",
+      "displayName": "Phi-4 Mini Reasoning",
+      "family": "Phi-4",
+      "releaseDate": "2025-04-30",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.8B",
+      "description": "轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mai-1-preview",
+      "displayName": "MAI-1 Preview",
+      "family": "MAI",
+      "releaseDate": "2025-05-19",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向复杂任务的旗舰预览模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "phi-4-mini-flash-reasoning",
+      "displayName": "Phi-4 Mini Flash Reasoning",
+      "family": "Phi-4",
+      "releaseDate": "2025-07-30",
+      "contextWindow": 32768,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.8B",
+      "description": "低延迟轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mai-voice-1",
+      "displayName": "MAI-Voice-1",
+      "family": "MAI",
+      "releaseDate": "2025-08-28",
+      "contextWindow": 8000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text"
+      ],
+      "description": "语音合成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mai-image-1",
+      "displayName": "MAI-Image-1",
+      "family": "MAI",
+      "releaseDate": "2025-10-13",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "文本生成图像模型。"
+    },
+    {
+      "id": "fara-7b",
+      "displayName": "Fara 7B",
+      "family": "Fara",
+      "releaseDate": "2025-11-05",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "可操作计算机界面的智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mai-image-1.5",
+      "displayName": "MAI-Image-1.5",
+      "family": "MAI",
+      "releaseDate": "2025-11-19",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "图像生成与编辑模型。"
+    },
+    {
+      "id": "phi-4-reasoning-vision-15b",
+      "displayName": "Phi-4 Reasoning Vision 15B",
+      "family": "Phi-4",
+      "releaseDate": "2026-03-04",
+      "contextWindow": 32768,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "15B",
+      "description": "视觉推理多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

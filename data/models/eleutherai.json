@@ -1,0 +1,265 @@
+{
+  "name": "EleutherAI",
+  "models": [
+    {
+      "id": "gpt-neo-125m",
+      "displayName": "GPT-Neo 125M",
+      "family": "GPT-Neo",
+      "releaseDate": "2021-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "125M",
+      "description": "开源自回归模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-neo-1.3b",
+      "displayName": "GPT-Neo 1.3B",
+      "family": "GPT-Neo",
+      "releaseDate": "2021-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "开源自回归模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-neo-2.7b",
+      "displayName": "GPT-Neo 2.7B",
+      "family": "GPT-Neo",
+      "releaseDate": "2021-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.7B",
+      "description": "开源自回归模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-j-6b",
+      "displayName": "GPT-J 6B",
+      "family": "GPT-J",
+      "releaseDate": "2021-06-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源自回归模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-neox-20b",
+      "displayName": "GPT-NeoX 20B",
+      "family": "GPT-NeoX",
+      "releaseDate": "2022-02-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "20B",
+      "description": "开源自回归模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "pythia-70m",
+      "displayName": "Pythia 70M",
+      "family": "Pythia",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70M",
+      "description": "开源可解释性模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "pythia-1b",
+      "displayName": "Pythia 1B",
+      "family": "Pythia",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B",
+      "description": "开源可解释性模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "pythia-6.9b",
+      "displayName": "Pythia 6.9B",
+      "family": "Pythia",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.9B",
+      "description": "开源可解释性模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llemma-7b",
+      "displayName": "Llemma 7B",
+      "family": "Llemma",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "数学推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llemma-34b",
+      "displayName": "Llemma 34B",
+      "family": "Llemma",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "数学推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

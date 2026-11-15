@@ -1,0 +1,35 @@
+{
+  "name": "LG AI Research",
+  "models": [
+    {
+      "id": "k-exaone-2.5",
+      "displayName": "K-EXAONE 2.5",
+      "family": "EXAONE",
+      "releaseDate": "2026-11-09",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

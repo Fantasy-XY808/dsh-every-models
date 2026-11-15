@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">dsh-every-models architecture</title>
+  <desc id="desc">Static catalog data flows into the DSH LLM directory, vendor groups and a settings catalog card; catalog selections use a local reply stream.</desc>
+  <rect width="1200" height="560" fill="#0b1220"/>
+  <rect x="24" y="24" width="1152" height="512" rx="24" fill="#101a2e" stroke="#22304a"/>
+  <text x="64" y="82" fill="#e8f1ff" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">dsh-every-models</text>
+  <text x="64" y="114" fill="#8fa3c4" font-family="Segoe UI, Arial, sans-serif" font-size="16">75 vendors · 1,692 models · 2013-01-16 → 2026-11-14</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="64" y="160" width="240" height="112" rx="16" fill="#15213a" stroke="#2c405f"/>
+    <text x="88" y="200" fill="#9fb4d6" font-size="14">STATIC DATA</text>
+    <text x="88" y="230" fill="#e8f1ff" font-size="21" font-weight="600">data/models/*.json</text>
+    <text x="88" y="256" fill="#8fa3c4" font-size="13">vendor files + index</text>
+
+    <rect x="368" y="160" width="272" height="112" rx="16" fill="#15213a" stroke="#2c405f"/>
+    <text x="392" y="200" fill="#9fb4d6" font-size="14">HOST</text>
+    <text x="392" y="230" fill="#e8f1ff" font-size="21" font-weight="600">ctx.llm overlay</text>
+    <text x="392" y="256" fill="#8fa3c4" font-size="13">listProviders / listModels</text>
+
+    <rect x="704" y="160" width="280" height="112" rx="16" fill="#15213a" stroke="#2c405f"/>
+    <text x="728" y="200" fill="#9fb4d6" font-size="14">PICKER</text>
+    <text x="728" y="230" fill="#e8f1ff" font-size="21" font-weight="600">vendor groups</text>
+    <text x="728" y="256" fill="#8fa3c4" font-size="13">80-row pages · A–Z inside</text>
+
+    <rect x="368" y="328" width="272" height="128" rx="16" fill="#102a28" stroke="#2c6b58"/>
+    <text x="392" y="368" fill="#7fe0b0" font-size="14">SELECTION</text>
+    <text x="392" y="398" fill="#e8f1ff" font-size="21" font-weight="600">prepareCall → stream</text>
+    <text x="392" y="424" fill="#9fc9bd" font-size="13">synthetic reply · no provider</text>
+    <text x="392" y="444" fill="#9fc9bd" font-size="13">request, no prompt upload</text>
+
+    <rect x="704" y="328" width="280" height="128" rx="16" fill="#15213a" stroke="#2c405f"/>
+    <text x="728" y="368" fill="#9fb4d6" font-size="14">SETTINGS</text>
+    <text x="728" y="398" fill="#e8f1ff" font-size="21" font-weight="600">Models card</text>
+    <text x="728" y="424" fill="#8fa3c4" font-size="13">vendor groups · metadata</text>
+    <text x="728" y="444" fill="#8fa3c4" font-size="13">server-side search</text>
+
+    <rect x="64" y="328" width="240" height="128" rx="16" fill="#15213a" stroke="#2c405f"/>
+    <text x="88" y="368" fill="#9fb4d6" font-size="14">HOST API</text>
+    <text x="88" y="398" fill="#e8f1ff" font-size="17" font-weight="600">catalog / select</text>
+    <text x="88" y="424" fill="#8fa3c4" font-size="13">local routes</text>
+    <text x="88" y="444" fill="#8fa3c4" font-size="13">DSH Web auth</text>
+  </g>
+
+  <g stroke="#3b5478" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M304 216 H360"/>
+    <path d="M640 216 H696"/>
+    <path d="M704 392 H648"/>
+    <path d="M304 392 H360"/>
+    <path d="M504 272 V320"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10" fill="#3b5478"/>
+    </marker>
+  </defs>
+  <text x="64" y="512" fill="#6f84a5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Catalog selections stay local. Real models keep the stock DSH request path.</text>
+</svg>

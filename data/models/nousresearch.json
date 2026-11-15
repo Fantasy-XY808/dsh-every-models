@@ -1,0 +1,289 @@
+{
+  "name": "Nous Research",
+  "models": [
+    {
+      "id": "hermes-7b",
+      "displayName": "Hermes 7B",
+      "family": "Hermes",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "hermes-13b",
+      "displayName": "Hermes 13B",
+      "family": "Hermes",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "nous-capybara",
+      "displayName": "Nous Capybara",
+      "family": "Capybara",
+      "releaseDate": "2023-09-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "openhermes-2.5-mistral-7b",
+      "displayName": "OpenHermes 2.5 Mistral 7B",
+      "family": "OpenHermes",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "nous-hermes-2-mixtral-8x7b",
+      "displayName": "Nous Hermes 2 Mixtral",
+      "family": "Nous Hermes",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8x7B",
+      "description": "开源混合专家指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "nous-hermes-2-yi-34b",
+      "displayName": "Nous Hermes 2 Yi 34B",
+      "family": "Nous Hermes",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hermes-3-llama-3.1-8b",
+      "displayName": "Hermes 3 Llama 3.1 8B",
+      "family": "Hermes 3",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hermes-3-llama-3.1-70b",
+      "displayName": "Hermes 3 Llama 3.1 70B",
+      "family": "Hermes 3",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deephermes-3-8b",
+      "displayName": "DeepHermes 3 8B",
+      "family": "DeepHermes",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "开源推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "arete-27b",
+      "displayName": "Arete 27B",
+      "family": "Arete",
+      "releaseDate": "2026-11-08",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "27B",
+      "description": "开源政治中立模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

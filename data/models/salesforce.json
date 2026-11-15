@@ -1,0 +1,242 @@
+{
+  "name": "Salesforce",
+  "models": [
+    {
+      "id": "lavis",
+      "displayName": "LAVIS",
+      "family": "LAVIS",
+      "releaseDate": "2022-01-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视觉语言工具箱。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegen-350m",
+      "displayName": "CodeGen 350M",
+      "family": "CodeGen",
+      "releaseDate": "2022-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "350M",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegen-2b",
+      "displayName": "CodeGen 2B",
+      "family": "CodeGen",
+      "releaseDate": "2022-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegen-6b",
+      "displayName": "CodeGen 6B",
+      "family": "CodeGen",
+      "releaseDate": "2022-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegen-16b",
+      "displayName": "CodeGen 16B",
+      "family": "CodeGen",
+      "releaseDate": "2022-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "blip-2",
+      "displayName": "BLIP-2",
+      "family": "BLIP",
+      "releaseDate": "2023-01-30",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "12B",
+      "description": "视觉语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "instructblip",
+      "displayName": "InstructBLIP",
+      "family": "InstructBLIP",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "13B",
+      "description": "视觉指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "xgen-7b",
+      "displayName": "XGen 7B",
+      "family": "XGen",
+      "releaseDate": "2023-07-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "xgen-7b-8k",
+      "displayName": "XGen 7B 8K",
+      "family": "XGen",
+      "releaseDate": "2023-07-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

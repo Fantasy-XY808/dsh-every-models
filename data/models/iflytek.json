@@ -1,0 +1,438 @@
+{
+  "name": "iFlytek",
+  "models": [
+    {
+      "id": "spark-1.0",
+      "displayName": "Spark 1.0",
+      "family": "Spark",
+      "releaseDate": "2023-05-06",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "讯飞星火认知大模型首个版本，面向文本生成与中文问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "spark-2.0",
+      "displayName": "Spark 2.0",
+      "family": "Spark",
+      "releaseDate": "2023-08-15",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "第二代星火模型，增强代码生成与多轮对话能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "spark-lite",
+      "displayName": "Spark Lite",
+      "family": "Spark",
+      "releaseDate": "2023-09-05",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火轻量版本，面向低时延通用问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "spark-desk",
+      "displayName": "Spark Desk",
+      "family": "Spark",
+      "releaseDate": "2023-09-05",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火桌面端助手模型，面向文档处理与日常问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "spark-3.0",
+      "displayName": "Spark 3.0",
+      "family": "Spark",
+      "releaseDate": "2023-10-24",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "第三代星火模型，支持长文本理解与逻辑推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "spark-pro",
+      "displayName": "Spark Pro",
+      "family": "Spark",
+      "releaseDate": "2023-10-24",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火专业版本，面向企业级文本处理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "spark-3.5",
+      "displayName": "Spark 3.5",
+      "family": "Spark",
+      "releaseDate": "2024-01-30",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火3.5版本，提升指令跟随与知识问答表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "spark-max",
+      "displayName": "Spark Max",
+      "family": "Spark",
+      "releaseDate": "2024-01-30",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火增强版本，面向复杂指令与多领域问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "spark-max-32k",
+      "displayName": "Spark Max 32K",
+      "family": "Spark Max",
+      "releaseDate": "2024-01-30",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火Max长上下文版本，支持32K输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "spark-4.0",
+      "displayName": "Spark 4.0",
+      "family": "Spark",
+      "releaseDate": "2024-06-27",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火4.0版本，面向通用文本、逻辑与多语言任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "spark-4.0-turbo",
+      "displayName": "Spark 4.0 Turbo",
+      "family": "Spark 4.0",
+      "releaseDate": "2024-10-24",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火4.0加速版本，面向高并发在线服务场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "spark-4.0-ultra",
+      "displayName": "Spark 4.0 Ultra",
+      "family": "Spark 4.0",
+      "releaseDate": "2025-01-15",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火4.0高阶版本，支持长上下文与复杂文本任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "ultra"
+      }
+    },
+    {
+      "id": "spark-x1",
+      "displayName": "Spark X1",
+      "family": "Spark X1",
+      "releaseDate": "2025-01-15",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "深度推理模型，面向数学、代码与逻辑推理任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "spark-x1.5",
+      "displayName": "Spark X1.5",
+      "family": "Spark X1",
+      "releaseDate": "2025-11-06",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "293B total / 30B active",
+      "description": "基于全国产算力的深度推理模型，采用MoE架构。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "spark-audio-1.0",
+      "displayName": "SparkAudio 1.0",
+      "family": "SparkAudio",
+      "releaseDate": "2025-11-06",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "星火语音基座模型，面向语音识别与语音交互。"
+    }
+  ]
+}

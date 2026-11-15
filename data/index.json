@@ -1,0 +1,454 @@
+{
+  "providers": [
+    {
+      "slug": "01ai",
+      "name": "01.AI",
+      "file": "models/01ai.json",
+      "count": 24
+    },
+    {
+      "slug": "adept",
+      "name": "Adept",
+      "file": "models/adept.json",
+      "count": 2
+    },
+    {
+      "slug": "ai2",
+      "name": "AI2",
+      "file": "models/ai2.json",
+      "count": 33
+    },
+    {
+      "slug": "ai21",
+      "name": "AI21 Labs",
+      "file": "models/ai21.json",
+      "count": 30
+    },
+    {
+      "slug": "alibaba",
+      "name": "Alibaba Cloud",
+      "file": "models/alibaba.json",
+      "count": 143
+    },
+    {
+      "slug": "amazon",
+      "name": "Amazon",
+      "file": "models/amazon.json",
+      "count": 23
+    },
+    {
+      "slug": "anthropic",
+      "name": "Anthropic",
+      "file": "models/anthropic.json",
+      "count": 44
+    },
+    {
+      "slug": "apple",
+      "name": "Apple",
+      "file": "models/apple.json",
+      "count": 18
+    },
+    {
+      "slug": "baai",
+      "name": "BAAI",
+      "file": "models/baai.json",
+      "count": 14
+    },
+    {
+      "slug": "baichuan",
+      "name": "Baichuan AI",
+      "file": "models/baichuan.json",
+      "count": 24
+    },
+    {
+      "slug": "baidu",
+      "name": "Baidu",
+      "file": "models/baidu.json",
+      "count": 38
+    },
+    {
+      "slug": "bigscience",
+      "name": "BigScience",
+      "file": "models/bigscience.json",
+      "count": 8
+    },
+    {
+      "slug": "blackforestlabs",
+      "name": "Black Forest Labs",
+      "file": "models/blackforestlabs.json",
+      "count": 21
+    },
+    {
+      "slug": "bytedance",
+      "name": "ByteDance",
+      "file": "models/bytedance.json",
+      "count": 36
+    },
+    {
+      "slug": "cerebras",
+      "name": "Cerebras",
+      "file": "models/cerebras.json",
+      "count": 7
+    },
+    {
+      "slug": "codegen",
+      "name": "CodeGen",
+      "file": "models/codegen.json",
+      "count": 5
+    },
+    {
+      "slug": "cohere",
+      "name": "Cohere",
+      "file": "models/cohere.json",
+      "count": 54
+    },
+    {
+      "slug": "databricks",
+      "name": "Databricks",
+      "file": "models/databricks.json",
+      "count": 6
+    },
+    {
+      "slug": "deepmind",
+      "name": "Google DeepMind",
+      "file": "models/deepmind.json",
+      "count": 19
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "file": "models/deepseek.json",
+      "count": 67
+    },
+    {
+      "slug": "dharma-ai",
+      "name": "Dharma AI",
+      "file": "models/dharma-ai.json",
+      "count": 1
+    },
+    {
+      "slug": "eleutherai",
+      "name": "EleutherAI",
+      "file": "models/eleutherai.json",
+      "count": 10
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "file": "models/elevenlabs.json",
+      "count": 15
+    },
+    {
+      "slug": "google",
+      "name": "Google",
+      "file": "models/google.json",
+      "count": 133
+    },
+    {
+      "slug": "ibm",
+      "name": "IBM",
+      "file": "models/ibm.json",
+      "count": 28
+    },
+    {
+      "slug": "ideogram",
+      "name": "Ideogram",
+      "file": "models/ideogram.json",
+      "count": 8
+    },
+    {
+      "slug": "iflytek",
+      "name": "iFlytek",
+      "file": "models/iflytek.json",
+      "count": 15
+    },
+    {
+      "slug": "inflection",
+      "name": "Inflection AI",
+      "file": "models/inflection.json",
+      "count": 6
+    },
+    {
+      "slug": "jina",
+      "name": "Jina AI",
+      "file": "models/jina.json",
+      "count": 12
+    },
+    {
+      "slug": "koala",
+      "name": "Koala",
+      "file": "models/koala.json",
+      "count": 2
+    },
+    {
+      "slug": "lg-ai",
+      "name": "LG AI Research",
+      "file": "models/lg-ai.json",
+      "count": 1
+    },
+    {
+      "slug": "liquid",
+      "name": "Liquid AI",
+      "file": "models/liquid.json",
+      "count": 4
+    },
+    {
+      "slug": "lmsys",
+      "name": "LMSYS",
+      "file": "models/lmsys.json",
+      "count": 6
+    },
+    {
+      "slug": "luma",
+      "name": "Luma AI",
+      "file": "models/luma.json",
+      "count": 7
+    },
+    {
+      "slug": "mbzuai",
+      "name": "MBZUAI",
+      "file": "models/mbzuai.json",
+      "count": 1
+    },
+    {
+      "slug": "meta",
+      "name": "Meta",
+      "file": "models/meta.json",
+      "count": 127
+    },
+    {
+      "slug": "microsoft",
+      "name": "Microsoft",
+      "file": "models/microsoft.json",
+      "count": 43
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "file": "models/midjourney.json",
+      "count": 15
+    },
+    {
+      "slug": "minimax",
+      "name": "MiniMax",
+      "file": "models/minimax.json",
+      "count": 26
+    },
+    {
+      "slug": "mistral",
+      "name": "Mistral",
+      "file": "models/mistral.json",
+      "count": 60
+    },
+    {
+      "slug": "moonshot",
+      "name": "Moonshot AI",
+      "file": "models/moonshot.json",
+      "count": 32
+    },
+    {
+      "slug": "mosaicml",
+      "name": "MosaicML",
+      "file": "models/mosaicml.json",
+      "count": 5
+    },
+    {
+      "slug": "nace-ai",
+      "name": "Nace AI",
+      "file": "models/nace-ai.json",
+      "count": 1
+    },
+    {
+      "slug": "nomic",
+      "name": "Nomic AI",
+      "file": "models/nomic.json",
+      "count": 6
+    },
+    {
+      "slug": "nousresearch",
+      "name": "Nous Research",
+      "file": "models/nousresearch.json",
+      "count": 10
+    },
+    {
+      "slug": "nvidia",
+      "name": "NVIDIA",
+      "file": "models/nvidia.json",
+      "count": 33
+    },
+    {
+      "slug": "openai",
+      "name": "OpenAI",
+      "file": "models/openai.json",
+      "count": 158
+    },
+    {
+      "slug": "openassistant",
+      "name": "OpenAssistant",
+      "file": "models/openassistant.json",
+      "count": 2
+    },
+    {
+      "slug": "openbmb",
+      "name": "OpenBMB",
+      "file": "models/openbmb.json",
+      "count": 13
+    },
+    {
+      "slug": "openchat",
+      "name": "OpenChat",
+      "file": "models/openchat.json",
+      "count": 4
+    },
+    {
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "file": "models/perplexity.json",
+      "count": 19
+    },
+    {
+      "slug": "physical-intelligence",
+      "name": "Physical Intelligence",
+      "file": "models/physical-intelligence.json",
+      "count": 3
+    },
+    {
+      "slug": "pika",
+      "name": "Pika",
+      "file": "models/pika.json",
+      "count": 10
+    },
+    {
+      "slug": "reka",
+      "name": "Reka",
+      "file": "models/reka.json",
+      "count": 6
+    },
+    {
+      "slug": "replit",
+      "name": "Replit",
+      "file": "models/replit.json",
+      "count": 3
+    },
+    {
+      "slug": "ricursive",
+      "name": "Ricursive Intelligence",
+      "file": "models/ricursive.json",
+      "count": 1
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "file": "models/runway.json",
+      "count": 12
+    },
+    {
+      "slug": "rwkv",
+      "name": "RWKV",
+      "file": "models/rwkv.json",
+      "count": 8
+    },
+    {
+      "slug": "salesforce",
+      "name": "Salesforce",
+      "file": "models/salesforce.json",
+      "count": 9
+    },
+    {
+      "slug": "sensetime",
+      "name": "SenseTime",
+      "file": "models/sensetime.json",
+      "count": 8
+    },
+    {
+      "slug": "shanghai-ai-lab",
+      "name": "Shanghai AI Lab",
+      "file": "models/shanghai-ai-lab.json",
+      "count": 14
+    },
+    {
+      "slug": "shizuku-ai",
+      "name": "Shizuku AI",
+      "file": "models/shizuku-ai.json",
+      "count": 1
+    },
+    {
+      "slug": "stability",
+      "name": "Stability AI",
+      "file": "models/stability.json",
+      "count": 35
+    },
+    {
+      "slug": "stanford",
+      "name": "Stanford",
+      "file": "models/stanford.json",
+      "count": 5
+    },
+    {
+      "slug": "stepfun",
+      "name": "StepFun",
+      "file": "models/stepfun.json",
+      "count": 10
+    },
+    {
+      "slug": "suno",
+      "name": "Suno",
+      "file": "models/suno.json",
+      "count": 10
+    },
+    {
+      "slug": "tencent",
+      "name": "Tencent",
+      "file": "models/tencent.json",
+      "count": 28
+    },
+    {
+      "slug": "tii",
+      "name": "TII",
+      "file": "models/tii.json",
+      "count": 9
+    },
+    {
+      "slug": "together",
+      "name": "Together AI",
+      "file": "models/together.json",
+      "count": 4
+    },
+    {
+      "slug": "uw",
+      "name": "University of Washington",
+      "file": "models/uw.json",
+      "count": 4
+    },
+    {
+      "slug": "voyage",
+      "name": "Voyage AI",
+      "file": "models/voyage.json",
+      "count": 10
+    },
+    {
+      "slug": "wizardlm",
+      "name": "WizardLM",
+      "file": "models/wizardlm.json",
+      "count": 7
+    },
+    {
+      "slug": "world-labs",
+      "name": "World Labs",
+      "file": "models/world-labs.json",
+      "count": 1
+    },
+    {
+      "slug": "xai",
+      "name": "xAI",
+      "file": "models/xai.json",
+      "count": 37
+    },
+    {
+      "slug": "zhipu",
+      "name": "Zhipu AI",
+      "file": "models/zhipu.json",
+      "count": 38
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "name": "OpenChat",
+  "models": [
+    {
+      "id": "openchat-3.5",
+      "displayName": "OpenChat 3.5",
+      "family": "OpenChat",
+      "releaseDate": "2023-11-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "openchat-3.5-0106",
+      "displayName": "OpenChat 3.5 0106",
+      "family": "OpenChat",
+      "releaseDate": "2024-01-06",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openchat-4",
+      "displayName": "OpenChat 4",
+      "family": "OpenChat",
+      "releaseDate": "2024-05-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openchat-5",
+      "displayName": "OpenChat 5",
+      "family": "OpenChat",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

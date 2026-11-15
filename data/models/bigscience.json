@@ -1,0 +1,213 @@
+{
+  "name": "BigScience",
+  "models": [
+    {
+      "id": "t0-3b",
+      "displayName": "T0 3B",
+      "family": "T0",
+      "releaseDate": "2021-10-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "多任务文本到文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "t0-11b",
+      "displayName": "T0 11B",
+      "family": "T0",
+      "releaseDate": "2021-10-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "11B",
+      "description": "多任务文本到文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "petals",
+      "displayName": "Petals",
+      "family": "Petals",
+      "releaseDate": "2022-11-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "分布式推理网络。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bloom-560m",
+      "displayName": "BLOOM 560M",
+      "family": "BLOOM",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "560M",
+      "description": "开源多语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bloom-1b1",
+      "displayName": "BLOOM 1.1B",
+      "family": "BLOOM",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.1B",
+      "description": "开源多语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bloom-3b",
+      "displayName": "BLOOM 3B",
+      "family": "BLOOM",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "开源多语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bloom-7b1",
+      "displayName": "BLOOM 7.1B",
+      "family": "BLOOM",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7.1B",
+      "description": "开源多语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bloomz-7b1",
+      "displayName": "BLOOMZ 7.1B",
+      "family": "BLOOMZ",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7.1B",
+      "description": "开源多语言指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

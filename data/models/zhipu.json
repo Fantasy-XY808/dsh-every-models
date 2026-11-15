@@ -1,0 +1,1148 @@
+{
+  "name": "Zhipu AI",
+  "models": [
+    {
+      "id": "codegeex-13b",
+      "displayName": "CodeGeeX",
+      "family": "CodeGeeX",
+      "releaseDate": "2022-09-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "多语言代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "chatglm-6b",
+      "displayName": "ChatGLM-6B",
+      "family": "ChatGLM",
+      "releaseDate": "2023-03-14",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源中英双语对话模型，支持本地部署。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "chatglm2-6b",
+      "displayName": "ChatGLM2-6B",
+      "family": "ChatGLM",
+      "releaseDate": "2023-06-25",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "第二代开源对话模型，上下文扩展至 32K。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegeex2-6b",
+      "displayName": "CodeGeeX2",
+      "family": "CodeGeeX",
+      "releaseDate": "2023-07-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "多语言代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegeex2",
+      "displayName": "CodeGeeX2",
+      "family": "CodeGeeX",
+      "releaseDate": "2023-07-14",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源代码模型，支持多语言代码生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "cogvlm-17b",
+      "displayName": "CogVLM",
+      "family": "CogVLM",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "17B",
+      "description": "视觉语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "cogvlm",
+      "displayName": "CogVLM",
+      "family": "CogVLM",
+      "releaseDate": "2023-10-20",
+      "contextWindow": 2048,
+      "maxOutput": 512,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "17B",
+      "description": "开源视觉语言模型，支持图文理解与问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "chatglm3-6b",
+      "displayName": "ChatGLM3-6B",
+      "family": "ChatGLM",
+      "releaseDate": "2023-10-27",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源对话模型，支持工具调用与代码执行。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "cogagent-18b",
+      "displayName": "CogAgent",
+      "family": "CogAgent",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "18B",
+      "description": "图形界面智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "glm-4",
+      "displayName": "GLM-4",
+      "family": "GLM-4",
+      "releaseDate": "2024-01-16",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "GLM-4 对话模型，支持长上下文与多轮对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "embedding-3",
+      "displayName": "Embedding-3",
+      "family": "Embedding",
+      "releaseDate": "2024-01-16",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本嵌入模型，支持自定义向量维度。"
+    },
+    {
+      "id": "glm-4v",
+      "displayName": "GLM-4V",
+      "family": "GLM-4V",
+      "releaseDate": "2024-01-16",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-air",
+      "displayName": "GLM-4-Air",
+      "family": "GLM-4",
+      "releaseDate": "2024-06-05",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高性价比对话模型，面向规模化调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-9b",
+      "displayName": "GLM-4-9B",
+      "family": "GLM-4",
+      "releaseDate": "2024-06-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源基座模型，支持 128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-9b-chat",
+      "displayName": "GLM-4-9B-Chat",
+      "family": "GLM-4",
+      "releaseDate": "2024-06-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源对话模型，支持多语言与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codegeex4-all-9b",
+      "displayName": "CodeGeeX4-ALL-9B",
+      "family": "CodeGeeX",
+      "releaseDate": "2024-07-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源代码模型，支持代码补全与仓库级问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4v-9b",
+      "displayName": "GLM-4V-9B",
+      "family": "GLM-4V",
+      "releaseDate": "2024-08-27",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "9B",
+      "description": "开源多模态模型，支持图像理解与问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-flash",
+      "displayName": "GLM-4-Flash",
+      "family": "GLM-4",
+      "releaseDate": "2024-08-27",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "免费对话模型，面向高频轻量任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-plus",
+      "displayName": "GLM-4-Plus",
+      "family": "GLM-4",
+      "releaseDate": "2024-08-29",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "GLM-4 增强版本，提升推理与长文本能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4v-plus",
+      "displayName": "GLM-4V-Plus",
+      "family": "GLM-4V",
+      "releaseDate": "2024-08-29",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态模型，支持图像与视频帧理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-voice",
+      "displayName": "GLM-4-Voice",
+      "family": "GLM-4",
+      "releaseDate": "2024-10-24",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "端到端语音对话模型，支持语音理解与生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-9b-0414",
+      "displayName": "GLM-4-9B-0414",
+      "family": "GLM-4",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源模型 0414 版本，增强推理与代码能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4-32b-0414",
+      "displayName": "GLM-4-32B-0414",
+      "family": "GLM-4",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "开源 32B 模型，面向复杂推理与智能体任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-z1-air",
+      "displayName": "GLM-Z1-Air",
+      "family": "GLM-Z1",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "推理模型，支持深度思考与长链推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-z1-rumination",
+      "displayName": "GLM-Z1-Rumination",
+      "family": "GLM-Z1",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "沉思推理模型，面向高难度问题求解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4.1v-9b-thinking",
+      "displayName": "GLM-4.1V-9B-Thinking",
+      "family": "GLM-4.1V",
+      "releaseDate": "2025-07-09",
+      "contextWindow": 65536,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "9B",
+      "description": "开源视觉推理模型，支持图像链式思考。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4.5",
+      "displayName": "GLM-4.5",
+      "family": "GLM-4.5",
+      "releaseDate": "2025-07-28",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "355B (32B 激活)",
+      "description": "旗舰对话模型，面向智能体与复杂推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4.5-air",
+      "displayName": "GLM-4.5-Air",
+      "family": "GLM-4.5",
+      "releaseDate": "2025-07-28",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "106B (12B 激活)",
+      "description": "轻量旗舰模型，兼顾效果与部署成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4.5-x",
+      "displayName": "GLM-4.5-X",
+      "family": "GLM-4.5",
+      "releaseDate": "2025-07-28",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高性能对话模型，面向高并发推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4.5-flash",
+      "displayName": "GLM-4.5-Flash",
+      "family": "GLM-4.5",
+      "releaseDate": "2025-07-28",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "免费对话模型，面向日常问答与创作。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4.5v",
+      "displayName": "GLM-4.5V",
+      "family": "GLM-4.5",
+      "releaseDate": "2025-08-11",
+      "contextWindow": 65536,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "106B (12B 激活)",
+      "description": "多模态模型，支持图像、视频与文档理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-4.6",
+      "displayName": "GLM-4.6",
+      "family": "GLM-4.6",
+      "releaseDate": "2025-09-30",
+      "contextWindow": 204800,
+      "maxOutput": 131072,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "GLM-4.6 对话模型，强化代码与智能体能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "glm-5",
+      "displayName": "GLM-5",
+      "family": "GLM-5",
+      "releaseDate": "2025-12-01",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "智谱新一代通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "glm-5.1",
+      "displayName": "GLM-5.1",
+      "family": "GLM-5",
+      "releaseDate": "2026-04-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "glm-5-air",
+      "displayName": "GLM-5 Air",
+      "family": "GLM-5",
+      "releaseDate": "2026-04-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "glm-5.2",
+      "displayName": "GLM-5.2",
+      "family": "GLM-5.2",
+      "releaseDate": "2026-06-16",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "753B total",
+      "description": "长程编程与智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "glm-5.3",
+      "displayName": "GLM-5.3",
+      "family": "GLM-5.3",
+      "releaseDate": "2026-08-18",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "753B total",
+      "description": "智谱新一代旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "displayName": "GLM-5.3-Flash",
+      "family": "GLM-5.3",
+      "releaseDate": "2026-08-26",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高速通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

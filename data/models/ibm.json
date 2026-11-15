@@ -1,0 +1,680 @@
+{
+  "name": "IBM",
+  "models": [
+    {
+      "id": "granite-7b-lab",
+      "displayName": "Granite 7B Lab",
+      "family": "Granite 1",
+      "releaseDate": "2023-08-22",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "IBM 首批开源基础模型之一，面向研究与领域微调。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "granite-13b-chat-v1",
+      "displayName": "Granite 13B Chat v1",
+      "family": "Granite 1",
+      "releaseDate": "2023-09-07",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "企业对话模型，针对业务问答与指令跟随调优。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "granite-13b-chat-v2",
+      "displayName": "Granite 13B Chat v2",
+      "family": "Granite 1",
+      "releaseDate": "2023-11-27",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "升级版企业对话模型，提升多轮对话与安全性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "granite-20b-code-instruct",
+      "displayName": "Granite 20B Code Instruct",
+      "family": "Granite Code",
+      "releaseDate": "2023-11-30",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "20B",
+      "description": "中型代码模型，覆盖多种编程语言的生成任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "granite-34b-code-instruct",
+      "displayName": "Granite 34B Code Instruct",
+      "family": "Granite Code",
+      "releaseDate": "2023-11-30",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "代码系列最大版本，用于仓库级重构与测试生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "granite-8b-code-instruct",
+      "displayName": "Granite 8B Code Instruct",
+      "family": "Granite Code",
+      "releaseDate": "2023-11-30",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "代码指令模型，支持补全、解释与缺陷修复。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "slate-125m-english-rtrvr-v2",
+      "displayName": "Slate 125M English Retriever v2",
+      "family": "Slate",
+      "releaseDate": "2024-01-31",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "125M",
+      "description": "英文检索嵌入模型，提升长查询的召回率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-3.0-2b-instruct",
+      "displayName": "Granite 3.0 2B Instruct",
+      "family": "Granite 3.0",
+      "releaseDate": "2024-10-21",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "轻量企业模型，适合边缘部署与低延迟推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-3.0-8b-instruct",
+      "displayName": "Granite 3.0 8B Instruct",
+      "family": "Granite 3.0",
+      "releaseDate": "2024-10-21",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "企业级通用模型，强化工具调用与结构化输出。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-3.0-guardian-8b",
+      "displayName": "Granite Guardian 3.0 8B",
+      "family": "Granite Guardian",
+      "releaseDate": "2024-10-21",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "内容安全模型，检测风险类别与越狱提示。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-embedding-30m-english",
+      "displayName": "Granite Embedding 30M English",
+      "family": "Granite Embedding",
+      "releaseDate": "2024-10-21",
+      "contextWindow": 512,
+      "maxOutput": 384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30M",
+      "description": "英文检索嵌入模型，体积小且适合边缘检索。"
+    },
+    {
+      "id": "granite-3.1-2b-instruct",
+      "displayName": "Granite 3.1 2B Instruct",
+      "family": "Granite 3.1",
+      "releaseDate": "2024-12-18",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "升级版轻量模型，改善多语言与数学能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-3.1-8b-instruct",
+      "displayName": "Granite 3.1 8B Instruct",
+      "family": "Granite 3.1",
+      "releaseDate": "2024-12-18",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "升级版企业模型，支持更长的结构化输出。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-embedding-107m-multilingual",
+      "displayName": "Granite Embedding 107M Multilingual",
+      "family": "Granite Embedding",
+      "releaseDate": "2024-12-18",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "107M",
+      "description": "多语言嵌入模型，覆盖多种语言的语义检索。"
+    },
+    {
+      "id": "granite-embedding-278m-multilingual",
+      "displayName": "Granite Embedding 278M Multilingual",
+      "family": "Granite Embedding",
+      "releaseDate": "2024-12-18",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "278M",
+      "description": "多语言嵌入模型，为跨语言检索提供更高精度。"
+    },
+    {
+      "id": "granite-3.2-2b-instruct",
+      "displayName": "Granite 3.2 2B Instruct",
+      "family": "Granite 3.2",
+      "releaseDate": "2025-02-26",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "小型推理增强模型，在有限算力下提供稳定表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-3.2-8b-instruct",
+      "displayName": "Granite 3.2 8B Instruct",
+      "family": "Granite 3.2",
+      "releaseDate": "2025-02-26",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "引入推理链的通用模型，提升复杂问题求解能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-vision-3.1-2b",
+      "displayName": "Granite Vision 3.1 2B",
+      "family": "Granite Vision",
+      "releaseDate": "2025-03-05",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "2B",
+      "description": "文档理解模型，处理表格、图表与扫描件问答。"
+    },
+    {
+      "id": "granite-3.3-2b-instruct",
+      "displayName": "Granite 3.3 2B Instruct",
+      "family": "Granite 3.3",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "紧凑型企业模型，优化长文档问答与多语言表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-3.3-8b-instruct",
+      "displayName": "Granite 3.3 8B Instruct",
+      "family": "Granite 3.3",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "企业旗舰小模型，在推理与工具调用间取得平衡。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-embedding-english-r2",
+      "displayName": "Granite Embedding English R2",
+      "family": "Granite Embedding",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "149M",
+      "description": "第二代英文嵌入模型，提升检索基准表现。"
+    },
+    {
+      "id": "granite-embedding-reranker-english-r2",
+      "displayName": "Granite Embedding Reranker English R2",
+      "family": "Granite Rerank",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "149M",
+      "description": "英文重排序模型，对检索结果做精细相关性打分。"
+    },
+    {
+      "id": "granite-speech-3.3-8b",
+      "displayName": "Granite Speech 3.3 8B",
+      "family": "Granite Speech",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "语音识别与翻译模型，支持多语种会议转写。"
+    },
+    {
+      "id": "granite-vision-3.2-2b",
+      "displayName": "Granite Vision 3.2 2B",
+      "family": "Granite Vision",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "2B",
+      "description": "升级版文档视觉模型，增强文字识别与版式理解。"
+    },
+    {
+      "id": "granite-docling-258m",
+      "displayName": "Granite Docling 258M",
+      "family": "Granite Docling",
+      "releaseDate": "2025-09-17",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "258M",
+      "description": "文档转换模型，将版面元素还原为结构化标记。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-4.0-h-micro",
+      "displayName": "Granite 4.0 H Micro",
+      "family": "Granite 4.0",
+      "releaseDate": "2025-10-02",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "超小型混合架构模型，面向端侧与高并发场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-4.0-h-small",
+      "displayName": "Granite 4.0 H Small",
+      "family": "Granite 4.0",
+      "releaseDate": "2025-10-02",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "混合 Mamba-Transformer 模型，支持长上下文企业任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-4.0-h-tiny",
+      "displayName": "Granite 4.0 H Tiny",
+      "family": "Granite 4.0",
+      "releaseDate": "2025-10-02",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "小型混合架构模型，兼顾内存占用与生成质量。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

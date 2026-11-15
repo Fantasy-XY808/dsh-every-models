@@ -1,0 +1,275 @@
+{
+  "name": "StepFun",
+  "models": [
+    {
+      "id": "step-1-8k",
+      "displayName": "Step-1 8K",
+      "family": "Step-1",
+      "releaseDate": "2024-03-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "阶跃星辰通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "step-1-32k",
+      "displayName": "Step-1 32K",
+      "family": "Step-1",
+      "releaseDate": "2024-03-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "阶跃星辰通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "step-1-256k",
+      "displayName": "Step-1 256K",
+      "family": "Step-1",
+      "releaseDate": "2024-03-01",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "超长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "step-1v",
+      "displayName": "Step-1V",
+      "family": "Step-1V",
+      "releaseDate": "2024-05-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "step-1x",
+      "displayName": "Step-1X",
+      "family": "Step-1X",
+      "releaseDate": "2024-07-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图像生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "step-2-16k",
+      "displayName": "Step-2 16K",
+      "family": "Step-2",
+      "releaseDate": "2024-11-01",
+      "contextWindow": 16384,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "阶跃星辰通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "step-2-mini",
+      "displayName": "Step-2 Mini",
+      "family": "Step-2",
+      "releaseDate": "2024-11-01",
+      "contextWindow": 16384,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "step-video-t2v",
+      "displayName": "Step-Video T2V",
+      "family": "Step-Video",
+      "releaseDate": "2025-02-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "30B",
+      "description": "文本到视频模型。"
+    },
+    {
+      "id": "step-audio",
+      "displayName": "Step-Audio",
+      "family": "Step-Audio",
+      "releaseDate": "2025-02-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "130B",
+      "description": "语音对话模型。"
+    },
+    {
+      "id": "step-3",
+      "displayName": "Step-3",
+      "family": "Step-3",
+      "releaseDate": "2025-07-01",
+      "contextWindow": 65536,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "321B / 38B active",
+      "description": "开源多模态推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

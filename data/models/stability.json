@@ -1,0 +1,657 @@
+{
+  "name": "Stability AI",
+  "models": [
+    {
+      "id": "stable-diffusion-1.1",
+      "displayName": "Stable Diffusion 1.1",
+      "family": "Stable Diffusion",
+      "releaseDate": "2022-08-22",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "890M",
+      "description": "文生图扩散模型，输出 512×512 图像。"
+    },
+    {
+      "id": "stable-diffusion-1.2",
+      "displayName": "Stable Diffusion 1.2",
+      "family": "Stable Diffusion",
+      "releaseDate": "2022-08-30",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "890M",
+      "description": "Stable Diffusion 1.x 更新版，改进构图与细节。"
+    },
+    {
+      "id": "stable-diffusion-1.3",
+      "displayName": "Stable Diffusion 1.3",
+      "family": "Stable Diffusion",
+      "releaseDate": "2022-09-15",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "890M",
+      "description": "文生图扩散模型，训练数据与文本编码改进。"
+    },
+    {
+      "id": "stable-diffusion-1.4",
+      "displayName": "Stable Diffusion 1.4",
+      "family": "Stable Diffusion",
+      "releaseDate": "2022-09-28",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "890M",
+      "description": "Stable Diffusion 1.4，提升人像与艺术风格表现。"
+    },
+    {
+      "id": "stable-diffusion-1.5",
+      "displayName": "Stable Diffusion 1.5",
+      "family": "Stable Diffusion",
+      "releaseDate": "2022-10-20",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "890M",
+      "description": "广泛使用的文生图模型，支持 512×512 输出与图像编辑。"
+    },
+    {
+      "id": "stable-diffusion-2.0",
+      "displayName": "Stable Diffusion 2.0",
+      "family": "Stable Diffusion 2",
+      "releaseDate": "2022-11-24",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "865M",
+      "description": "支持 768×768 输出的文生图模型，采用 OpenCLIP 文本编码器。"
+    },
+    {
+      "id": "stable-diffusion-2.1",
+      "displayName": "Stable Diffusion 2.1",
+      "family": "Stable Diffusion 2",
+      "releaseDate": "2022-12-07",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "865M",
+      "description": "Stable Diffusion 2.1，支持 512 与 768 分辨率。"
+    },
+    {
+      "id": "stable-diffusion-2.1-768",
+      "displayName": "Stable Diffusion 2.1 768",
+      "family": "Stable Diffusion 2",
+      "releaseDate": "2022-12-07",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "865M",
+      "description": "Stable Diffusion 2.1 的 768×768 专用权重。"
+    },
+    {
+      "id": "sdxl-0.9",
+      "displayName": "SDXL 0.9",
+      "family": "SDXL",
+      "releaseDate": "2023-06-26",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.5B",
+      "description": "SDXL 预览版，双文本编码器架构。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "sdxl-1.0",
+      "displayName": "SDXL 1.0",
+      "family": "SDXL",
+      "releaseDate": "2023-07-26",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.5B",
+      "description": "高分辨率文生图模型，支持 1024×1024 输出。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "sdxl-turbo",
+      "displayName": "SDXL Turbo",
+      "family": "SDXL",
+      "releaseDate": "2023-11-28",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.5B",
+      "description": "单步采样的 SDXL 蒸馏模型，面向实时生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "stable-cascade",
+      "displayName": "Stable Cascade",
+      "family": "Stable Cascade",
+      "releaseDate": "2024-02-12",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "5B",
+      "description": "两阶段级联架构文生图模型，训练与推理效率更高。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "stable-diffusion-3-medium",
+      "displayName": "Stable Diffusion 3 Medium",
+      "family": "Stable Diffusion 3",
+      "releaseDate": "2024-06-12",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "MMDiT 架构文生图模型，2B 参数，改进文字渲染。"
+    },
+    {
+      "id": "stable-diffusion-3-large",
+      "displayName": "Stable Diffusion 3 Large",
+      "family": "Stable Diffusion 3",
+      "releaseDate": "2024-06-12",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "SD3 旗舰文生图模型，8B 参数。"
+    },
+    {
+      "id": "stable-diffusion-3-large-turbo",
+      "displayName": "Stable Diffusion 3 Large Turbo",
+      "family": "Stable Diffusion 3",
+      "releaseDate": "2024-06-12",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "SD3 Large 的蒸馏加速版本，减少采样步数。"
+    },
+    {
+      "id": "stable-diffusion-3.5-large",
+      "displayName": "Stable Diffusion 3.5 Large",
+      "family": "Stable Diffusion 3.5",
+      "releaseDate": "2024-10-22",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "SD3.5 旗舰文生图模型，8B 参数，支持多样化风格。"
+    },
+    {
+      "id": "stable-diffusion-3.5-large-turbo",
+      "displayName": "Stable Diffusion 3.5 Large Turbo",
+      "family": "Stable Diffusion 3.5",
+      "releaseDate": "2024-10-22",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "SD3.5 Large 的少步蒸馏版本。"
+    },
+    {
+      "id": "stable-diffusion-3.5-medium",
+      "displayName": "Stable Diffusion 3.5 Medium",
+      "family": "Stable Diffusion 3.5",
+      "releaseDate": "2024-10-29",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.5B",
+      "description": "轻量文生图模型，2.5B 参数，面向消费级硬件。"
+    },
+    {
+      "id": "stable-video-diffusion",
+      "displayName": "Stable Video Diffusion",
+      "family": "Stable Video Diffusion",
+      "releaseDate": "2023-11-21",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "图生视频扩散模型，生成 14 帧短片段。"
+    },
+    {
+      "id": "stable-video-diffusion-xt",
+      "displayName": "Stable Video Diffusion XT",
+      "family": "Stable Video Diffusion",
+      "releaseDate": "2023-11-21",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "SVD 扩展版本，支持 25 帧、576×1024 视频。"
+    },
+    {
+      "id": "stable-video-4d",
+      "displayName": "Stable Video 4D",
+      "family": "Stable Video Diffusion",
+      "releaseDate": "2024-07-17",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "单目视频转 4D 动态场景的生成模型。"
+    },
+    {
+      "id": "stable-audio-1.0",
+      "displayName": "Stable Audio 1.0",
+      "family": "Stable Audio",
+      "releaseDate": "2023-09-13",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本生成音乐的音频扩散模型，最长约 45 秒。"
+    },
+    {
+      "id": "stable-audio-2.0",
+      "displayName": "Stable Audio 2.0",
+      "family": "Stable Audio",
+      "releaseDate": "2024-04-03",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "支持文本与音频参考的音乐生成模型，最长 3 分钟。"
+    },
+    {
+      "id": "stable-audio-open-1.0",
+      "displayName": "Stable Audio Open 1.0",
+      "family": "Stable Audio",
+      "releaseDate": "2024-06-05",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "开放权重音效与短音频生成模型。"
+    },
+    {
+      "id": "stable-audio-2.5",
+      "displayName": "Stable Audio 2.5",
+      "family": "Stable Audio",
+      "releaseDate": "2025-08-12",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向企业级音乐制作的音频生成模型，支持更长片段。"
+    },
+    {
+      "id": "stablelm-alpha-3b",
+      "displayName": "StableLM Alpha 3B",
+      "family": "StableLM",
+      "releaseDate": "2023-04-19",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "开放权重语言模型，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "stablelm-alpha-7b",
+      "displayName": "StableLM Alpha 7B",
+      "family": "StableLM",
+      "releaseDate": "2023-04-19",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开放权重语言模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "stablelm-3b-4e1t",
+      "displayName": "StableLM 3B 4E1T",
+      "family": "StableLM",
+      "releaseDate": "2023-09-27",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "以 4 万亿 token 训练的 3B 语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "stablelm-zephyr-3b",
+      "displayName": "StableLM Zephyr 3B",
+      "family": "StableLM",
+      "releaseDate": "2023-12-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "StableLM 的对话微调版本，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "stablelm-2-1.6b",
+      "displayName": "StableLM 2 1.6B",
+      "family": "StableLM 2",
+      "releaseDate": "2024-01-15",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.6B",
+      "description": "StableLM 第二代轻量模型，1.6B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "stablelm-2-12b",
+      "displayName": "StableLM 2 12B",
+      "family": "StableLM 2",
+      "releaseDate": "2024-04-08",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "StableLM 第二代主力模型，12B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "stable-code-3b",
+      "displayName": "Stable Code 3B",
+      "family": "Stable Code",
+      "releaseDate": "2024-01-25",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "面向代码补全的模型，3B 参数，支持多语言。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "stable-code-instruct-3b",
+      "displayName": "Stable Code Instruct 3B",
+      "family": "Stable Code",
+      "releaseDate": "2024-03-19",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "Stable Code 的指令微调版本，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "stable-fast-3d",
+      "displayName": "Stable Fast 3D",
+      "family": "Stable 3D",
+      "releaseDate": "2024-08-06",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "单图快速生成 3D 网格资产的模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "stable-zero123",
+      "displayName": "Stable Zero123",
+      "family": "Stable 3D",
+      "releaseDate": "2023-12-13",
+      "contextWindow": 77,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "单图生成新视角图像的三维重建模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

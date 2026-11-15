@@ -1,0 +1,52 @@
+name: Model request
+description: Request a missing public model or a corrected entry
+title: "[Model] "
+labels: ["model-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping complete the catalog. Please include a public source link
+        (official model page, API docs, release blog, or Hugging Face model card).
+  - type: input
+    id: model
+    attributes:
+      label: Model name / ID
+      placeholder: e.g. GPT-6 Astra / gpt-6-astra
+    validations:
+      required: true
+  - type: input
+    id: vendor
+    attributes:
+      label: Vendor
+      placeholder: e.g. OpenAI, Anthropic, Google, DeepSeek
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Release date
+      placeholder: YYYY-MM-DD
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be added or fixed?
+      description: Context window, output limit, modalities, parameters, reasoning efforts, or the current incorrect entry.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources
+      description: One URL per line.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The model is publicly documented; no private deployment codename.
+          required: true
+        - label: I did not generate AWQ/GPTQ/GGUF packaging variants for this request.
+          required: true

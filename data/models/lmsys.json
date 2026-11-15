@@ -1,0 +1,161 @@
+{
+  "name": "LMSYS",
+  "models": [
+    {
+      "id": "vicuna-7b",
+      "displayName": "Vicuna 7B",
+      "family": "Vicuna",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "vicuna-13b",
+      "displayName": "Vicuna 13B",
+      "family": "Vicuna",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "fastchat-t5",
+      "displayName": "FastChat T5",
+      "family": "FastChat",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "780M",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "vicuna-33b",
+      "displayName": "Vicuna 33B",
+      "family": "Vicuna",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "longchat-7b",
+      "displayName": "LongChat 7B",
+      "family": "LongChat",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 16384,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "longchat-13b",
+      "displayName": "LongChat 13B",
+      "family": "LongChat",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 16384,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

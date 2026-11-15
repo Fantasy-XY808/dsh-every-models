@@ -1,0 +1,258 @@
+{
+  "name": "Suno",
+  "models": [
+    {
+      "id": "suno-bark",
+      "displayName": "Bark",
+      "family": "Bark",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "开放权重文本转语音与音效模型，支持多语种与笑声等副语言。"
+    },
+    {
+      "id": "bark",
+      "displayName": "Bark",
+      "family": "Bark",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本到音频模型。"
+    },
+    {
+      "id": "suno-v2",
+      "displayName": "Suno v2",
+      "family": "Suno",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本生成歌曲模型，输出人声与伴奏混合音频。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "suno-v3",
+      "displayName": "Suno v3",
+      "family": "Suno",
+      "releaseDate": "2024-03-21",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第三代音乐生成模型，支持完整歌曲结构与多风格。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "suno-v3.5",
+      "displayName": "Suno v3.5",
+      "family": "Suno",
+      "releaseDate": "2024-05-19",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "音乐生成模型，提升人声清晰度与最长 4 分钟歌曲。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "suno-v4",
+      "displayName": "Suno v4",
+      "family": "Suno",
+      "releaseDate": "2024-11-19",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第四代音乐生成模型，改进音质与歌词对齐。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "suno-v4.5",
+      "displayName": "Suno v4.5",
+      "family": "Suno",
+      "releaseDate": "2025-05-07",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "音乐生成模型，支持更长歌曲与更丰富的人声表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "suno-v4.5-plus",
+      "displayName": "Suno v4.5+",
+      "family": "Suno",
+      "releaseDate": "2025-07-17",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "v4.5 增强版本，提升混音质量与风格还原。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "suno-v5",
+      "displayName": "Suno v5",
+      "family": "Suno",
+      "releaseDate": "2025-09-23",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第五代音乐生成模型，采用新架构并提升人声真实度。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "suno-v6",
+      "displayName": "Suno v6",
+      "family": "Suno",
+      "releaseDate": "2026-09-09",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第六代音乐生成模型，支持更长的完整歌曲与更精细的风格控制。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

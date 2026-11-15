@@ -1,0 +1,43 @@
+{
+  "name": "Nace AI",
+  "models": [
+    {
+      "id": "drex-max-v1",
+      "displayName": "Drex Max v1",
+      "family": "Drex",
+      "releaseDate": "2026-11-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "27B",
+      "description": "决策模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

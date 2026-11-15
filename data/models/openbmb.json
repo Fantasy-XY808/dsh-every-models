@@ -1,0 +1,387 @@
+{
+  "name": "OpenBMB",
+  "models": [
+    {
+      "id": "cpm-2",
+      "displayName": "CPM-2",
+      "family": "CPM",
+      "releaseDate": "2021-06-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "198B",
+      "description": "中文预训练模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "cpm-3",
+      "displayName": "CPM-3",
+      "family": "CPM",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "10B",
+      "description": "中文通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "cpm-bee",
+      "displayName": "CPM-Bee",
+      "family": "CPM-Bee",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "10B",
+      "description": "开源中文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "minicpm-1b",
+      "displayName": "MiniCPM 1B",
+      "family": "MiniCPM",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B",
+      "description": "端侧小模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-2b",
+      "displayName": "MiniCPM 2B",
+      "family": "MiniCPM",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "端侧小模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-2b-sft",
+      "displayName": "MiniCPM 2B SFT",
+      "family": "MiniCPM",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "端侧对话小模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-2.5",
+      "displayName": "MiniCPM 2.5",
+      "family": "MiniCPM",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "端侧小模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-v-2.6",
+      "displayName": "MiniCPM-V 2.6",
+      "family": "MiniCPM-V",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "端侧多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-omni",
+      "displayName": "MiniCPM-O",
+      "family": "MiniCPM-O",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "端侧全模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-v-2.7",
+      "displayName": "MiniCPM-V 2.7",
+      "family": "MiniCPM-V",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "端侧多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-3-4b",
+      "displayName": "MiniCPM 3 4B",
+      "family": "MiniCPM 3",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "4B",
+      "description": "端侧通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-v-4.0",
+      "displayName": "MiniCPM-V 4.0",
+      "family": "MiniCPM-V",
+      "releaseDate": "2025-08-01",
+      "contextWindow": 16384,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "4B",
+      "description": "端侧多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minicpm-4-4b",
+      "displayName": "MiniCPM 4 4B",
+      "family": "MiniCPM 4",
+      "releaseDate": "2025-09-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "4B",
+      "description": "端侧通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

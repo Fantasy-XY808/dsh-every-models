@@ -1,0 +1,191 @@
+{
+  "name": "WizardLM",
+  "models": [
+    {
+      "id": "wizardlm-7b",
+      "displayName": "WizardLM 7B",
+      "family": "WizardLM",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "wizardlm-13b",
+      "displayName": "WizardLM 13B",
+      "family": "WizardLM",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "wizardcoder-15b",
+      "displayName": "WizardCoder 15B",
+      "family": "WizardCoder",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "15B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "wizardlm-70b",
+      "displayName": "WizardLM 70B",
+      "family": "WizardLM",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "wizardmath-7b",
+      "displayName": "WizardMath 7B",
+      "family": "WizardMath",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "数学推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "wizardmath-70b",
+      "displayName": "WizardMath 70B",
+      "family": "WizardMath",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "数学推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "wizardlm-2-8x22b",
+      "displayName": "WizardLM-2 8x22B",
+      "family": "WizardLM-2",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8x22B",
+      "description": "开源混合专家模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

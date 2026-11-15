@@ -1,0 +1,35 @@
+{
+  "name": "Ricursive Intelligence",
+  "models": [
+    {
+      "id": "ripple-65b-preview",
+      "displayName": "Ripple 65B Preview",
+      "family": "Ripple",
+      "releaseDate": "2026-11-05",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "65B",
+      "description": "终端智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

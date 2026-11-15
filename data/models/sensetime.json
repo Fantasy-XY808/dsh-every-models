@@ -1,0 +1,221 @@
+{
+  "name": "SenseTime",
+  "models": [
+    {
+      "id": "sensenova-1.0",
+      "displayName": "SenseNova 1.0",
+      "family": "SenseNova",
+      "releaseDate": "2023-04-10",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "日日新大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "sensenova-2.0",
+      "displayName": "SenseNova 2.0",
+      "family": "SenseNova",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "日日新大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "sensenova-3.0",
+      "displayName": "SenseNova 3.0",
+      "family": "SenseNova",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "日日新大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sensenova-4.0",
+      "displayName": "SenseNova 4.0",
+      "family": "SenseNova",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "日日新大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sensenova-vision",
+      "displayName": "SenseNova Vision",
+      "family": "SenseNova Vision",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态视觉模型。"
+    },
+    {
+      "id": "sensenova-light",
+      "displayName": "SenseNova Light",
+      "family": "SenseNova Light",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sensenova-5.0",
+      "displayName": "SenseNova 5.0",
+      "family": "SenseNova",
+      "releaseDate": "2024-07-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "日日新大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sensenova-nova",
+      "displayName": "SenseNova Nova",
+      "family": "SenseNova Nova",
+      "releaseDate": "2024-11-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

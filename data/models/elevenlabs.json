@@ -1,0 +1,373 @@
+{
+  "name": "ElevenLabs",
+  "models": [
+    {
+      "id": "elevenlabs-english-v1",
+      "displayName": "Eleven English v1",
+      "family": "Eleven",
+      "releaseDate": "2022-09-01",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "英文语音合成模型，支持声音克隆与情感朗读。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "elevenlabs-multilingual-v1",
+      "displayName": "Eleven Multilingual v1",
+      "family": "Eleven",
+      "releaseDate": "2023-03-15",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "多语种语音合成模型第一代，支持跨语言音色保持。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "elevenlabs-multilingual-v2",
+      "displayName": "Eleven Multilingual v2",
+      "family": "Eleven",
+      "releaseDate": "2023-10-18",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "多语种语音合成模型，提升自然度与跨语言稳定性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "elevenlabs-turbo-v2",
+      "displayName": "Eleven Turbo v2",
+      "family": "Eleven",
+      "releaseDate": "2024-04-25",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "低延迟语音合成模型，面向实时对话场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "elevenlabs-turbo-v2.5",
+      "displayName": "Eleven Turbo v2.5",
+      "family": "Eleven",
+      "releaseDate": "2024-08-13",
+      "contextWindow": 20000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Turbo 系列更新版，支持更多语种与更低延迟。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "elevenlabs-flash-v2.5",
+      "displayName": "Eleven Flash v2.5",
+      "family": "Eleven",
+      "releaseDate": "2024-12-10",
+      "contextWindow": 40000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "超低延迟语音合成模型，适合大规模实时应用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "elevenlabs-v3",
+      "displayName": "Eleven v3",
+      "family": "Eleven",
+      "releaseDate": "2025-06-05",
+      "contextWindow": 3000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "高表现力语音合成模型，支持多角色对话与情绪标签。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "elevenlabs-music",
+      "displayName": "Eleven Music",
+      "family": "Eleven Music",
+      "releaseDate": "2025-08-11",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本生成音乐模型，支持人声与伴奏。"
+    },
+    {
+      "id": "elevenlabs-voice-design",
+      "displayName": "Voice Design",
+      "family": "Eleven",
+      "releaseDate": "2024-06-05",
+      "contextWindow": 2000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "通过文字描述生成新音色的语音合成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "elevenlabs-voice-cloning",
+      "displayName": "Instant Voice Cloning",
+      "family": "Eleven",
+      "releaseDate": "2023-01-20",
+      "contextWindow": 2000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "少量语音样本即可克隆音色的合成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "elevenlabs-sfx",
+      "displayName": "Sound Effects",
+      "family": "Eleven",
+      "releaseDate": "2024-02-14",
+      "contextWindow": 1000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本生成音效的音频模型。"
+    },
+    {
+      "id": "elevenlabs-music-v2",
+      "displayName": "Eleven Music v2",
+      "family": "Eleven Music",
+      "releaseDate": "2026-05-26",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第二代音乐生成模型，提升编曲结构与音质。"
+    },
+    {
+      "id": "elevenlabs-dubbing-v2",
+      "displayName": "Eleven Dubbing v2",
+      "family": "Eleven Dubbing",
+      "releaseDate": "2026-05-28",
+      "contextWindow": 40000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "视频配音与口型对齐模型，支持多语种译制。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "elevenlabs-v4",
+      "displayName": "Eleven v4",
+      "family": "Eleven",
+      "releaseDate": "2026-09-28",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第四代语音合成模型，强化情绪表达与拟真度。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "elevenlabs-realtime-v1",
+      "displayName": "Eleven Realtime v1",
+      "family": "Eleven Realtime",
+      "releaseDate": "2026-10-20",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向语音智能体的实时语音模型，支持低延迟对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

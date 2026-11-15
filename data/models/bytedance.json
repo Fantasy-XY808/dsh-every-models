@@ -1,0 +1,912 @@
+{
+  "name": "ByteDance",
+  "models": [
+    {
+      "id": "skylark-2",
+      "displayName": "Skylark 2",
+      "family": "Skylark",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "云雀通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "skylark-chat",
+      "displayName": "Skylark Chat",
+      "family": "Skylark",
+      "releaseDate": "2023-08-17",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "云雀对话模型，面向中文通用问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "doubao-pro-4k",
+      "displayName": "Doubao Pro 4K",
+      "family": "Doubao Pro",
+      "releaseDate": "2024-05-15",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包专业版模型，支持 4K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-pro-32k",
+      "displayName": "Doubao Pro 32K",
+      "family": "Doubao Pro",
+      "releaseDate": "2024-05-15",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包专业版模型，支持 32K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-lite-4k",
+      "displayName": "Doubao Lite 4K",
+      "family": "Doubao Lite",
+      "releaseDate": "2024-05-15",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包轻量版模型，面向低成本文本任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-lite-32k",
+      "displayName": "Doubao Lite 32K",
+      "family": "Doubao Lite",
+      "releaseDate": "2024-05-15",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包轻量版模型，支持 32K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "seed-tts",
+      "displayName": "Seed-TTS",
+      "family": "Seed",
+      "releaseDate": "2024-06-07",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "语音合成模型，支持零样本音色克隆。"
+    },
+    {
+      "id": "doubao-embedding",
+      "displayName": "Doubao Embedding",
+      "family": "Doubao Embedding",
+      "releaseDate": "2024-06-18",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本嵌入模型，用于检索与语义匹配。"
+    },
+    {
+      "id": "doubao-pro-128k",
+      "displayName": "Doubao Pro 128K",
+      "family": "Doubao Pro",
+      "releaseDate": "2024-07-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包专业版模型，支持 128K 长文本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-lite-128k",
+      "displayName": "Doubao Lite 128K",
+      "family": "Doubao Lite",
+      "releaseDate": "2024-07-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包轻量版模型，支持 128K 长文本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-vision-pro-32k",
+      "displayName": "Doubao Vision Pro 32K",
+      "family": "Doubao Vision",
+      "releaseDate": "2024-08-20",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "豆包视觉模型，支持图像理解与多图问答。"
+    },
+    {
+      "id": "doubao-vision-lite-32k",
+      "displayName": "Doubao Vision Lite 32K",
+      "family": "Doubao Vision",
+      "releaseDate": "2024-08-20",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "豆包轻量视觉模型，面向低成本图文任务。"
+    },
+    {
+      "id": "doubao-embedding-large",
+      "displayName": "Doubao Embedding Large",
+      "family": "Doubao Embedding",
+      "releaseDate": "2024-08-20",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "大尺寸文本嵌入模型，支持长文档向量化。"
+    },
+    {
+      "id": "ui-tars-72b",
+      "displayName": "UI-TARS 72B",
+      "family": "UI-TARS",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "72B",
+      "description": "图形界面智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-1.5-pro-32k",
+      "displayName": "Doubao 1.5 Pro 32K",
+      "family": "Doubao 1.5",
+      "releaseDate": "2025-01-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 1.5 专业版，采用稀疏 MoE 架构。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-1.5-pro-256k",
+      "displayName": "Doubao 1.5 Pro 256K",
+      "family": "Doubao 1.5",
+      "releaseDate": "2025-01-22",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 1.5 专业版长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-1.5-lite-32k",
+      "displayName": "Doubao 1.5 Lite 32K",
+      "family": "Doubao 1.5",
+      "releaseDate": "2025-01-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 1.5 轻量版，兼顾速度与效果。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-1.5-vision-pro",
+      "displayName": "Doubao 1.5 Vision Pro",
+      "family": "Doubao 1.5",
+      "releaseDate": "2025-01-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 1.5 视觉模型，支持图像与视频理解。"
+    },
+    {
+      "id": "doubao-embedding-vision",
+      "displayName": "Doubao Embedding Vision",
+      "family": "Doubao Embedding",
+      "releaseDate": "2025-01-22",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态嵌入模型，支持图文向量化。"
+    },
+    {
+      "id": "doubao-1.5-pro",
+      "displayName": "Doubao 1.5 Pro",
+      "family": "Doubao 1.5",
+      "releaseDate": "2025-01-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ui-tars-7b",
+      "displayName": "UI-TARS-7B",
+      "family": "UI-TARS",
+      "releaseDate": "2025-01-23",
+      "contextWindow": 32768,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "开源 GUI 智能体模型，支持界面操作理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "seedream-3",
+      "displayName": "Seedream 3",
+      "family": "Seedream",
+      "releaseDate": "2025-04-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "文本到图像模型。"
+    },
+    {
+      "id": "doubao-1.5-thinking-pro",
+      "displayName": "Doubao 1.5 Thinking Pro",
+      "family": "Doubao 1.5",
+      "releaseDate": "2025-04-17",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包深度思考模型，面向复杂推理任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ui-tars-1.5",
+      "displayName": "UI-TARS-1.5",
+      "family": "UI-TARS",
+      "releaseDate": "2025-04-17",
+      "contextWindow": 32768,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "GUI 智能体模型升级版，支持跨应用操作。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "seed1.5-vl",
+      "displayName": "Seed1.5-VL",
+      "family": "Seed",
+      "releaseDate": "2025-05-13",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "20B",
+      "description": "视觉语言模型，支持图像与视频理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "seedance-1",
+      "displayName": "Seedance 1",
+      "family": "Seedance",
+      "releaseDate": "2025-06-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视频生成模型。"
+    },
+    {
+      "id": "doubao-seed-1.6",
+      "displayName": "Doubao Seed 1.6",
+      "family": "Doubao Seed",
+      "releaseDate": "2025-06-11",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 Seed 1.6 模型，支持自适应深度思考。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-seed-1.6-flash",
+      "displayName": "Doubao Seed 1.6 Flash",
+      "family": "Doubao Seed",
+      "releaseDate": "2025-06-11",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 Seed 1.6 轻量版本，面向高并发场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-seed-1.6-thinking",
+      "displayName": "Doubao Seed 1.6 Thinking",
+      "family": "Doubao Seed",
+      "releaseDate": "2025-06-11",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 Seed 1.6 思考模式，支持长链推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "seed-oss-36b",
+      "displayName": "Seed OSS 36B",
+      "family": "Seed OSS",
+      "releaseDate": "2025-08-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "36B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "seed-oss-36b-instruct",
+      "displayName": "Seed-OSS-36B-Instruct",
+      "family": "Seed",
+      "releaseDate": "2025-08-20",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "36B",
+      "description": "开源指令模型，支持推理与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-seed-1.6-vision",
+      "displayName": "Doubao Seed 1.6 Vision",
+      "family": "Doubao Seed",
+      "releaseDate": "2025-09-30",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "豆包 Seed 1.6 视觉模型，支持图像推理。"
+    },
+    {
+      "id": "doubao-seed-code",
+      "displayName": "Doubao Seed Code",
+      "family": "Doubao Seed",
+      "releaseDate": "2025-11-11",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "豆包代码模型，面向仓库级编程任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "doubao-2.0-pro",
+      "displayName": "Doubao 2.0 Pro",
+      "family": "Doubao 2.0",
+      "releaseDate": "2026-01-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "通用多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "doubao-seed-2.0",
+      "displayName": "Doubao Seed 2.0",
+      "family": "Doubao Seed 2",
+      "releaseDate": "2026-06-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "原生多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "seedream-5.5",
+      "displayName": "Seedream 5.5",
+      "family": "Seedream",
+      "releaseDate": "2026-11-09",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图像生成与编辑模型。"
+    }
+  ]
+}

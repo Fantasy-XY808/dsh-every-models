@@ -1,0 +1,394 @@
+{
+  "name": "Shanghai AI Lab",
+  "models": [
+    {
+      "id": "internlm-7b",
+      "displayName": "InternLM 7B",
+      "family": "InternLM",
+      "releaseDate": "2023-07-06",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "internlm-chat-7b",
+      "displayName": "InternLM Chat 7B",
+      "family": "InternLM",
+      "releaseDate": "2023-07-06",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "internlm-20b",
+      "displayName": "InternLM 20B",
+      "family": "InternLM",
+      "releaseDate": "2023-09-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "20B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "internvideo",
+      "displayName": "InternVideo",
+      "family": "InternVideo",
+      "releaseDate": "2023-11-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视频理解模型。"
+    },
+    {
+      "id": "internvl-2b",
+      "displayName": "InternVL 2B",
+      "family": "InternVL",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "2B",
+      "description": "多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "internvl-8b",
+      "displayName": "InternVL 8B",
+      "family": "InternVL",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "internlm-xcomposer",
+      "displayName": "InternLM-XComposer",
+      "family": "XComposer",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "图文创作模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "internlm2-7b",
+      "displayName": "InternLM2 7B",
+      "family": "InternLM2",
+      "releaseDate": "2024-01-17",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "internlm2-20b",
+      "displayName": "InternLM2 20B",
+      "family": "InternLM2",
+      "releaseDate": "2024-01-17",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "20B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "internvl-26b",
+      "displayName": "InternVL 26B",
+      "family": "InternVL",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "26B",
+      "description": "多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "internvl-78b",
+      "displayName": "InternVL 78B",
+      "family": "InternVL",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "78B",
+      "description": "多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "internlm2.5-7b",
+      "displayName": "InternLM2.5 7B",
+      "family": "InternLM2.5",
+      "releaseDate": "2024-07-01",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "internlm2.5-20b",
+      "displayName": "InternLM2.5 20B",
+      "family": "InternLM2.5",
+      "releaseDate": "2024-07-01",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "20B",
+      "description": "开源长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "internlm3-8b",
+      "displayName": "InternLM3 8B",
+      "family": "InternLM3",
+      "releaseDate": "2025-01-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

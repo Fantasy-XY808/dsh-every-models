@@ -1,0 +1,471 @@
+{
+  "name": "Google DeepMind",
+  "models": [
+    {
+      "id": "alphafold-2",
+      "displayName": "AlphaFold 2",
+      "family": "AlphaFold",
+      "releaseDate": "2021-07-15",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "蛋白质结构预测模型。"
+    },
+    {
+      "id": "gopher",
+      "displayName": "Gopher",
+      "family": "Gopher",
+      "releaseDate": "2021-12-08",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "280B",
+      "description": "大规模语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "retro",
+      "displayName": "RETRO",
+      "family": "RETRO",
+      "releaseDate": "2022-02-07",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7.5B",
+      "description": "检索增强语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "alphacode",
+      "displayName": "AlphaCode",
+      "family": "AlphaCode",
+      "releaseDate": "2022-02-08",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "41B",
+      "description": "竞赛级代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "chinchilla",
+      "displayName": "Chinchilla",
+      "family": "Chinchilla",
+      "releaseDate": "2022-03-29",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "计算最优训练的语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "flamingo-80b",
+      "displayName": "Flamingo 80B",
+      "family": "Flamingo",
+      "releaseDate": "2022-04-29",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "80B",
+      "description": "多模态视觉语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gato",
+      "displayName": "Gato",
+      "family": "Gato",
+      "releaseDate": "2022-05-12",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.2B",
+      "description": "通用多任务智能体模型。"
+    },
+    {
+      "id": "sparrow",
+      "displayName": "Sparrow",
+      "family": "Sparrow",
+      "releaseDate": "2022-09-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "对话对齐模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ada",
+      "displayName": "AdA",
+      "family": "AdA",
+      "releaseDate": "2023-01-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "自适应智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "alphamissense",
+      "displayName": "AlphaMissense",
+      "family": "AlphaMissense",
+      "releaseDate": "2023-09-19",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "变异致病性预测模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "graphcast",
+      "displayName": "GraphCast",
+      "family": "GraphCast",
+      "releaseDate": "2023-11-14",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "中期天气预报模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "funsearch",
+      "displayName": "FunSearch",
+      "family": "FunSearch",
+      "releaseDate": "2023-12-14",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "程序搜索模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "alphageometry",
+      "displayName": "AlphaGeometry",
+      "family": "AlphaGeometry",
+      "releaseDate": "2024-01-17",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "几何定理证明模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "alphafold-3",
+      "displayName": "AlphaFold 3",
+      "family": "AlphaFold",
+      "releaseDate": "2024-05-08",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "生物分子结构预测模型。"
+    },
+    {
+      "id": "alphaproof",
+      "displayName": "AlphaProof",
+      "family": "AlphaProof",
+      "releaseDate": "2024-07-25",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "数学定理证明模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "weathernext",
+      "displayName": "WeatherNext",
+      "family": "WeatherNext",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "天气预报模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "genie-2",
+      "displayName": "Genie 2",
+      "family": "Genie",
+      "releaseDate": "2024-12-04",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "交互式世界生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "genie-3",
+      "displayName": "Genie 3",
+      "family": "Genie",
+      "releaseDate": "2025-08-05",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "交互式世界生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "alpha-genome-2",
+      "displayName": "AlphaGenome 2",
+      "family": "AlphaGenome",
+      "releaseDate": "2026-11-12",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "基因组变异预测模型。"
+    }
+  ]
+}

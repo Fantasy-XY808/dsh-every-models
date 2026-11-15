@@ -1,0 +1,319 @@
+{
+  "name": "Black Forest Labs",
+  "models": [
+    {
+      "id": "flux-1-pro",
+      "displayName": "FLUX.1 [pro]",
+      "family": "FLUX.1",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文生图模型，面向高质量商业出图。"
+    },
+    {
+      "id": "flux-1-dev",
+      "displayName": "FLUX.1 [dev]",
+      "family": "FLUX.1",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "开放权重文生图模型，12B 参数，蒸馏自 FLUX.1 [pro]。"
+    },
+    {
+      "id": "flux-1-schnell",
+      "displayName": "FLUX.1 [schnell]",
+      "family": "FLUX.1",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "少步快速生成模型，12B 参数，Apache 2.0 许可。"
+    },
+    {
+      "id": "flux-1.1-pro",
+      "displayName": "FLUX 1.1 [pro]",
+      "family": "FLUX.1",
+      "releaseDate": "2024-10-02",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "FLUX.1 [pro] 升级版，提升画质与提示词遵循。"
+    },
+    {
+      "id": "flux-1.1-pro-ultra",
+      "displayName": "FLUX 1.1 [pro] Ultra",
+      "family": "FLUX.1",
+      "releaseDate": "2024-11-27",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "支持 4MP 输出的高分辨率图像生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "ultra"
+      }
+    },
+    {
+      "id": "flux-1-fill",
+      "displayName": "FLUX.1 Fill",
+      "family": "FLUX.1 Tools",
+      "releaseDate": "2024-11-21",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "图像修复与扩展模型，支持局部重绘。"
+    },
+    {
+      "id": "flux-1-depth",
+      "displayName": "FLUX.1 Depth",
+      "family": "FLUX.1 Tools",
+      "releaseDate": "2024-11-21",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "基于深度图条件的结构控制模型。"
+    },
+    {
+      "id": "flux-1-canny",
+      "displayName": "FLUX.1 Canny",
+      "family": "FLUX.1 Tools",
+      "releaseDate": "2024-11-21",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "基于边缘图条件的结构控制模型。"
+    },
+    {
+      "id": "flux-1-redux",
+      "displayName": "FLUX.1 Redux",
+      "family": "FLUX.1 Tools",
+      "releaseDate": "2024-11-21",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "图像变体与风格重混模型，可作为适配器接入。"
+    },
+    {
+      "id": "flux-1-kontext-pro",
+      "displayName": "FLUX.1 Kontext [pro]",
+      "family": "FLUX.1 Kontext",
+      "releaseDate": "2025-05-29",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文生图与上下文编辑统一模型，支持多轮图像修改。"
+    },
+    {
+      "id": "flux-1-kontext-max",
+      "displayName": "FLUX.1 Kontext [max]",
+      "family": "FLUX.1 Kontext",
+      "releaseDate": "2025-05-29",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Kontext 系列最高质量版本，强化文字与角色一致性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "flux-1-kontext-dev",
+      "displayName": "FLUX.1 Kontext [dev]",
+      "family": "FLUX.1 Kontext",
+      "releaseDate": "2025-06-26",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "开放权重上下文编辑模型，12B 参数。"
+    },
+    {
+      "id": "flux-1-krea-dev",
+      "displayName": "FLUX.1 Krea [dev]",
+      "family": "FLUX.1",
+      "releaseDate": "2025-07-31",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "与 Krea 合作训练的开放权重审美模型，减少生成感。"
+    },
+    {
+      "id": "flux-2-pro",
+      "displayName": "FLUX.2 [pro]",
+      "family": "FLUX.2",
+      "releaseDate": "2025-11-25",
+      "contextWindow": 32768,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "图文生成与编辑统一模型，支持最多 10 张参考图。"
+    },
+    {
+      "id": "flux-2-flex",
+      "displayName": "FLUX.2 [flex]",
+      "family": "FLUX.2",
+      "releaseDate": "2025-11-25",
+      "contextWindow": 32768,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "可调步数与引导强度的 FLUX.2 版本，面向精细控制。"
+    },
+    {
+      "id": "flux-2-dev",
+      "displayName": "FLUX.2 [dev]",
+      "family": "FLUX.2",
+      "releaseDate": "2025-11-25",
+      "contextWindow": 32768,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "开放权重图文生成与编辑模型，32B 参数，支持 4MP 输出。"
+    },
+    {
+      "id": "flux-2-klein",
+      "displayName": "FLUX.2 [klein]",
+      "family": "FLUX.2",
+      "releaseDate": "2026-01-15",
+      "contextWindow": 8192,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "4B",
+      "description": "FLUX.2 的轻量蒸馏开放模型，面向低延迟生成与编辑。"
+    },
+    {
+      "id": "flux-3",
+      "displayName": "FLUX 3",
+      "family": "FLUX 3",
+      "releaseDate": "2026-07-23",
+      "contextWindow": 32768,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "统一建模图像、视频与音频的多模态基础模型。"
+    },
+    {
+      "id": "flux-3-video",
+      "displayName": "FLUX 3 Video",
+      "family": "FLUX 3",
+      "releaseDate": "2026-08-04",
+      "contextWindow": 32768,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文生视频与图生视频模型，单次生成最长 20 秒并带原生音频。"
+    },
+    {
+      "id": "flux-3-image-klein",
+      "displayName": "FLUX 3 Image Klein",
+      "family": "FLUX 3",
+      "releaseDate": "2026-10-15",
+      "contextWindow": 32768,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "5.6B",
+      "description": "开放权重图文生成与编辑模型，5.6B 参数。"
+    },
+    {
+      "id": "flux-3-action",
+      "displayName": "FLUX 3 Action",
+      "family": "FLUX 3",
+      "releaseDate": "2026-07-23",
+      "contextWindow": 32768,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "面向机器人与仿真的世界动作模型，7B 开放权重。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.dsh-src/
+.dsh-src2/
+.cn-build/
+tmp/

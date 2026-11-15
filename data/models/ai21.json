@@ -1,0 +1,856 @@
+{
+  "name": "AI21 Labs",
+  "models": [
+    {
+      "id": "j1-jumbo",
+      "displayName": "Jurassic-1 Jumbo",
+      "family": "Jurassic-1",
+      "releaseDate": "2021-08-11",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "178B",
+      "description": "大规模自回归文本生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j1-grande",
+      "displayName": "Jurassic-1 Grande",
+      "family": "Jurassic-1",
+      "releaseDate": "2021-08-11",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "17B",
+      "description": "中等规模文本生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j1-large",
+      "displayName": "Jurassic-1 Large",
+      "family": "Jurassic-1",
+      "releaseDate": "2021-08-11",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7.5B",
+      "description": "轻量文本生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j1-jumbo-instruct",
+      "displayName": "Jurassic-1 Jumbo Instruct",
+      "family": "Jurassic-1",
+      "releaseDate": "2022-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "178B",
+      "description": "指令微调的大规模生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j1-grande-instruct",
+      "displayName": "Jurassic-1 Grande Instruct",
+      "family": "Jurassic-1",
+      "releaseDate": "2022-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "17B",
+      "description": "指令微调的中等规模模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j1-large-instruct",
+      "displayName": "Jurassic-1 Large Instruct",
+      "family": "Jurassic-1",
+      "releaseDate": "2022-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7.5B",
+      "description": "指令微调的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j2-light",
+      "displayName": "Jurassic-2 Light",
+      "family": "Jurassic-2",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "轻量指令跟随模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j2-mid",
+      "displayName": "Jurassic-2 Mid",
+      "family": "Jurassic-2",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "17B",
+      "description": "中等规模指令跟随模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j2-ultra",
+      "displayName": "Jurassic-2 Ultra",
+      "family": "Jurassic-2",
+      "releaseDate": "2022-11-09",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "大规模指令跟随模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "ultra"
+      }
+    },
+    {
+      "id": "j2-summarize",
+      "displayName": "Jurassic-2 Summarize",
+      "family": "Jurassic-2",
+      "releaseDate": "2023-02-01",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本摘要专用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j2-paraphrase",
+      "displayName": "Jurassic-2 Paraphrase",
+      "family": "Jurassic-2",
+      "releaseDate": "2023-02-01",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本改写专用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j2-text-improvements",
+      "displayName": "Jurassic-2 Text Improvements",
+      "family": "Jurassic-2",
+      "releaseDate": "2023-02-01",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本润色专用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j2-grammatical-error-correction",
+      "displayName": "Jurassic-2 Grammatical Error Correction",
+      "family": "Jurassic-2",
+      "releaseDate": "2023-02-01",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "语法纠错专用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "j2-text-segmentation",
+      "displayName": "Jurassic-2 Text Segmentation",
+      "family": "Jurassic-2",
+      "releaseDate": "2023-02-01",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本分段专用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "jamba",
+      "displayName": "Jamba",
+      "family": "Jamba",
+      "releaseDate": "2024-03-28",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "混合注意力与 Mamba 的开放模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-1.5-mini",
+      "displayName": "Jamba 1.5 Mini",
+      "family": "Jamba",
+      "releaseDate": "2024-08-22",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "长上下文混合架构轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-1.5-large",
+      "displayName": "Jamba 1.5 Large",
+      "family": "Jamba",
+      "releaseDate": "2024-08-22",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "398B total / 94B active",
+      "description": "长上下文混合架构大规模模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-mini-1.5-2024-08",
+      "displayName": "Jamba Mini 1.5 2024-08",
+      "family": "Jamba",
+      "releaseDate": "2024-08-22",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "轻量模型八月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-large-1.5-2024-08",
+      "displayName": "Jamba Large 1.5 2024-08",
+      "family": "Jamba",
+      "releaseDate": "2024-08-22",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "398B total / 94B active",
+      "description": "大规模模型八月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-1.6-mini",
+      "displayName": "Jamba 1.6 Mini",
+      "family": "Jamba",
+      "releaseDate": "2025-03-06",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "推理能力增强的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-1.6-large",
+      "displayName": "Jamba 1.6 Large",
+      "family": "Jamba",
+      "releaseDate": "2025-03-06",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "398B total / 94B active",
+      "description": "推理能力增强的大规模模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-mini-1.6-2025-03",
+      "displayName": "Jamba Mini 1.6 2025-03",
+      "family": "Jamba",
+      "releaseDate": "2025-03-06",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "轻量模型三月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-large-1.6-2025-03",
+      "displayName": "Jamba Large 1.6 2025-03",
+      "family": "Jamba",
+      "releaseDate": "2025-03-06",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "398B total / 94B active",
+      "description": "大规模模型三月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-reasoning-3b",
+      "displayName": "Jamba Reasoning 3B",
+      "family": "Jamba",
+      "releaseDate": "2025-03-06",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "紧凑型推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-large-1.7-2025-07",
+      "displayName": "Jamba Large 1.7 2025-07",
+      "family": "Jamba",
+      "releaseDate": "2025-07-03",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "398B total / 94B active",
+      "description": "大规模模型七月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-large",
+      "displayName": "Jamba Large",
+      "family": "Jamba",
+      "releaseDate": "2025-07-03",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "398B total / 94B active",
+      "description": "大规模长上下文模型别名。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-mini-1.7-2025-08",
+      "displayName": "Jamba Mini 1.7 2025-08",
+      "family": "Jamba",
+      "releaseDate": "2025-08-05",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "轻量模型八月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-mini",
+      "displayName": "Jamba Mini",
+      "family": "Jamba",
+      "releaseDate": "2026-01-08",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "轻量长上下文模型别名。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-mini-2-2026-01",
+      "displayName": "Jamba Mini 2 2026-01",
+      "family": "Jamba",
+      "releaseDate": "2026-01-08",
+      "contextWindow": 256000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B total / 12B active",
+      "description": "第二代轻量混合架构模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "jamba-3b-v2",
+      "displayName": "Jamba 3B v2",
+      "family": "Jamba",
+      "releaseDate": "2026-01-08",
+      "contextWindow": 256000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "紧凑型长上下文开放模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,997 @@
+{
+  "name": "xAI",
+  "models": [
+    {
+      "id": "grok-0",
+      "displayName": "Grok-0",
+      "family": "Grok",
+      "releaseDate": "2023-11-03",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33B",
+      "description": "早期原型大语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "grok-1",
+      "displayName": "Grok-1",
+      "family": "Grok",
+      "releaseDate": "2024-03-17",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "314B",
+      "description": "开放权重的混合专家语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-1.5",
+      "displayName": "Grok-1.5",
+      "family": "Grok",
+      "releaseDate": "2024-03-28",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "长上下文推理增强模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-1.5v",
+      "displayName": "Grok-1.5V",
+      "family": "Grok",
+      "releaseDate": "2024-04-12",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "支持图像理解的多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-2",
+      "displayName": "Grok-2",
+      "family": "Grok 2",
+      "releaseDate": "2024-08-13",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "对话与推理能力增强的模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-2-mini",
+      "displayName": "Grok-2 mini",
+      "family": "Grok 2",
+      "releaseDate": "2024-08-13",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量版本对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-2-vision",
+      "displayName": "Grok-2 Vision",
+      "family": "Grok 2",
+      "releaseDate": "2024-10-16",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "视觉理解模型。"
+    },
+    {
+      "id": "grok-2-vision-1212",
+      "displayName": "Grok-2 Vision 1212",
+      "family": "Grok 2",
+      "releaseDate": "2024-12-12",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "视觉模型十二月快照。"
+    },
+    {
+      "id": "grok-2-image",
+      "displayName": "Grok-2 Image",
+      "family": "Grok 2",
+      "releaseDate": "2024-12-09",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "文本生成图像模型。"
+    },
+    {
+      "id": "grok-3",
+      "displayName": "Grok 3",
+      "family": "Grok 3",
+      "releaseDate": "2025-02-17",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "大规模推理与多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-3-mini",
+      "displayName": "Grok 3 mini",
+      "family": "Grok 3",
+      "releaseDate": "2025-02-17",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-3-fast",
+      "displayName": "Grok 3 Fast",
+      "family": "Grok 3",
+      "releaseDate": "2025-04-04",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "低延迟推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-3-mini-fast",
+      "displayName": "Grok 3 mini Fast",
+      "family": "Grok 3",
+      "releaseDate": "2025-04-04",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "description": "低延迟轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4",
+      "displayName": "Grok 4",
+      "family": "Grok 4",
+      "releaseDate": "2025-07-09",
+      "contextWindow": 256000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "原生工具调用的推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4-0709",
+      "displayName": "Grok 4 0709",
+      "family": "Grok 4",
+      "releaseDate": "2025-07-09",
+      "contextWindow": 256000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "Grok 4 七月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-code-fast-1",
+      "displayName": "Grok Code Fast 1",
+      "family": "Grok Code",
+      "releaseDate": "2025-08-28",
+      "contextWindow": 256000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "快速代码智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4-fast",
+      "displayName": "Grok 4 Fast",
+      "family": "Grok 4",
+      "releaseDate": "2025-09-19",
+      "contextWindow": 2000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "长上下文快速推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4-fast-reasoning",
+      "displayName": "Grok 4 Fast Reasoning",
+      "family": "Grok 4",
+      "releaseDate": "2025-09-19",
+      "contextWindow": 2000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "快速推理版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "grok-4-fast-non-reasoning",
+      "displayName": "Grok 4 Fast Non-Reasoning",
+      "family": "Grok 4",
+      "releaseDate": "2025-09-19",
+      "contextWindow": 2000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "快速非推理版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4-1-fast-reasoning",
+      "displayName": "Grok 4.1 Fast Reasoning",
+      "family": "Grok 4.1",
+      "releaseDate": "2025-11-19",
+      "contextWindow": 2000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "高吞吐推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "grok-4-1-fast-non-reasoning",
+      "displayName": "Grok 4.1 Fast Non-Reasoning",
+      "family": "Grok 4.1",
+      "releaseDate": "2025-11-19",
+      "contextWindow": 2000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "高吞吐非推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.20",
+      "displayName": "Grok 4.20",
+      "family": "Grok 4.20",
+      "releaseDate": "2026-03-09",
+      "contextWindow": 1000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "多智能体推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.20-0309-reasoning",
+      "displayName": "Grok 4.20 0309 Reasoning",
+      "family": "Grok 4.20",
+      "releaseDate": "2026-03-09",
+      "contextWindow": 1000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "三月九日推理快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.20-0309-non-reasoning",
+      "displayName": "Grok 4.20 0309 Non-Reasoning",
+      "family": "Grok 4.20",
+      "releaseDate": "2026-03-09",
+      "contextWindow": 1000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "三月九日非推理快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.20-multi-agent",
+      "displayName": "Grok 4.20 Multi-Agent",
+      "family": "Grok 4.20",
+      "releaseDate": "2026-03-31",
+      "contextWindow": 2000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "并行多智能体协作模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.20-multi-agent-0309",
+      "displayName": "Grok 4.20 Multi-Agent 0309",
+      "family": "Grok 4.20",
+      "releaseDate": "2026-03-09",
+      "contextWindow": 1000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "多智能体三月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.3",
+      "displayName": "Grok 4.3",
+      "family": "Grok 4.3",
+      "releaseDate": "2026-04-17",
+      "contextWindow": 1000000,
+      "maxOutput": 30000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "推理与智能体能力升级模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-build-0.1",
+      "displayName": "Grok Build 0.1",
+      "family": "Grok Build",
+      "releaseDate": "2026-04-16",
+      "contextWindow": 256000,
+      "maxOutput": 256000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "面向软件构建的智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.5",
+      "displayName": "Grok 4.5",
+      "family": "Grok 4.5",
+      "releaseDate": "2026-07-08",
+      "contextWindow": 500000,
+      "maxOutput": 500000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "长输出推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.6",
+      "displayName": "Grok 4.6",
+      "family": "Grok 4.6",
+      "releaseDate": "2026-08-12",
+      "contextWindow": 500000,
+      "maxOutput": 500000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "推理与工具调用升级模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-4.7",
+      "displayName": "Grok 4.7",
+      "family": "Grok 4.7",
+      "releaseDate": "2026-09-21",
+      "contextWindow": 500000,
+      "maxOutput": 500000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "面向智能体编排的旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "grok-imagine-image",
+      "displayName": "Grok Imagine Image",
+      "family": "Grok Imagine",
+      "releaseDate": "2026-01-28",
+      "contextWindow": 16000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "图像生成模型。"
+    },
+    {
+      "id": "grok-imagine-video",
+      "displayName": "Grok Imagine Video",
+      "family": "Grok Imagine",
+      "releaseDate": "2026-01-28",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "视频生成模型。"
+    },
+    {
+      "id": "grok-imagine-video-1.5",
+      "displayName": "Grok Imagine Video 1.5",
+      "family": "Grok Imagine",
+      "releaseDate": "2026-05-30",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "第二代视频生成模型。"
+    },
+    {
+      "id": "grok-imagine-video-1.5-lite",
+      "displayName": "Grok Imagine Video 1.5 Lite",
+      "family": "Grok Imagine",
+      "releaseDate": "2026-10-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量视频生成模型。"
+    },
+    {
+      "id": "grok-5",
+      "displayName": "Grok 5",
+      "family": "Grok 5",
+      "releaseDate": "2026-02-01",
+      "contextWindow": 500000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "新一代通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "grok-5-mini",
+      "displayName": "Grok 5 Mini",
+      "family": "Grok 5",
+      "releaseDate": "2026-02-01",
+      "contextWindow": 256000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "轻量通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

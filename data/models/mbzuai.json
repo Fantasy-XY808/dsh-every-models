@@ -1,0 +1,19 @@
+{
+  "name": "MBZUAI",
+  "models": [
+    {
+      "id": "pan-2",
+      "displayName": "PAN 2",
+      "family": "PAN",
+      "releaseDate": "2026-11-11",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "29B",
+      "description": "世界模型。"
+    }
+  ]
+}

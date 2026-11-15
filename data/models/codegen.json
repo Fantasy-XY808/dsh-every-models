@@ -1,0 +1,135 @@
+{
+  "name": "CodeGen",
+  "models": [
+    {
+      "id": "codegen2-1b",
+      "displayName": "CodeGen2 1B",
+      "family": "CodeGen2",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegen2-7b",
+      "displayName": "CodeGen2 7B",
+      "family": "CodeGen2",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegen2-16b",
+      "displayName": "CodeGen2 16B",
+      "family": "CodeGen2",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codegen2.5-7b",
+      "displayName": "CodeGen2.5 7B",
+      "family": "CodeGen2.5",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "starcoder-15.5b",
+      "displayName": "StarCoder 15.5B",
+      "family": "StarCoder",
+      "releaseDate": "2023-05-04",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "15.5B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

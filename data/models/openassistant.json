@@ -1,0 +1,57 @@
+{
+  "name": "OpenAssistant",
+  "models": [
+    {
+      "id": "oasst-pythia-12b",
+      "displayName": "OpenAssistant Pythia 12B",
+      "family": "OpenAssistant",
+      "releaseDate": "2023-04-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "oasst-llama-30b",
+      "displayName": "OpenAssistant LLaMA 30B",
+      "family": "OpenAssistant",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

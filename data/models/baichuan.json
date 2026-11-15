@@ -1,0 +1,666 @@
+{
+  "name": "Baichuan AI",
+  "models": [
+    {
+      "id": "baichuan-7b",
+      "displayName": "Baichuan-7B",
+      "family": "Baichuan",
+      "releaseDate": "2023-06-15",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源双语基座模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan-13b-base",
+      "displayName": "Baichuan-13B-Base",
+      "family": "Baichuan",
+      "releaseDate": "2023-07-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源双语基座模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan-13b-chat",
+      "displayName": "Baichuan-13B-Chat",
+      "family": "Baichuan",
+      "releaseDate": "2023-07-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源对话模型，支持中文多轮问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan-13b",
+      "displayName": "Baichuan 13B",
+      "family": "Baichuan",
+      "releaseDate": "2023-07-11",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan2-7b-base",
+      "displayName": "Baichuan2-7B-Base",
+      "family": "Baichuan2",
+      "releaseDate": "2023-09-06",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "第二代开源基座模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan2-7b-chat",
+      "displayName": "Baichuan2-7B-Chat",
+      "family": "Baichuan2",
+      "releaseDate": "2023-09-06",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "第二代开源对话模型，提升中文理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan2-13b-base",
+      "displayName": "Baichuan2-13B-Base",
+      "family": "Baichuan2",
+      "releaseDate": "2023-09-06",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "第二代开源基座模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan2-13b-chat",
+      "displayName": "Baichuan2-13B-Chat",
+      "family": "Baichuan2",
+      "releaseDate": "2023-09-06",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "第二代开源对话模型，面向知识问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan2-7b",
+      "displayName": "Baichuan2 7B",
+      "family": "Baichuan2",
+      "releaseDate": "2023-09-06",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan2-13b",
+      "displayName": "Baichuan2 13B",
+      "family": "Baichuan2",
+      "releaseDate": "2023-09-06",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan2-192k",
+      "displayName": "Baichuan2-192K",
+      "family": "Baichuan2",
+      "releaseDate": "2023-10-30",
+      "contextWindow": 196608,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源长上下文模型，支持 192K 输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "baichuan3-turbo",
+      "displayName": "Baichuan3-Turbo",
+      "family": "Baichuan3",
+      "releaseDate": "2024-01-29",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "百川第三代对话模型，面向通用任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan3-192k",
+      "displayName": "Baichuan3-192K",
+      "family": "Baichuan3",
+      "releaseDate": "2024-01-29",
+      "contextWindow": 196608,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "百川第三代长上下文模型，支持 192K 输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan4",
+      "displayName": "Baichuan4",
+      "family": "Baichuan4",
+      "releaseDate": "2024-01-29",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "百川第四代旗舰模型，面向复杂场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan4-turbo",
+      "displayName": "Baichuan4-Turbo",
+      "family": "Baichuan4",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "百川第四代加速模型，降低推理成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan4-air",
+      "displayName": "Baichuan4-Air",
+      "family": "Baichuan4",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "百川第四代轻量模型，面向规模化调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan-npc",
+      "displayName": "Baichuan NPC",
+      "family": "Baichuan NPC",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "角色对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan-omni-7b",
+      "displayName": "Baichuan-Omni-7B",
+      "family": "Baichuan-Omni",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "开源全模态模型，支持图文与语音理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan-m1",
+      "displayName": "Baichuan-M1",
+      "family": "Baichuan-M1",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "医疗增强模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan-m1-preview",
+      "displayName": "Baichuan-M1-Preview",
+      "family": "Baichuan-M1",
+      "releaseDate": "2025-01-24",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "医疗增强模型，面向医学问答与推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan-omni-1.5",
+      "displayName": "Baichuan-Omni-1.5",
+      "family": "Baichuan-Omni",
+      "releaseDate": "2025-01-26",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "全模态模型，支持文本、图像与音频理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan-m1-14b",
+      "displayName": "Baichuan-M1-14B",
+      "family": "Baichuan-M1",
+      "releaseDate": "2025-02-14",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "开源医疗模型，支持医学知识问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "baichuan-audio",
+      "displayName": "Baichuan-Audio",
+      "family": "Baichuan-Audio",
+      "releaseDate": "2025-02-25",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源音频模型，支持语音理解与生成。"
+    },
+    {
+      "id": "baichuan-m2-32b",
+      "displayName": "Baichuan-M2-32B",
+      "family": "Baichuan-M2",
+      "releaseDate": "2025-08-11",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "开源医疗推理模型，面向临床场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

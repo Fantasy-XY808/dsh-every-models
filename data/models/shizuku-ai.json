@@ -1,0 +1,35 @@
+{
+  "name": "Shizuku AI",
+  "models": [
+    {
+      "id": "shizuku-duplex",
+      "displayName": "Shizuku-Duplex",
+      "family": "Shizuku",
+      "releaseDate": "2026-11-09",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "日语全双工对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

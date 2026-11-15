@@ -1,0 +1,1022 @@
+{
+  "name": "Baidu",
+  "models": [
+    {
+      "id": "ernie-1.0",
+      "displayName": "ERNIE 1.0",
+      "family": "ERNIE",
+      "releaseDate": "2019-04-19",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "基于知识增强的中文预训练语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-2.0",
+      "displayName": "ERNIE 2.0",
+      "family": "ERNIE",
+      "releaseDate": "2019-07-29",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "持续学习框架下的中文预训练模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-3.0",
+      "displayName": "ERNIE 3.0",
+      "family": "ERNIE",
+      "releaseDate": "2021-07-06",
+      "contextWindow": 2048,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "融合知识图谱的中文预训练大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-vilg",
+      "displayName": "ERNIE-ViLG",
+      "family": "ERNIE-ViLG",
+      "releaseDate": "2021-12-08",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "10B",
+      "description": "文生图模型，支持根据中文提示生成图像。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-3.0-titan",
+      "displayName": "ERNIE 3.0 Titan",
+      "family": "ERNIE",
+      "releaseDate": "2021-12-27",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "260B",
+      "description": "千亿参数中文预训练模型，面向通用文本生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-vilg-2.0",
+      "displayName": "ERNIE-ViLG 2.0",
+      "family": "ERNIE-ViLG",
+      "releaseDate": "2022-11-24",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文生图模型升级版，提升画面细节与语义一致。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-code",
+      "displayName": "ERNIE-Code",
+      "family": "ERNIE",
+      "releaseDate": "2022-12-15",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "多语言代码预训练模型，覆盖百余种编程语言。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-bot",
+      "displayName": "ERNIE Bot",
+      "family": "ERNIE",
+      "releaseDate": "2023-03-16",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文心一言对话模型，面向通用问答场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-3.5",
+      "displayName": "ERNIE 3.5",
+      "family": "ERNIE 3.5",
+      "releaseDate": "2023-03-16",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文心大模型对话版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-3.5-8k",
+      "displayName": "ERNIE 3.5",
+      "family": "ERNIE 3.5",
+      "releaseDate": "2023-06-27",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文心大模型 3.5 版本，增强中文理解与生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-bot-turbo",
+      "displayName": "ERNIE Bot Turbo",
+      "family": "ERNIE Bot",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文心一言加速版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "paddleocr-v4",
+      "displayName": "PaddleOCR v4",
+      "family": "PaddleOCR",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "—",
+      "description": "光学字符识别模型。"
+    },
+    {
+      "id": "embedding-v1",
+      "displayName": "Embedding-V1",
+      "family": "Embedding",
+      "releaseDate": "2023-09-01",
+      "contextWindow": 512,
+      "maxOutput": 384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "中文文本向量化模型，用于语义检索。"
+    },
+    {
+      "id": "ernie-4.0-8k",
+      "displayName": "ERNIE 4.0",
+      "family": "ERNIE 4",
+      "releaseDate": "2023-10-17",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "百度文心大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ernie-lite",
+      "displayName": "ERNIE Lite",
+      "family": "ERNIE Lite",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量级文心模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-speed",
+      "displayName": "ERNIE Speed",
+      "family": "ERNIE Speed",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高速文心模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-tiny",
+      "displayName": "ERNIE Tiny",
+      "family": "ERNIE Tiny",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "超轻量文心模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tao-8k",
+      "displayName": "Tao-8k",
+      "family": "Embedding",
+      "releaseDate": "2024-01-18",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长文本嵌入模型，支持 8K 输入生成向量。"
+    },
+    {
+      "id": "ernie-speed-128k",
+      "displayName": "ERNIE Speed 128K",
+      "family": "ERNIE Speed",
+      "releaseDate": "2024-05-21",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量高速模型，支持 128K 长上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-lite-8k",
+      "displayName": "ERNIE Lite 8K",
+      "family": "ERNIE Lite",
+      "releaseDate": "2024-05-21",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量级模型，面向低成本的通用文本任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.0-turbo-8k",
+      "displayName": "ERNIE 4.0 Turbo",
+      "family": "ERNIE 4",
+      "releaseDate": "2024-06-28",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文心 4.0 的加速版本，降低推理成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-8k-preview",
+      "displayName": "ERNIE 4.5 8K Preview",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-03-16",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文心 4.5 预览版本，面向多任务文本生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-turbo-128k",
+      "displayName": "ERNIE 4.5 Turbo 128K",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-03-16",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文心 4.5 加速版，支持 128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-x1",
+      "displayName": "ERNIE X1",
+      "family": "ERNIE X1",
+      "releaseDate": "2025-03-16",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "深度思考模型，面向数学与逻辑推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5",
+      "displayName": "ERNIE 4.5",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-03-16",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "原生多模态大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-vl",
+      "displayName": "ERNIE 4.5 VL",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-03-16",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "文心多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "paddleocr-v5",
+      "displayName": "PaddleOCR v5",
+      "family": "PaddleOCR",
+      "releaseDate": "2025-05-01",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "—",
+      "description": "光学字符识别模型。"
+    },
+    {
+      "id": "ernie-4.5-300b-a47b",
+      "displayName": "ERNIE 4.5 300B A47B",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-06-30",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "300B (47B 激活)",
+      "description": "开源旗舰模型，面向复杂文本生成与推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-21b-a3b",
+      "displayName": "ERNIE 4.5 21B A3B",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-06-30",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "21B (3B 激活)",
+      "description": "开源轻量模型，兼顾效果与推理开销。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-0.3b",
+      "displayName": "ERNIE 4.5 0.3B",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-06-30",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "0.3B",
+      "description": "超小参数开源模型，适合端侧部署。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-vl-424b-a47b",
+      "displayName": "ERNIE 4.5 VL 424B A47B",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-06-30",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "424B (47B 激活)",
+      "description": "开源多模态模型，支持图文理解与生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-vl-28b-a3b",
+      "displayName": "ERNIE 4.5 VL 28B A3B",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-06-30",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "28B (3B 激活)",
+      "description": "开源多模态轻量模型，支持图像问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-4.5-turbo",
+      "displayName": "ERNIE 4.5 Turbo",
+      "family": "ERNIE 4.5",
+      "releaseDate": "2025-06-30",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "文心 4.5 加速版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-x1.1",
+      "displayName": "ERNIE X1.1",
+      "family": "ERNIE X1",
+      "releaseDate": "2025-09-09",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "推理模型升级版，提升工具调用与回答准确性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-5.0",
+      "displayName": "ERNIE 5.0",
+      "family": "ERNIE 5",
+      "releaseDate": "2025-11-13",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "文心大模型第五代，面向多模态理解与生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-5.5",
+      "displayName": "ERNIE 5.5",
+      "family": "ERNIE 5.5",
+      "releaseDate": "2026-06-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "文心大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ernie-5.5-flash-preview",
+      "displayName": "ERNIE 5.5 Flash Preview",
+      "family": "ERNIE 5.5",
+      "releaseDate": "2026-11-11",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "280B / 14B active",
+      "description": "文心高速模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "apollo-world",
+      "displayName": "Apollo World",
+      "family": "Apollo World",
+      "releaseDate": "2026-11-04",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "自动驾驶世界模型。"
+    }
+  ]
+}

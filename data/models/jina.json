@@ -1,0 +1,177 @@
+{
+  "name": "Jina AI",
+  "models": [
+    {
+      "id": "jina-embeddings-v1",
+      "displayName": "Jina Embeddings v1",
+      "family": "Jina Embeddings",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "137M",
+      "description": "文本嵌入模型。"
+    },
+    {
+      "id": "jina-embeddings-v2",
+      "displayName": "Jina Embeddings v2",
+      "family": "Jina Embeddings",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "137M",
+      "description": "长文本嵌入模型。"
+    },
+    {
+      "id": "jina-embeddings-v2-base-en",
+      "displayName": "Jina Embeddings v2 Base EN",
+      "family": "Jina Embeddings",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "137M",
+      "description": "英文长文本嵌入模型。"
+    },
+    {
+      "id": "jina-embeddings-v2-base-zh",
+      "displayName": "Jina Embeddings v2 Base ZH",
+      "family": "Jina Embeddings",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "137M",
+      "description": "中文长文本嵌入模型。"
+    },
+    {
+      "id": "jina-reader",
+      "displayName": "Jina Reader",
+      "family": "Jina Reader",
+      "releaseDate": "2023-11-01",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "网页阅读模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "jina-reranker-v1",
+      "displayName": "Jina Reranker v1",
+      "family": "Jina Reranker",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "278M",
+      "description": "文本重排模型。"
+    },
+    {
+      "id": "jina-clip-v1",
+      "displayName": "Jina CLIP v1",
+      "family": "Jina CLIP",
+      "releaseDate": "2024-05-01",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图文嵌入模型。"
+    },
+    {
+      "id": "jina-reranker-v2",
+      "displayName": "Jina Reranker v2",
+      "family": "Jina Reranker",
+      "releaseDate": "2024-09-01",
+      "contextWindow": 8192,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "278M",
+      "description": "多语言文本重排模型。"
+    },
+    {
+      "id": "jina-embeddings-v3",
+      "displayName": "Jina Embeddings v3",
+      "family": "Jina Embeddings",
+      "releaseDate": "2024-09-18",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "570M",
+      "description": "多语言文本嵌入模型。"
+    },
+    {
+      "id": "jina-clip-v2",
+      "displayName": "Jina CLIP v2",
+      "family": "Jina CLIP",
+      "releaseDate": "2024-11-01",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多语言图文嵌入模型。"
+    },
+    {
+      "id": "jina-embeddings-v4",
+      "displayName": "Jina Embeddings v4",
+      "family": "Jina Embeddings",
+      "releaseDate": "2025-06-01",
+      "contextWindow": 32768,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3.8B",
+      "description": "多模态嵌入模型。"
+    },
+    {
+      "id": "jina-embeddings-v5",
+      "displayName": "Jina Embeddings v5",
+      "family": "Jina Embeddings",
+      "releaseDate": "2025-11-01",
+      "contextWindow": 32768,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "多语言嵌入模型。"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "name": "MosaicML",
+  "models": [
+    {
+      "id": "mpt-7b",
+      "displayName": "MPT 7B",
+      "family": "MPT",
+      "releaseDate": "2023-05-05",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mpt-7b-instruct",
+      "displayName": "MPT 7B Instruct",
+      "family": "MPT",
+      "releaseDate": "2023-05-05",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mpt-7b-storywriter",
+      "displayName": "MPT 7B StoryWriter",
+      "family": "MPT",
+      "releaseDate": "2023-05-05",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "长上下文写作模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mpt-30b",
+      "displayName": "MPT 30B",
+      "family": "MPT",
+      "releaseDate": "2023-06-22",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mpt-30b-chat",
+      "displayName": "MPT 30B Chat",
+      "family": "MPT",
+      "releaseDate": "2023-06-22",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B",
+      "description": "开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

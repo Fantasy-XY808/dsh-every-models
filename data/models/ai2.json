@@ -1,0 +1,983 @@
+{
+  "name": "AI2",
+  "models": [
+    {
+      "id": "olmo-7b",
+      "displayName": "OLMo 7B",
+      "family": "OLMo",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "完全开放的预训练语言模型，7B 参数，附带训练数据与代码。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-7b-sft",
+      "displayName": "OLMo 7B SFT",
+      "family": "OLMo",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 7B 的监督微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-7b-dpo",
+      "displayName": "OLMo 7B DPO",
+      "family": "OLMo",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 7B 的偏好优化版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-7b-instruct",
+      "displayName": "OLMo 7B Instruct",
+      "family": "OLMo",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 7B 的指令微调模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-1.7-7b",
+      "displayName": "OLMo 1.7 7B",
+      "family": "OLMo",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 1.7 基础模型，7B 参数，训练数据更新。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-1.7-7b-instruct",
+      "displayName": "OLMo 1.7 7B Instruct",
+      "family": "OLMo",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 1.7 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmoe-1b-7b-0924",
+      "displayName": "OLMoE 1B-7B",
+      "family": "OLMoE",
+      "releaseDate": "2024-09-03",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.9B total / 1.3B active",
+      "description": "稀疏专家混合模型，总参数 6.9B，激活参数 1.3B。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmoe-1b-7b-0924-instruct",
+      "displayName": "OLMoE 1B-7B Instruct",
+      "family": "OLMoE",
+      "releaseDate": "2024-09-03",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.9B total / 1.3B active",
+      "description": "OLMoE 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "molmo-7b-d-0924",
+      "displayName": "Molmo 7B-D",
+      "family": "Molmo",
+      "releaseDate": "2024-09-24",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开放多模态模型，支持图像理解与指向定位，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "molmo-7b-o-0924",
+      "displayName": "Molmo 7B-O",
+      "family": "Molmo",
+      "releaseDate": "2024-09-24",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Molmo 多模态模型，基于 OLMo 主干，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "molmo-72b-0924",
+      "displayName": "Molmo 72B",
+      "family": "Molmo",
+      "releaseDate": "2024-09-24",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "72B",
+      "description": "Molmo 多模态系列旗舰版本，72B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "molmoe-1b-0924",
+      "displayName": "MolmoE 1B",
+      "family": "Molmo",
+      "releaseDate": "2024-09-24",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B active / 6.9B total",
+      "description": "基于 MoE 的轻量多模态模型，1B 激活参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-2-7b",
+      "displayName": "OLMo 2 7B",
+      "family": "OLMo 2",
+      "releaseDate": "2024-11-26",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 第二代基础模型，7B 参数，训练流程改进。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-2-7b-instruct",
+      "displayName": "OLMo 2 7B Instruct",
+      "family": "OLMo 2",
+      "releaseDate": "2024-11-26",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 2 7B 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-2-13b",
+      "displayName": "OLMo 2 13B",
+      "family": "OLMo 2",
+      "releaseDate": "2024-11-26",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "OLMo 第二代基础模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-2-13b-instruct",
+      "displayName": "OLMo 2 13B Instruct",
+      "family": "OLMo 2",
+      "releaseDate": "2024-11-26",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "OLMo 2 13B 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-2-32b",
+      "displayName": "OLMo 2 32B",
+      "family": "OLMo 2",
+      "releaseDate": "2025-03-13",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "OLMo 2 系列最大规模基础模型，32B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-2-32b-instruct",
+      "displayName": "OLMo 2 32B Instruct",
+      "family": "OLMo 2",
+      "releaseDate": "2025-03-13",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "OLMo 2 32B 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tulu-2-7b",
+      "displayName": "Tülu 2 7B",
+      "family": "Tülu",
+      "releaseDate": "2023-11-28",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "基于 Llama 2 的指令微调模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "tulu-2-13b",
+      "displayName": "Tülu 2 13B",
+      "family": "Tülu",
+      "releaseDate": "2023-11-28",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "Tülu 2 指令微调模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "tulu-2-70b",
+      "displayName": "Tülu 2 70B",
+      "family": "Tülu",
+      "releaseDate": "2023-11-28",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Tülu 2 指令微调模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "tulu-3-8b",
+      "displayName": "Tülu 3 8B",
+      "family": "Tülu 3",
+      "releaseDate": "2024-11-21",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "面向指令遵循的开放模型，8B 参数，含可验证奖励训练。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tulu-3-70b",
+      "displayName": "Tülu 3 70B",
+      "family": "Tülu 3",
+      "releaseDate": "2024-11-21",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Tülu 3 指令模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tulu-3-405b",
+      "displayName": "Tülu 3 405B",
+      "family": "Tülu 3",
+      "releaseDate": "2024-11-21",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "405B",
+      "description": "Tülu 3 系列最大规模模型，405B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tulu-3.1-8b",
+      "displayName": "Tülu 3.1 8B",
+      "family": "Tülu 3",
+      "releaseDate": "2025-03-13",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "Tülu 3.1 指令模型，8B 参数，新增推理与工具使用训练。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tulu-3.1-70b",
+      "displayName": "Tülu 3.1 70B",
+      "family": "Tülu 3",
+      "releaseDate": "2025-03-13",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Tülu 3.1 指令模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tulu-3.1-405b",
+      "displayName": "Tülu 3.1 405B",
+      "family": "Tülu 3",
+      "releaseDate": "2025-03-13",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "405B",
+      "description": "Tülu 3.1 旗舰模型，405B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-3-7b-base",
+      "displayName": "OLMo 3 7B Base",
+      "family": "OLMo 3",
+      "releaseDate": "2025-11-20",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 第三代基础模型，7B 参数，完全开放训练流程。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-3-7b-instruct",
+      "displayName": "OLMo 3 7B Instruct",
+      "family": "OLMo 3",
+      "releaseDate": "2025-11-20",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 3 7B 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-3-7b-think",
+      "displayName": "OLMo 3 7B Think",
+      "family": "OLMo 3",
+      "releaseDate": "2025-11-20",
+      "contextWindow": 65536,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "OLMo 3 的推理增强版本，7B 参数，输出思维链。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-3-32b-base",
+      "displayName": "OLMo 3 32B Base",
+      "family": "OLMo 3",
+      "releaseDate": "2025-11-20",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "OLMo 3 系列旗舰基础模型，32B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-3-32b-instruct",
+      "displayName": "OLMo 3 32B Instruct",
+      "family": "OLMo 3",
+      "releaseDate": "2025-11-20",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "OLMo 3 32B 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "olmo-3-32b-think",
+      "displayName": "OLMo 3 32B Think",
+      "family": "OLMo 3",
+      "releaseDate": "2025-11-20",
+      "contextWindow": 65536,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "OLMo 3 32B 的推理增强版本，输出思维链。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

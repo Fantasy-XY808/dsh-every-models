@@ -1,0 +1,4402 @@
+{
+  "name": "OpenAI",
+  "models": [
+    {
+      "id": "gpt-1",
+      "displayName": "GPT-1",
+      "family": "GPT-1",
+      "releaseDate": "2018-06-11",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "117M",
+      "description": "首个生成式预训练 Transformer 语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-2",
+      "displayName": "GPT-2",
+      "family": "GPT-2",
+      "releaseDate": "2019-02-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "大规模无监督语言模型，可续写长文本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-2-small",
+      "displayName": "GPT-2 Small",
+      "family": "GPT-2",
+      "releaseDate": "2019-02-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "124M",
+      "description": "生成式预训练 Transformer。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-2-medium",
+      "displayName": "GPT-2 Medium",
+      "family": "GPT-2",
+      "releaseDate": "2019-02-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "355M",
+      "description": "生成式预训练 Transformer。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-2-large",
+      "displayName": "GPT-2 Large",
+      "family": "GPT-2",
+      "releaseDate": "2019-02-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "774M",
+      "description": "生成式预训练 Transformer。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-2-xl",
+      "displayName": "GPT-2 XL",
+      "family": "GPT-2",
+      "releaseDate": "2019-02-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "生成式预训练 Transformer。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3",
+      "displayName": "GPT-3",
+      "family": "GPT-3",
+      "releaseDate": "2020-05-28",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "1750 亿参数自回归语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3-davinci",
+      "displayName": "GPT-3 Davinci",
+      "family": "GPT-3",
+      "releaseDate": "2020-05-28",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "少样本通用语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "davinci",
+      "displayName": "Davinci",
+      "family": "GPT-3",
+      "releaseDate": "2020-06-11",
+      "contextWindow": 2049,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "GPT-3 系列能力最强的基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "curie",
+      "displayName": "Curie",
+      "family": "GPT-3",
+      "releaseDate": "2020-06-11",
+      "contextWindow": 2049,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.7B",
+      "description": "GPT-3 系列中等规模基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "babbage",
+      "displayName": "Babbage",
+      "family": "GPT-3",
+      "releaseDate": "2020-06-11",
+      "contextWindow": 2049,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "GPT-3 系列小型基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ada",
+      "displayName": "Ada",
+      "family": "GPT-3",
+      "releaseDate": "2020-06-11",
+      "contextWindow": 2049,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "350M",
+      "description": "GPT-3 系列最小规模基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "clip-vit",
+      "displayName": "CLIP ViT",
+      "family": "CLIP",
+      "releaseDate": "2021-01-05",
+      "contextWindow": 77,
+      "maxOutput": 512,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "—",
+      "description": "图文对比学习模型。"
+    },
+    {
+      "id": "dall-e",
+      "displayName": "DALL-E",
+      "family": "DALL-E",
+      "releaseDate": "2021-01-05",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "12B",
+      "description": "文本到图像生成模型。"
+    },
+    {
+      "id": "codex",
+      "displayName": "Codex",
+      "family": "Codex",
+      "releaseDate": "2021-07-07",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-cushman-001",
+      "displayName": "Codex Cushman",
+      "family": "Codex",
+      "releaseDate": "2021-08-10",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "面向代码补全的专用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-davinci-001",
+      "displayName": "Codex Davinci 001",
+      "family": "Codex",
+      "releaseDate": "2021-08-10",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "Codex 首版代码生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "text-davinci-001",
+      "displayName": "Text Davinci 001",
+      "family": "InstructGPT",
+      "releaseDate": "2022-01-27",
+      "contextWindow": 2049,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "首批指令微调文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-davinci-002",
+      "displayName": "Codex Davinci 002",
+      "family": "Codex",
+      "releaseDate": "2022-03-15",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "能力增强的 Codex 代码模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "dall-e-2",
+      "displayName": "DALL·E 2",
+      "family": "DALL·E",
+      "releaseDate": "2022-04-06",
+      "contextWindow": 1000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "文本生成图像模型。"
+    },
+    {
+      "id": "text-davinci-002",
+      "displayName": "Text Davinci 002",
+      "family": "InstructGPT",
+      "releaseDate": "2022-06-01",
+      "contextWindow": 4097,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "指令微调与代码训练的文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "whisper-1",
+      "displayName": "Whisper",
+      "family": "Whisper",
+      "releaseDate": "2022-09-21",
+      "contextWindow": 448,
+      "maxOutput": 448,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.55B",
+      "description": "多语言语音识别与转写模型。"
+    },
+    {
+      "id": "whisper-large",
+      "displayName": "Whisper Large",
+      "family": "Whisper",
+      "releaseDate": "2022-09-21",
+      "contextWindow": 448,
+      "maxOutput": 448,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.55B",
+      "description": "语音识别与翻译模型。"
+    },
+    {
+      "id": "text-davinci-003",
+      "displayName": "Text Davinci 003",
+      "family": "InstructGPT",
+      "releaseDate": "2022-11-28",
+      "contextWindow": 4097,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "指令跟随能力更强的文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "text-embedding-ada-002",
+      "displayName": "Text Embedding Ada 002",
+      "family": "Embedding",
+      "releaseDate": "2022-12-15",
+      "contextWindow": 8191,
+      "maxOutput": 1536,
+      "modalities": [
+        "text"
+      ],
+      "description": "通用文本嵌入模型。"
+    },
+    {
+      "id": "gpt-3.5-turbo",
+      "displayName": "GPT-3.5 Turbo",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 16385,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "高性价比对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3.5-turbo-0301",
+      "displayName": "GPT-3.5 Turbo 0301",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "GPT-3.5 Turbo 首个快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4",
+      "displayName": "GPT-4",
+      "family": "GPT-4",
+      "releaseDate": "2023-03-14",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "多模态大语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4-0314",
+      "displayName": "GPT-4 0314",
+      "family": "GPT-4",
+      "releaseDate": "2023-03-14",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "GPT-4 首个快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4-32k",
+      "displayName": "GPT-4 32K",
+      "family": "GPT-4",
+      "releaseDate": "2023-03-14",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "32K 上下文版本的多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4-32k-0314",
+      "displayName": "GPT-4 32K 0314",
+      "family": "GPT-4",
+      "releaseDate": "2023-03-14",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "32K 上下文首版快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3.5-turbo-0613",
+      "displayName": "GPT-3.5 Turbo 0613",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-06-13",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "支持函数调用的快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3.5-turbo-16k",
+      "displayName": "GPT-3.5 Turbo 16K",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-06-13",
+      "contextWindow": 16385,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "长上下文对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3.5-turbo-16k-0613",
+      "displayName": "GPT-3.5 Turbo 16K 0613",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-06-13",
+      "contextWindow": 16385,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "16K 上下文快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4-0613",
+      "displayName": "GPT-4",
+      "family": "GPT-4",
+      "releaseDate": "2023-06-13",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "多模态大语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4-32k-0613",
+      "displayName": "GPT-4 32K 0613",
+      "family": "GPT-4",
+      "releaseDate": "2023-06-13",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "32K 上下文六月快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "davinci-002",
+      "displayName": "Davinci 002",
+      "family": "GPT-3",
+      "releaseDate": "2023-08-22",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "支持微调的基础文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "babbage-002",
+      "displayName": "Babbage 002",
+      "family": "GPT-3",
+      "releaseDate": "2023-08-22",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "支持微调的轻量基础文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3.5-turbo-instruct-0914",
+      "displayName": "GPT-3.5 Turbo Instruct 0914",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-09-14",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "指令补全模型快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-3.5-turbo-instruct",
+      "displayName": "GPT-3.5 Turbo Instruct",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-09-20",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向补全任务的指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "tts-1",
+      "displayName": "TTS-1",
+      "family": "TTS",
+      "releaseDate": "2023-11-06",
+      "contextWindow": 2000,
+      "maxOutput": 2000,
+      "modalities": [
+        "text"
+      ],
+      "description": "低延迟文本转语音模型。"
+    },
+    {
+      "id": "tts-1-hd",
+      "displayName": "TTS-1 HD",
+      "family": "TTS",
+      "releaseDate": "2023-11-06",
+      "contextWindow": 2000,
+      "maxOutput": 2000,
+      "modalities": [
+        "text"
+      ],
+      "description": "高音质文本转语音模型。"
+    },
+    {
+      "id": "dall-e-3",
+      "displayName": "DALL·E 3",
+      "family": "DALL·E",
+      "releaseDate": "2023-11-06",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "高质量文生图模型。"
+    },
+    {
+      "id": "gpt-3.5-turbo-1106",
+      "displayName": "GPT-3.5 Turbo 1106",
+      "family": "GPT-3.5",
+      "releaseDate": "2023-11-06",
+      "contextWindow": 16385,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "改进指令跟随的快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4-1106-preview",
+      "displayName": "GPT-4 1106 Preview",
+      "family": "GPT-4",
+      "releaseDate": "2023-11-06",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "支持视觉输入与长上下文的预览模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "text-moderation-latest",
+      "displayName": "Text Moderation",
+      "family": "Moderation",
+      "releaseDate": "2023-11-06",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本内容审核模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "whisper-large-v3",
+      "displayName": "Whisper Large v3",
+      "family": "Whisper",
+      "releaseDate": "2023-11-06",
+      "contextWindow": 448,
+      "maxOutput": 448,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.55B",
+      "description": "语音识别模型。"
+    },
+    {
+      "id": "text-embedding-3-small",
+      "displayName": "Text Embedding 3 Small",
+      "family": "Embedding",
+      "releaseDate": "2024-01-25",
+      "contextWindow": 8191,
+      "maxOutput": 1536,
+      "modalities": [
+        "text"
+      ],
+      "description": "高性价比文本嵌入模型。"
+    },
+    {
+      "id": "text-embedding-3-large",
+      "displayName": "Text Embedding 3 Large",
+      "family": "Embedding",
+      "releaseDate": "2024-01-25",
+      "contextWindow": 8191,
+      "maxOutput": 3072,
+      "modalities": [
+        "text"
+      ],
+      "description": "高精度多语言文本嵌入模型。"
+    },
+    {
+      "id": "gpt-3.5-turbo-0125",
+      "displayName": "GPT-3.5 Turbo 0125",
+      "family": "GPT-3.5",
+      "releaseDate": "2024-01-25",
+      "contextWindow": 16385,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "修复输出格式问题的快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4-0125-preview",
+      "displayName": "GPT-4 0125 Preview",
+      "family": "GPT-4",
+      "releaseDate": "2024-01-25",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "减少重复输出的预览版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4-turbo-preview",
+      "displayName": "GPT-4 Turbo Preview",
+      "family": "GPT-4",
+      "releaseDate": "2024-01-25",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "GPT-4 Turbo 预览别名。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4-turbo",
+      "displayName": "GPT-4 Turbo",
+      "family": "GPT-4",
+      "releaseDate": "2024-04-09",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "视觉增强的高吞吐 GPT-4 版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4-turbo-2024-04-09",
+      "displayName": "GPT-4 Turbo 2024-04-09",
+      "family": "GPT-4",
+      "releaseDate": "2024-04-09",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "~1.8T (reported)",
+      "description": "GPT-4 Turbo 正式快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o",
+      "displayName": "GPT-4o",
+      "family": "GPT-4o",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "原生多模态旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-2024-05-13",
+      "displayName": "GPT-4o",
+      "family": "GPT-4o",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "原生多模态首版快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-mini",
+      "displayName": "GPT-4o mini",
+      "family": "GPT-4o",
+      "releaseDate": "2024-07-18",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量原生多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-mini-2024-07-18",
+      "displayName": "GPT-4o mini 2024-07-18",
+      "family": "GPT-4o",
+      "releaseDate": "2024-07-18",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量多模态模型快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-2024-08-06",
+      "displayName": "GPT-4o 2024-08-06",
+      "family": "GPT-4o",
+      "releaseDate": "2024-08-06",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "支持结构化输出的快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "chatgpt-4o-latest",
+      "displayName": "ChatGPT-4o Latest",
+      "family": "GPT-4o",
+      "releaseDate": "2024-08-13",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "对话产品持续更新的多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o1-preview",
+      "displayName": "o1-preview",
+      "family": "o1",
+      "releaseDate": "2024-09-12",
+      "contextWindow": 128000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "description": "o1 系列早期推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o1-mini",
+      "displayName": "o1-mini",
+      "family": "o1",
+      "releaseDate": "2024-09-12",
+      "contextWindow": 128000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "description": "o1 系列轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "omni-moderation-latest",
+      "displayName": "Omni Moderation",
+      "family": "Moderation",
+      "releaseDate": "2024-09-26",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "多模态内容审核模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-audio-preview",
+      "displayName": "GPT-4o Audio Preview",
+      "family": "GPT-4o",
+      "releaseDate": "2024-10-01",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "支持语音输入输出的预览模型。"
+    },
+    {
+      "id": "gpt-4o-realtime-preview",
+      "displayName": "GPT-4o Realtime Preview",
+      "family": "GPT-4o",
+      "releaseDate": "2024-10-01",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "实时语音对话预览模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-2024-11-20",
+      "displayName": "GPT-4o 2024-11-20",
+      "family": "GPT-4o",
+      "releaseDate": "2024-11-20",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "创意写作增强的快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o1",
+      "displayName": "o1",
+      "family": "o1",
+      "releaseDate": "2024-12-05",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o1 系列完整推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sora",
+      "displayName": "Sora",
+      "family": "Sora",
+      "releaseDate": "2024-12-09",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "文本生成视频模型。"
+    },
+    {
+      "id": "gpt-4o-mini-audio-preview",
+      "displayName": "GPT-4o mini Audio Preview",
+      "family": "GPT-4o",
+      "releaseDate": "2024-12-17",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量语音输入输出预览模型。"
+    },
+    {
+      "id": "gpt-4o-mini-realtime-preview",
+      "displayName": "GPT-4o mini Realtime Preview",
+      "family": "GPT-4o",
+      "releaseDate": "2024-12-17",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量实时语音对话预览模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o1-2024-12-17",
+      "displayName": "o1 2024-12-17",
+      "family": "o1",
+      "releaseDate": "2024-12-17",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o1 十二月快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o3-mini",
+      "displayName": "o3-mini",
+      "family": "o3",
+      "releaseDate": "2025-01-31",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text"
+      ],
+      "description": "o3 系列轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4.5-preview",
+      "displayName": "GPT-4.5 Preview",
+      "family": "GPT-4.5",
+      "releaseDate": "2025-02-27",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "~5T (reported)",
+      "description": "规模更大的预训练大语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-search-preview",
+      "displayName": "GPT-4o Search Preview",
+      "family": "GPT-4o",
+      "releaseDate": "2025-03-11",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "集成网页检索的对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4o-mini-search-preview",
+      "displayName": "GPT-4o mini Search Preview",
+      "family": "GPT-4o",
+      "releaseDate": "2025-03-11",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量网页检索对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "computer-use-preview",
+      "displayName": "Computer Use Preview",
+      "family": "Computer Use",
+      "releaseDate": "2025-03-11",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "可操作图形界面的智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o1-pro",
+      "displayName": "o1 pro",
+      "family": "o1",
+      "releaseDate": "2025-03-19",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o1 系列高算力推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-4o-mini-tts",
+      "displayName": "GPT-4o mini TTS",
+      "family": "TTS",
+      "releaseDate": "2025-03-20",
+      "contextWindow": 2000,
+      "maxOutput": 2000,
+      "modalities": [
+        "text"
+      ],
+      "description": "可指令控制的语音合成模型。"
+    },
+    {
+      "id": "gpt-4o-transcribe",
+      "displayName": "GPT-4o Transcribe",
+      "family": "Transcribe",
+      "releaseDate": "2025-03-20",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "高精度语音转写模型。"
+    },
+    {
+      "id": "gpt-4o-mini-transcribe",
+      "displayName": "GPT-4o mini Transcribe",
+      "family": "Transcribe",
+      "releaseDate": "2025-03-20",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量语音转写模型。"
+    },
+    {
+      "id": "gpt-4.1",
+      "displayName": "GPT-4.1",
+      "family": "GPT-4.1",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 1047576,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "百万级上下文通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4.1-2025-04-14",
+      "displayName": "GPT-4.1 2025-04-14",
+      "family": "GPT-4.1",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 1047576,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-4.1 正式快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4.1-mini",
+      "displayName": "GPT-4.1 mini",
+      "family": "GPT-4.1",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 1047576,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量长上下文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4.1-mini-2025-04-14",
+      "displayName": "GPT-4.1 mini 2025-04-14",
+      "family": "GPT-4.1",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 1047576,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量长上下文模型快照。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-4.1-nano",
+      "displayName": "GPT-4.1 nano",
+      "family": "GPT-4.1",
+      "releaseDate": "2025-04-14",
+      "contextWindow": 1047576,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "最低延迟的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o3",
+      "displayName": "o3",
+      "family": "o3",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o3 系列通用推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o4-mini",
+      "displayName": "o4-mini",
+      "family": "o4",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o4 系列轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-image-1",
+      "displayName": "GPT Image 1",
+      "family": "GPT Image",
+      "releaseDate": "2025-04-23",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "原生多模态图像生成模型。"
+    },
+    {
+      "id": "codex-mini-latest",
+      "displayName": "Codex mini",
+      "family": "Codex",
+      "releaseDate": "2025-05-16",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text"
+      ],
+      "description": "Codex 系列代码推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o3-pro",
+      "displayName": "o3 pro",
+      "family": "o3",
+      "releaseDate": "2025-06-10",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o3 系列高算力推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "o3-deep-research",
+      "displayName": "o3 Deep Research",
+      "family": "o3",
+      "releaseDate": "2025-06-26",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o3 系列深度研究模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "o4-mini-deep-research",
+      "displayName": "o4-mini Deep Research",
+      "family": "o4",
+      "releaseDate": "2025-06-26",
+      "contextWindow": 200000,
+      "maxOutput": 100000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "o4 系列深度研究模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "displayName": "gpt-oss-120b",
+      "family": "gpt-oss",
+      "releaseDate": "2025-08-05",
+      "contextWindow": 131072,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "117B total / 5.1B active",
+      "description": "开放权重推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-oss-20b",
+      "displayName": "gpt-oss-20b",
+      "family": "gpt-oss",
+      "releaseDate": "2025-08-05",
+      "contextWindow": 131072,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "21B total / 3.6B active",
+      "description": "可在本地部署的开放权重模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5",
+      "displayName": "GPT-5",
+      "family": "GPT-5",
+      "releaseDate": "2025-08-07",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5 系列旗舰推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5-2025-08-07",
+      "displayName": "GPT-5 2025-08-07",
+      "family": "GPT-5",
+      "releaseDate": "2025-08-07",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5 八月快照版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5-mini",
+      "displayName": "GPT-5 mini",
+      "family": "GPT-5",
+      "releaseDate": "2025-08-07",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5 系列轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5-nano",
+      "displayName": "GPT-5 nano",
+      "family": "GPT-5",
+      "releaseDate": "2025-08-07",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5 系列最低延迟推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5-chat-latest",
+      "displayName": "GPT-5 Chat",
+      "family": "GPT-5",
+      "releaseDate": "2025-08-07",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "对话产品使用的非推理版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-audio",
+      "displayName": "GPT Audio",
+      "family": "GPT Audio",
+      "releaseDate": "2025-08-28",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "语音对话模型。"
+    },
+    {
+      "id": "gpt-realtime",
+      "displayName": "GPT Realtime",
+      "family": "Realtime",
+      "releaseDate": "2025-08-28",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "低延迟实时多模态对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5-codex",
+      "displayName": "GPT-5-Codex",
+      "family": "GPT-5",
+      "releaseDate": "2025-09-15",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5 系列代码推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-image-1-mini",
+      "displayName": "GPT Image 1 mini",
+      "family": "GPT Image",
+      "releaseDate": "2025-09-26",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量图像生成模型。"
+    },
+    {
+      "id": "sora-2",
+      "displayName": "Sora 2",
+      "family": "Sora",
+      "releaseDate": "2025-09-30",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "第二代视频生成模型。"
+    },
+    {
+      "id": "sora-2-pro",
+      "displayName": "Sora 2 Pro",
+      "family": "Sora",
+      "releaseDate": "2025-09-30",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "高画质视频生成模型。"
+    },
+    {
+      "id": "gpt-5-pro",
+      "displayName": "GPT-5 pro",
+      "family": "GPT-5",
+      "releaseDate": "2025-10-06",
+      "contextWindow": 400000,
+      "maxOutput": 272000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5 系列高算力推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-audio-mini",
+      "displayName": "GPT Audio mini",
+      "family": "GPT Audio",
+      "releaseDate": "2025-10-06",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量语音对话模型。"
+    },
+    {
+      "id": "gpt-realtime-mini",
+      "displayName": "GPT Realtime mini",
+      "family": "Realtime",
+      "releaseDate": "2025-10-06",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量实时对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5-image",
+      "displayName": "GPT-5 Image",
+      "family": "GPT-5",
+      "releaseDate": "2025-10-14",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "支持图像生成的推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5-image-mini",
+      "displayName": "GPT-5 Image mini",
+      "family": "GPT-5",
+      "releaseDate": "2025-10-16",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "轻量图像生成推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-oss-safeguard-20b",
+      "displayName": "gpt-oss-safeguard-20b",
+      "family": "gpt-oss",
+      "releaseDate": "2025-10-29",
+      "contextWindow": 131072,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "21B total / 3.6B active",
+      "description": "面向安全分类的开放权重模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.1",
+      "displayName": "GPT-5.1",
+      "family": "GPT-5.1",
+      "releaseDate": "2025-11-13",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.1 系列旗舰推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.1-codex",
+      "displayName": "GPT-5.1-Codex",
+      "family": "GPT-5.1",
+      "releaseDate": "2025-11-13",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.1 系列代码推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.1-codex-mini",
+      "displayName": "GPT-5.1-Codex-Mini",
+      "family": "GPT-5.1",
+      "releaseDate": "2025-11-13",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.1 系列轻量代码模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-image-1.5",
+      "displayName": "GPT Image 1.5",
+      "family": "GPT Image",
+      "releaseDate": "2025-11-25",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "图像生成与编辑模型。"
+    },
+    {
+      "id": "gpt-5.1-codex-max",
+      "displayName": "GPT-5.1-Codex-Max",
+      "family": "GPT-5.1",
+      "releaseDate": "2025-12-04",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.1 系列高吞吐代码模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.2",
+      "displayName": "GPT-5.2",
+      "family": "GPT-5.2",
+      "releaseDate": "2025-12-11",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.2 系列旗舰推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.2-chat",
+      "displayName": "GPT-5.2 Chat",
+      "family": "GPT-5.2",
+      "releaseDate": "2025-12-11",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "对话优化的非推理版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.2-pro",
+      "displayName": "GPT-5.2 pro",
+      "family": "GPT-5.2",
+      "releaseDate": "2025-12-11",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.2 系列高算力推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "chatgpt-image-latest",
+      "displayName": "ChatGPT Image",
+      "family": "GPT Image",
+      "releaseDate": "2025-12-16",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "对话场景图像生成模型。"
+    },
+    {
+      "id": "gpt-5.2-codex",
+      "displayName": "GPT-5.2-Codex",
+      "family": "GPT-5.2",
+      "releaseDate": "2026-01-14",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.2 系列代码推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.3-codex",
+      "displayName": "GPT-5.3-Codex",
+      "family": "GPT-5.3",
+      "releaseDate": "2026-02-05",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.3 系列代码推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.3-codex-spark",
+      "displayName": "GPT-5.3-Codex-Spark",
+      "family": "GPT-5.3",
+      "releaseDate": "2026-02-05",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.3 系列低延迟代码模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.4",
+      "displayName": "GPT-5.4",
+      "family": "GPT-5.4",
+      "releaseDate": "2026-03-05",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.4 系列旗舰推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.4-pro",
+      "displayName": "GPT-5.4 pro",
+      "family": "GPT-5.4",
+      "releaseDate": "2026-03-05",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.4 系列高算力推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gpt-5.4-mini",
+      "displayName": "GPT-5.4 mini",
+      "family": "GPT-5.4",
+      "releaseDate": "2026-03-17",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.4 系列轻量推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.4-nano",
+      "displayName": "GPT-5.4 nano",
+      "family": "GPT-5.4",
+      "releaseDate": "2026-03-17",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.4 系列最低延迟推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-image-2",
+      "displayName": "GPT Image 2",
+      "family": "GPT Image",
+      "releaseDate": "2026-04-21",
+      "contextWindow": 4000,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "第二代图像生成模型。"
+    },
+    {
+      "id": "gpt-5.4-image-2",
+      "displayName": "GPT-5.4 Image 2",
+      "family": "GPT-5.4",
+      "releaseDate": "2026-04-21",
+      "contextWindow": 272000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "支持图像生成的推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.5",
+      "displayName": "GPT-5.5",
+      "family": "GPT-5.5",
+      "releaseDate": "2026-04-23",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.5 系列旗舰推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.5-pro",
+      "displayName": "GPT-5.5 pro",
+      "family": "GPT-5.5",
+      "releaseDate": "2026-04-23",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.5 系列高算力推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.1",
+      "displayName": "GPT-6.1",
+      "family": "GPT-6",
+      "releaseDate": "2026-05-01",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "新一代通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.1-mini",
+      "displayName": "GPT-6.1 Mini",
+      "family": "GPT-6",
+      "releaseDate": "2026-05-01",
+      "contextWindow": 500000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "轻量通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-chat-latest",
+      "displayName": "GPT Chat Latest",
+      "family": "GPT Chat",
+      "releaseDate": "2026-05-05",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "对话产品持续更新的通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-realtime-2.1",
+      "displayName": "GPT Realtime 2.1",
+      "family": "Realtime",
+      "releaseDate": "2026-07-06",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "实时多模态推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-5.6",
+      "displayName": "GPT-5.6",
+      "family": "GPT-5.6",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.6 系列旗舰推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "displayName": "GPT-5.6 Luna",
+      "family": "GPT-5.6",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.6 Luna 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.6-luna-pro",
+      "displayName": "GPT-5.6 Luna pro",
+      "family": "GPT-5.6",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.6 Luna 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "displayName": "GPT-5.6 Sol",
+      "family": "GPT-5.6",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.6 Sol 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.6-sol-pro",
+      "displayName": "GPT-5.6 Sol pro",
+      "family": "GPT-5.6",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.6 Sol 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "displayName": "GPT-5.6 Terra",
+      "family": "GPT-5.6",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.6 Terra 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-5.6-terra-pro",
+      "displayName": "GPT-5.6 Terra pro",
+      "family": "GPT-5.6",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-5.6 Terra 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-daybreak-blue-latest",
+      "displayName": "Daybreak Blue",
+      "family": "Daybreak",
+      "releaseDate": "2026-08-07",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "Daybreak Blue 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-daybreak-red-latest",
+      "displayName": "Daybreak Red",
+      "family": "Daybreak",
+      "releaseDate": "2026-08-07",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "Daybreak Red 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "minimal",
+            "name": "Minimal"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-6.2",
+      "displayName": "GPT-6.2",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-01",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "新一代通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "displayName": "GPT-6 Astra",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-04",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6 Astra 旗舰推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-astra-pro",
+      "displayName": "GPT-6 Astra pro",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-04",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6 Astra 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "displayName": "GPT-6 Luna",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-22",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6 Luna 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-luna-pro",
+      "displayName": "GPT-6 Luna pro",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-22",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6 Luna 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "displayName": "GPT-6 Sol",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-22",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6 Sol 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-sol-pro",
+      "displayName": "GPT-6 Sol pro",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-22",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6 Sol 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "displayName": "GPT-6.1 Sol",
+      "family": "GPT-6.1",
+      "releaseDate": "2026-09-29",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6.1 Sol 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.1-sol-pro",
+      "displayName": "GPT-6.1 Sol pro",
+      "family": "GPT-6.1",
+      "releaseDate": "2026-09-29",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6.1 Sol 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "displayName": "GPT-6.1 Terra",
+      "family": "GPT-6.1",
+      "releaseDate": "2026-10-26",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6.1 Terra 推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.1-terra-pro",
+      "displayName": "GPT-6.1 Terra pro",
+      "family": "GPT-6.1",
+      "releaseDate": "2026-10-26",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "GPT-6.1 Terra 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-terra",
+      "displayName": "GPT-6 Terra",
+      "family": "GPT-6",
+      "releaseDate": "2026-09-23",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "计算机操作模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6-cyber",
+      "displayName": "GPT-6 Cyber",
+      "family": "GPT-6 Cyber",
+      "releaseDate": "2026-11-05",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "安全与漏洞研究模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "displayName": "GPT-6.2 Astra",
+      "family": "GPT-6.2",
+      "releaseDate": "2026-11-10",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "新一代旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

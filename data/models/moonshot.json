@@ -1,0 +1,920 @@
+{
+  "name": "Moonshot AI",
+  "models": [
+    {
+      "id": "kimi-chat",
+      "displayName": "Kimi Chat",
+      "family": "Kimi",
+      "releaseDate": "2023-10-09",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长上下文对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "moonshot-v1-8k",
+      "displayName": "Moonshot v1 8K",
+      "family": "Moonshot v1",
+      "releaseDate": "2023-11-16",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Moonshot 第一代对话模型，支持 8K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "moonshot-v1-32k",
+      "displayName": "Moonshot v1 32K",
+      "family": "Moonshot v1",
+      "releaseDate": "2023-11-16",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长上下文对话模型，支持 32K 输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "moonshot-v1-128k",
+      "displayName": "Moonshot v1 128K",
+      "family": "Moonshot v1",
+      "releaseDate": "2023-11-16",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "超长上下文对话模型，面向长文档处理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "moonshot-v1-8k-vision-preview",
+      "displayName": "Moonshot v1 8K Vision Preview",
+      "family": "Moonshot v1",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视觉理解模型，支持图像描述与问答。"
+    },
+    {
+      "id": "moonshot-v1-32k-vision-preview",
+      "displayName": "Moonshot v1 32K Vision Preview",
+      "family": "Moonshot v1",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视觉理解模型，支持长图文输入。"
+    },
+    {
+      "id": "moonshot-v1-128k-vision-preview",
+      "displayName": "Moonshot v1 128K Vision Preview",
+      "family": "Moonshot v1",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视觉理解模型，支持超长文档与图像。"
+    },
+    {
+      "id": "moonshot-v1-auto",
+      "displayName": "Moonshot v1 Auto",
+      "family": "Moonshot v1",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "自动上下文模型，按输入长度选择上下文规格。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-thinking-preview",
+      "displayName": "Kimi Thinking Preview",
+      "family": "Kimi",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "思考模型预览版本，面向数学与推理任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-vl",
+      "displayName": "Kimi VL",
+      "family": "Kimi VL",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k1.5",
+      "displayName": "Kimi K1.5",
+      "family": "Kimi K1.5",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态推理模型，支持长链思考与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k1",
+      "displayName": "Kimi K1",
+      "family": "Kimi K1",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "强化学习推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-latest",
+      "displayName": "Kimi Latest",
+      "family": "Kimi",
+      "releaseDate": "2025-02-14",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Kimi 对话模型，支持长文本理解与联网问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-thinking",
+      "displayName": "Kimi Thinking",
+      "family": "Kimi",
+      "releaseDate": "2025-04-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "深度思考模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-vl-a3b-instruct",
+      "displayName": "Kimi-VL-A3B-Instruct",
+      "family": "Kimi-VL",
+      "releaseDate": "2025-04-11",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "16B (2.8B 激活)",
+      "description": "开源视觉语言模型，支持图像与视频理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-vl-a3b-thinking",
+      "displayName": "Kimi-VL-A3B-Thinking",
+      "family": "Kimi-VL",
+      "releaseDate": "2025-04-11",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "16B (2.8B 激活)",
+      "description": "开源视觉推理模型，支持图像链式思考。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-audio-7b",
+      "displayName": "Kimi-Audio-7B",
+      "family": "Kimi-Audio",
+      "releaseDate": "2025-04-25",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源音频模型，支持语音理解与生成。"
+    },
+    {
+      "id": "kimi-dev-72b",
+      "displayName": "Kimi-Dev-72B",
+      "family": "Kimi-Dev",
+      "releaseDate": "2025-06-17",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "72B",
+      "description": "开源代码模型，面向软件工程任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2",
+      "displayName": "Kimi K2",
+      "family": "Kimi K2",
+      "releaseDate": "2025-07-11",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "开源旗舰模型，面向智能体与代码任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2-0711-preview",
+      "displayName": "Kimi K2 0711 Preview",
+      "family": "Kimi K2",
+      "releaseDate": "2025-07-11",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "Kimi K2 预览版本，开放 API 调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2-base",
+      "displayName": "Kimi K2 Base",
+      "family": "Kimi K2",
+      "releaseDate": "2025-07-11",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "Kimi K2 开源基座模型，面向继续预训练。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2-instruct",
+      "displayName": "Kimi K2 Instruct",
+      "family": "Kimi K2",
+      "releaseDate": "2025-07-11",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "Kimi K2 开源指令模型，支持工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2-turbo-preview",
+      "displayName": "Kimi K2 Turbo Preview",
+      "family": "Kimi K2",
+      "releaseDate": "2025-08-01",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "Kimi K2 加速版本，提供更高生成速度。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2-0905-preview",
+      "displayName": "Kimi K2 0905 Preview",
+      "family": "Kimi K2",
+      "releaseDate": "2025-09-05",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "Kimi K2 九月版本，增强代码与前端能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-linear-48b-a3b",
+      "displayName": "Kimi Linear 48B A3B",
+      "family": "Kimi Linear",
+      "releaseDate": "2025-10-30",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "48B (3B 激活)",
+      "description": "开源线性注意力模型，支持百万级上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2-thinking",
+      "displayName": "Kimi K2 Thinking",
+      "family": "Kimi K2",
+      "releaseDate": "2025-11-06",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "深度思考模型，支持长链推理与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2-thinking-turbo",
+      "displayName": "Kimi K2 Thinking Turbo",
+      "family": "Kimi K2",
+      "releaseDate": "2025-11-06",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T (32B 激活)",
+      "description": "思考模型加速版本，面向高并发推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k2.5",
+      "displayName": "Kimi K2.5",
+      "family": "Kimi K2.5",
+      "releaseDate": "2025-12-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长上下文通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "displayName": "Kimi K3",
+      "family": "Kimi K3",
+      "releaseDate": "2026-06-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长上下文推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "kimi-k3-thinking",
+      "displayName": "Kimi K3 Thinking",
+      "family": "Kimi K3",
+      "releaseDate": "2026-06-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长上下文推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "displayName": "Kimi K3.1 Pro",
+      "family": "Kimi K3.1",
+      "releaseDate": "2026-11-11",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "编程与智能体旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro-highspeed",
+      "displayName": "Kimi K3.1 Pro Highspeed",
+      "family": "Kimi K3.1",
+      "releaseDate": "2026-11-11",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高速编程与智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

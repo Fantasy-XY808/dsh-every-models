@@ -1,0 +1,18 @@
+{
+  "name": "Dharma AI",
+  "models": [
+    {
+      "id": "dharma-field-extractor",
+      "displayName": "Dharma Field Extractor",
+      "family": "Dharma",
+      "releaseDate": "2026-11-05",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "文档字段抽取模型。"
+    }
+  ]
+}

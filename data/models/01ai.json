@@ -1,0 +1,696 @@
+{
+  "name": "01.AI",
+  "models": [
+    {
+      "id": "yi-6b",
+      "displayName": "Yi-6B",
+      "family": "Yi",
+      "releaseDate": "2023-11-02",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源双语基座模型，6B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "yi-6b-chat",
+      "displayName": "Yi-6B-Chat",
+      "family": "Yi",
+      "releaseDate": "2023-11-02",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源对话模型，支持中英双语问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "yi-34b",
+      "displayName": "Yi-34B",
+      "family": "Yi",
+      "releaseDate": "2023-11-02",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "开源双语基座模型，34B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "yi-34b-chat",
+      "displayName": "Yi-34B-Chat",
+      "family": "Yi",
+      "releaseDate": "2023-11-02",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "开源对话模型，面向通用助手场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "yi-vl-6b",
+      "displayName": "Yi-VL-6B",
+      "family": "Yi-VL",
+      "releaseDate": "2024-01-23",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "6B",
+      "description": "开源视觉语言模型，支持图文问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-vl-34b",
+      "displayName": "Yi-VL-34B",
+      "family": "Yi-VL",
+      "releaseDate": "2024-01-23",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "34B",
+      "description": "开源视觉语言模型，支持图像描述与推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-34b-200k",
+      "displayName": "Yi-34B-200K",
+      "family": "Yi",
+      "releaseDate": "2024-01-23",
+      "contextWindow": 204800,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "开源长上下文模型，支持 200K 输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-9b",
+      "displayName": "Yi 9B",
+      "family": "Yi",
+      "releaseDate": "2024-03-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-large",
+      "displayName": "Yi-Large",
+      "family": "Yi",
+      "releaseDate": "2024-03-14",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Yi 大模型旗舰版本，面向复杂任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-medium",
+      "displayName": "Yi-Medium",
+      "family": "Yi",
+      "releaseDate": "2024-03-14",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Yi 中等规模模型，平衡性能与成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-vision",
+      "displayName": "Yi-Vision",
+      "family": "Yi",
+      "releaseDate": "2024-03-14",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Yi 视觉模型，支持图像理解与问答。"
+    },
+    {
+      "id": "yi-vl-plus",
+      "displayName": "Yi-VL-Plus",
+      "family": "Yi-VL",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视觉语言模型，支持图像问答与文档识别。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-1.5-6b",
+      "displayName": "Yi-1.5-6B",
+      "family": "Yi-1.5",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源基座模型，增强数学与代码能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-1.5-6b-chat",
+      "displayName": "Yi-1.5-6B-Chat",
+      "family": "Yi-1.5",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6B",
+      "description": "开源对话模型，面向通用问答与创作。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-1.5-9b",
+      "displayName": "Yi-1.5-9B",
+      "family": "Yi-1.5",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源基座模型，提升推理与代码表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-1.5-9b-chat",
+      "displayName": "Yi-1.5-9B-Chat",
+      "family": "Yi-1.5",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源对话模型，支持多语言问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-1.5-34b",
+      "displayName": "Yi-1.5-34B",
+      "family": "Yi-1.5",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "开源基座模型，支持 32K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-1.5-34b-chat",
+      "displayName": "Yi-1.5-34B-Chat",
+      "family": "Yi-1.5",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "开源对话模型，面向复杂指令与推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-large-turbo",
+      "displayName": "Yi-Large-Turbo",
+      "family": "Yi",
+      "releaseDate": "2024-05-13",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Yi 大模型加速版本，降低推理延迟。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-coder-1.5b",
+      "displayName": "Yi-Coder-1.5B",
+      "family": "Yi-Coder",
+      "releaseDate": "2024-09-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "开源代码模型，支持多语言代码生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-coder-1.5b-chat",
+      "displayName": "Yi-Coder-1.5B-Chat",
+      "family": "Yi-Coder",
+      "releaseDate": "2024-09-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "开源代码对话模型，支持代码补全与解释。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-coder-9b",
+      "displayName": "Yi-Coder-9B",
+      "family": "Yi-Coder",
+      "releaseDate": "2024-09-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源代码模型，支持长代码上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-coder-9b-chat",
+      "displayName": "Yi-Coder-9B-Chat",
+      "family": "Yi-Coder",
+      "releaseDate": "2024-09-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "开源代码对话模型，面向软件开发任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "yi-lightning",
+      "displayName": "Yi-Lightning",
+      "family": "Yi",
+      "releaseDate": "2024-10-16",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Yi 高速模型，面向低延迟对话场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

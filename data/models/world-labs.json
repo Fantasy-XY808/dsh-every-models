@@ -1,0 +1,19 @@
+{
+  "name": "World Labs",
+  "models": [
+    {
+      "id": "atlas",
+      "displayName": "Atlas",
+      "family": "Atlas",
+      "releaseDate": "2026-11-14",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "世界模型。"
+    }
+  ]
+}

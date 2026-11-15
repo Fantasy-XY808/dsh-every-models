@@ -1,0 +1,846 @@
+{
+  "name": "MiniMax",
+  "models": [
+    {
+      "id": "abab5.5",
+      "displayName": "abab5.5",
+      "family": "abab",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "abab5.5-chat",
+      "displayName": "abab5.5-chat",
+      "family": "abab",
+      "releaseDate": "2023-08-17",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "第一代开放对话模型，面向中文通用问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "abab6-chat",
+      "displayName": "abab6-chat",
+      "family": "abab",
+      "releaseDate": "2023-12-20",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "MoE 架构对话模型，提升复杂指令跟随能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "abab6",
+      "displayName": "abab6",
+      "family": "abab",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minimax-voice",
+      "displayName": "MiniMax Voice",
+      "family": "MiniMax Voice",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "语音合成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "abab5.5s-chat",
+      "displayName": "abab5.5s-chat",
+      "family": "abab",
+      "releaseDate": "2024-01-15",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "对话模型加速版本，降低响应延迟。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "abab6.5",
+      "displayName": "abab6.5",
+      "family": "abab",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "abab6.5s",
+      "displayName": "abab6.5s",
+      "family": "abab",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高速对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hailuo-ai",
+      "displayName": "Hailuo AI",
+      "family": "Hailuo",
+      "releaseDate": "2024-04-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视频生成模型。"
+    },
+    {
+      "id": "abab6.5-chat",
+      "displayName": "abab6.5-chat",
+      "family": "abab",
+      "releaseDate": "2024-04-17",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "对话模型，支持长上下文与多轮对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "abab6.5s-chat",
+      "displayName": "abab6.5s-chat",
+      "family": "abab",
+      "releaseDate": "2024-04-17",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "对话模型轻量版本，面向高频调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "abab6.5g-chat",
+      "displayName": "abab6.5g-chat",
+      "family": "abab",
+      "releaseDate": "2024-06-12",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高性价比对话模型，面向通用文本任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "abab7",
+      "displayName": "abab7",
+      "family": "abab",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "minimax-speech-01",
+      "displayName": "MiniMax Speech 01",
+      "family": "MiniMax Speech",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "语音合成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-video-01",
+      "displayName": "MiniMax Video-01",
+      "family": "Video",
+      "releaseDate": "2024-08-31",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文生视频模型，支持短视频生成与镜头控制。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-text-01",
+      "displayName": "MiniMax-Text-01",
+      "family": "MiniMax-01",
+      "releaseDate": "2025-01-15",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "456B (45.9B 激活)",
+      "description": "开源文本模型，支持百万级上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-vl-01",
+      "displayName": "MiniMax-VL-01",
+      "family": "MiniMax-01",
+      "releaseDate": "2025-01-15",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "456B (45.9B 激活)",
+      "description": "开源多模态模型，支持长视频与图像理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-speech-02",
+      "displayName": "MiniMax Speech-02",
+      "family": "Speech",
+      "releaseDate": "2025-04-16",
+      "contextWindow": 5000,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "语音合成模型，支持多语种与音色克隆。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-m1",
+      "displayName": "MiniMax-M1",
+      "family": "MiniMax-M1",
+      "releaseDate": "2025-06-16",
+      "contextWindow": 1000000,
+      "maxOutput": 81920,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "456B (45.9B 激活)",
+      "description": "开源推理模型，支持百万上下文与深度思考。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-m1-40k",
+      "displayName": "MiniMax-M1-40k",
+      "family": "MiniMax-M1",
+      "releaseDate": "2025-06-16",
+      "contextWindow": 40960,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "456B (45.9B 激活)",
+      "description": "推理模型短上下文版本，面向轻量推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-m1-80k",
+      "displayName": "MiniMax-M1-80k",
+      "family": "MiniMax-M1",
+      "releaseDate": "2025-06-16",
+      "contextWindow": 81920,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "456B (45.9B 激活)",
+      "description": "推理模型中上下文版本，平衡效果与成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "hailuo-02",
+      "displayName": "Hailuo 02",
+      "family": "Hailuo",
+      "releaseDate": "2025-06-17",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "视频生成模型，提升动作连贯性与画面质量。"
+    },
+    {
+      "id": "minimax-m2",
+      "displayName": "MiniMax-M2",
+      "family": "MiniMax-M2",
+      "releaseDate": "2025-10-27",
+      "contextWindow": 204800,
+      "maxOutput": 131072,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "230B (10B 激活)",
+      "description": "开源推理模型，面向编码与智能体任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-m3",
+      "displayName": "MiniMax M3",
+      "family": "MiniMax M3",
+      "releaseDate": "2026-05-01",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长上下文推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-h3-image",
+      "displayName": "MiniMax H3-Image",
+      "family": "H3",
+      "releaseDate": "2026-11-11",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "4K 图像生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "displayName": "MiniMax M3.1 Flash",
+      "family": "MiniMax M3.1",
+      "releaseDate": "2026-11-01",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "开源高速推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

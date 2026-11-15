@@ -1,0 +1,277 @@
+{
+  "name": "Voyage AI",
+  "models": [
+    {
+      "id": "voyage-01",
+      "displayName": "Voyage 01",
+      "family": "Voyage",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "voyage-lite-01",
+      "displayName": "Voyage Lite 01",
+      "family": "Voyage Lite",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "voyage-02",
+      "displayName": "Voyage 02",
+      "family": "Voyage",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "voyage-03",
+      "displayName": "Voyage 03",
+      "family": "Voyage",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voyage-code-2",
+      "displayName": "Voyage Code 2",
+      "family": "Voyage Code",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "代码嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voyage-finance-2",
+      "displayName": "Voyage Finance 2",
+      "family": "Voyage Finance",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "金融文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voyage-law-2",
+      "displayName": "Voyage Law 2",
+      "family": "Voyage Law",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "法律文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voyage-multimodal-3",
+      "displayName": "Voyage Multimodal 3",
+      "family": "Voyage Multimodal",
+      "releaseDate": "2024-11-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voyage-code-3",
+      "displayName": "Voyage Code 3",
+      "family": "Voyage Code",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "代码嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voyage-embed",
+      "displayName": "Voyage Embed",
+      "family": "Voyage",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用嵌入模型。"
+    }
+  ]
+}

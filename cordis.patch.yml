@@ -1,0 +1,13 @@
+- insert:
+    - id: dsh-every-models
+      name: 'dsh-every-models'
+      config: {}
+# Tell the optional usage/balance plugin that the catalog's DeepSeek group is
+# the same account source as the official route. A user-level usage-state row
+# still overrides this base mapping.
+- id: usage-state
+  config:
+    providers:
+      dsh-every-models-v-deepseek:
+        sourceId: deepseek
+        mode: account

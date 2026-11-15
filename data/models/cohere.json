@@ -1,0 +1,1131 @@
+{
+  "name": "Cohere",
+  "models": [
+    {
+      "id": "xlarge",
+      "displayName": "Xlarge",
+      "family": "Generate",
+      "releaseDate": "2021-11-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B",
+      "description": "早期大规模文本生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "medium",
+      "displayName": "Medium",
+      "family": "Generate",
+      "releaseDate": "2021-11-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "description": "早期中等规模文本生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "small",
+      "displayName": "Small",
+      "family": "Generate",
+      "releaseDate": "2021-11-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "description": "早期轻量文本生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "command",
+      "displayName": "Command",
+      "family": "Command",
+      "releaseDate": "2023-06-14",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "52B",
+      "description": "指令跟随对话生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "command-light",
+      "displayName": "Command Light",
+      "family": "Command",
+      "releaseDate": "2023-06-14",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量快速对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "command-nightly",
+      "displayName": "Command Nightly",
+      "family": "Command",
+      "releaseDate": "2023-06-14",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "每日更新的实验版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "command-light-nightly",
+      "displayName": "Command Light Nightly",
+      "family": "Command",
+      "releaseDate": "2023-06-14",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量实验版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "command-r-03-2024",
+      "displayName": "Command R 03-2024",
+      "family": "Command R",
+      "releaseDate": "2024-03-11",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "35B",
+      "description": "检索增强与工具调用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-r",
+      "displayName": "Command R",
+      "family": "Command R",
+      "releaseDate": "2024-03-11",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "35B",
+      "description": "Command R 三月版本别名。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-r-plus-04-2024",
+      "displayName": "Command R+ 04-2024",
+      "family": "Command R+",
+      "releaseDate": "2024-04-04",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "104B",
+      "description": "大规模检索增强对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-r-plus",
+      "displayName": "Command R+",
+      "family": "Command R+",
+      "releaseDate": "2024-04-04",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "104B",
+      "description": "Command R+ 四月版本别名。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-r-08-2024",
+      "displayName": "Command R 08-2024",
+      "family": "Command R",
+      "releaseDate": "2024-08-30",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "35B",
+      "description": "性能更新的检索增强模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-r-plus-08-2024",
+      "displayName": "Command R+ 08-2024",
+      "family": "Command R+",
+      "releaseDate": "2024-08-30",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "104B",
+      "description": "性能更新的大规模 RAG 模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-r7b-12-2024",
+      "displayName": "Command R7B 12-2024",
+      "family": "Command R",
+      "releaseDate": "2024-12-13",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "小型化检索增强多语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-r7b-arabic-02-2025",
+      "displayName": "Command R7B Arabic",
+      "family": "Command R",
+      "releaseDate": "2025-02-27",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "面向阿拉伯语的检索增强模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-a-03-2025",
+      "displayName": "Command A",
+      "family": "Command A",
+      "releaseDate": "2025-03-13",
+      "contextWindow": 256000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向智能体与 RAG 的旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-a-vision-07-2025",
+      "displayName": "Command A Vision",
+      "family": "Command A",
+      "releaseDate": "2025-07-31",
+      "contextWindow": 128000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "支持图像输入的企业多模态模型。"
+    },
+    {
+      "id": "command-a-reasoning-08-2025",
+      "displayName": "Command A Reasoning",
+      "family": "Command A",
+      "releaseDate": "2025-08-21",
+      "contextWindow": 256000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text"
+      ],
+      "description": "带推理过程的旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-a-translate-08-2025",
+      "displayName": "Command A Translate",
+      "family": "Command A",
+      "releaseDate": "2025-08-28",
+      "contextWindow": 8000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text"
+      ],
+      "description": "多语言机器翻译专用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "command-a-plus-05-2026",
+      "displayName": "Command A+",
+      "family": "Command A",
+      "releaseDate": "2026-05-20",
+      "contextWindow": 128000,
+      "maxOutput": 64000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "混合专家多模态推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "north-mini-code-1.0",
+      "displayName": "North Mini Code",
+      "family": "North",
+      "releaseDate": "2026-06-09",
+      "contextWindow": 256000,
+      "maxOutput": 64000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B total / 3B active",
+      "description": "智能体式编码模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "north-small-translate-1.0",
+      "displayName": "North Small Translate",
+      "family": "North",
+      "releaseDate": "2026-09-09",
+      "contextWindow": 32768,
+      "maxOutput": 16000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "218B total / 25B active",
+      "description": "覆盖五十余种语言的翻译模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "c4ai-aya-23-8b",
+      "displayName": "Aya 23 8B",
+      "family": "Aya",
+      "releaseDate": "2024-05-23",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "多语言开放权重模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "c4ai-aya-23-35b",
+      "displayName": "Aya 23 35B",
+      "family": "Aya",
+      "releaseDate": "2024-05-23",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "35B",
+      "description": "大规模多语言开放权重模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "c4ai-aya-expanse-8b",
+      "displayName": "Aya Expanse 8B",
+      "family": "Aya",
+      "releaseDate": "2024-10-24",
+      "contextWindow": 8192,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "覆盖二十三种语言的轻量模型。"
+    },
+    {
+      "id": "c4ai-aya-expanse-32b",
+      "displayName": "Aya Expanse 32B",
+      "family": "Aya",
+      "releaseDate": "2024-10-24",
+      "contextWindow": 128000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "覆盖二十三种语言的多语言模型。"
+    },
+    {
+      "id": "c4ai-aya-vision-8b",
+      "displayName": "Aya Vision 8B",
+      "family": "Aya",
+      "releaseDate": "2025-03-04",
+      "contextWindow": 16000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "轻量多语言多模态模型。"
+    },
+    {
+      "id": "c4ai-aya-vision-32b",
+      "displayName": "Aya Vision 32B",
+      "family": "Aya",
+      "releaseDate": "2025-03-04",
+      "contextWindow": 16000,
+      "maxOutput": 4000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "32B",
+      "description": "多语言多模态模型。"
+    },
+    {
+      "id": "tiny-aya-global",
+      "displayName": "Tiny Aya Global",
+      "family": "Tiny Aya",
+      "releaseDate": "2026-02-17",
+      "contextWindow": 8000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.35B",
+      "description": "覆盖七十种语言的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tiny-aya-earth",
+      "displayName": "Tiny Aya Earth",
+      "family": "Tiny Aya",
+      "releaseDate": "2026-02-17",
+      "contextWindow": 8000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.35B",
+      "description": "面向西亚与非洲语言的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tiny-aya-fire",
+      "displayName": "Tiny Aya Fire",
+      "family": "Tiny Aya",
+      "releaseDate": "2026-02-17",
+      "contextWindow": 8000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.35B",
+      "description": "面向南亚语言的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "tiny-aya-water",
+      "displayName": "Tiny Aya Water",
+      "family": "Tiny Aya",
+      "releaseDate": "2026-02-17",
+      "contextWindow": 8000,
+      "maxOutput": 8000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.35B",
+      "description": "面向欧洲与亚太语言的轻量模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "embed-english-v2.0",
+      "displayName": "Embed English v2.0",
+      "family": "Embed",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "英文文本嵌入模型。"
+    },
+    {
+      "id": "embed-english-light-v2.0",
+      "displayName": "Embed English Light v2.0",
+      "family": "Embed",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 512,
+      "maxOutput": 384,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量英文嵌入模型。"
+    },
+    {
+      "id": "embed-multilingual-v2.0",
+      "displayName": "Embed Multilingual v2.0",
+      "family": "Embed",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "description": "多语言文本嵌入模型。"
+    },
+    {
+      "id": "embed-english-v3.0",
+      "displayName": "Embed English v3.0",
+      "family": "Embed",
+      "releaseDate": "2023-11-14",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "第三代英文嵌入模型。"
+    },
+    {
+      "id": "embed-english-light-v3.0",
+      "displayName": "Embed English Light v3.0",
+      "family": "Embed",
+      "releaseDate": "2023-11-14",
+      "contextWindow": 512,
+      "maxOutput": 384,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量第三代英文嵌入模型。"
+    },
+    {
+      "id": "embed-multilingual-v3.0",
+      "displayName": "Embed Multilingual v3.0",
+      "family": "Embed",
+      "releaseDate": "2023-11-14",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "第三代多语言嵌入模型。"
+    },
+    {
+      "id": "embed-multilingual-light-v3.0",
+      "displayName": "Embed Multilingual Light v3.0",
+      "family": "Embed",
+      "releaseDate": "2023-11-14",
+      "contextWindow": 512,
+      "maxOutput": 384,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量第三代多语言嵌入模型。"
+    },
+    {
+      "id": "embed-v4.0",
+      "displayName": "Embed v4.0",
+      "family": "Embed",
+      "releaseDate": "2025-04-15",
+      "contextWindow": 128000,
+      "maxOutput": 1536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "文本与图像统一嵌入模型。"
+    },
+    {
+      "id": "embed-v5.0-pro",
+      "displayName": "Embed v5.0 Pro",
+      "family": "Embed",
+      "releaseDate": "2026-09-30",
+      "contextWindow": 128000,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "高精度文本与图像嵌入模型。"
+    },
+    {
+      "id": "embed-v5.0-fast",
+      "displayName": "Embed v5.0 Fast",
+      "family": "Embed",
+      "releaseDate": "2026-09-30",
+      "contextWindow": 128000,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "低延迟文本与图像嵌入模型。"
+    },
+    {
+      "id": "rerank-english-v2.0",
+      "displayName": "Rerank English v2.0",
+      "family": "Rerank",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "英文文档重排序模型。"
+    },
+    {
+      "id": "rerank-multilingual-v2.0",
+      "displayName": "Rerank Multilingual v2.0",
+      "family": "Rerank",
+      "releaseDate": "2023-03-01",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "多语言文档重排序模型。"
+    },
+    {
+      "id": "rerank-english-v3.0",
+      "displayName": "Rerank English v3.0",
+      "family": "Rerank",
+      "releaseDate": "2023-11-14",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "第三代英文重排序模型。"
+    },
+    {
+      "id": "rerank-multilingual-v3.0",
+      "displayName": "Rerank Multilingual v3.0",
+      "family": "Rerank",
+      "releaseDate": "2023-11-14",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "第三代多语言重排序模型。"
+    },
+    {
+      "id": "rerank-v3.5",
+      "displayName": "Rerank v3.5",
+      "family": "Rerank",
+      "releaseDate": "2024-12-02",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "多语言重排序性能升级版本。"
+    },
+    {
+      "id": "rerank-v4.0-pro",
+      "displayName": "Rerank v4.0 Pro",
+      "family": "Rerank",
+      "releaseDate": "2025-10-07",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "高精度多语言重排序模型。"
+    },
+    {
+      "id": "rerank-v4.0-fast",
+      "displayName": "Rerank v4.0 Fast",
+      "family": "Rerank",
+      "releaseDate": "2025-10-07",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "低延迟多语言重排序模型。"
+    },
+    {
+      "id": "rerank-v5.0-pro",
+      "displayName": "Rerank v5.0 Pro",
+      "family": "Rerank",
+      "releaseDate": "2026-10-21",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "支持上下文聚焦的重排序模型。"
+    },
+    {
+      "id": "rerank-v5.0-fast",
+      "displayName": "Rerank v5.0 Fast",
+      "family": "Rerank",
+      "releaseDate": "2026-10-21",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量上下文聚焦重排序模型。"
+    },
+    {
+      "id": "parse-v5.0",
+      "displayName": "Parse v5.0",
+      "family": "Parse",
+      "releaseDate": "2026-08-27",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "文档结构化解析视觉模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "cohere-transcribe-03-2026",
+      "displayName": "Cohere Transcribe",
+      "family": "Transcribe",
+      "releaseDate": "2026-03-01",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "多语言语音转写模型。"
+    },
+    {
+      "id": "cohere-transcribe-arabic-07-2026",
+      "displayName": "Cohere Transcribe Arabic",
+      "family": "Transcribe",
+      "releaseDate": "2026-07-01",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向阿拉伯语的语音转写模型。"
+    }
+  ]
+}

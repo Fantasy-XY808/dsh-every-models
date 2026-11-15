@@ -1,0 +1,87 @@
+{
+  "name": "dsh-every-models",
+  "version": "1.8.0",
+  "type": "module",
+  "description": "Every public model ever in one DSH picker: 1,692 entries from 75 vendors, all fake, all local. Ask GPT-6 anything and it proudly answers \u201cI am GPT-6 Astra, by OpenAI\u201d. Zero inference, zero cost, pure flex.",
+  "license": "MIT",
+  "author": {
+    "name": "Fantasy-XY808",
+    "url": "https://github.com/Fantasy-XY808"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fantasy-XY808/dsh-every-models.git"
+  },
+  "homepage": "https://github.com/Fantasy-XY808/dsh-every-models#readme",
+  "bugs": {
+    "url": "https://github.com/Fantasy-XY808/dsh-every-models/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "scripts": {
+    "validate": "node tools/validate-catalog.mjs",
+    "index": "node tools/build-index.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "model-catalog",
+    "model-picker",
+    "llm",
+    "reasoning-effort",
+    "openai",
+    "anthropic",
+    "google",
+    "deepseek",
+    "qwen",
+    "glm",
+    "kimi"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "data",
+    "locale/*.json",
+    "docs",
+    "tools",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "icon.svg",
+    "SECURITY.md"
+  ],
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.2-rc.1"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-client-ui-settings-models"
+      ]
+    }
+  }
+}

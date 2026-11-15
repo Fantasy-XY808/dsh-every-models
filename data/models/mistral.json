@@ -1,0 +1,1723 @@
+{
+  "name": "Mistral",
+  "models": [
+    {
+      "id": "mistral-7b-v0.1",
+      "displayName": "Mistral 7B v0.1",
+      "family": "Mistral 7B",
+      "releaseDate": "2023-09-27",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开放权重基础模型，7B 参数，32K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mistral-7b-instruct-v0.1",
+      "displayName": "Mistral 7B Instruct v0.1",
+      "family": "Mistral 7B",
+      "releaseDate": "2023-09-27",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "指令微调模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mistral-7b-v0.2",
+      "displayName": "Mistral 7B v0.2",
+      "family": "Mistral 7B",
+      "releaseDate": "2024-03-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Mistral 7B 基础模型更新版，修正分词与上下文处理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-7b-instruct-v0.2",
+      "displayName": "Mistral 7B Instruct v0.2",
+      "family": "Mistral 7B",
+      "releaseDate": "2024-03-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Mistral 7B 指令微调更新版。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-7b-v0.3",
+      "displayName": "Mistral 7B v0.3",
+      "family": "Mistral 7B",
+      "releaseDate": "2024-05-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Mistral 7B 基础模型，扩展词表并支持函数调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-7b-instruct-v0.3",
+      "displayName": "Mistral 7B Instruct v0.3",
+      "family": "Mistral 7B",
+      "releaseDate": "2024-05-22",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Mistral 7B 指令微调版，支持工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mixtral-8x7b-v0.1",
+      "displayName": "Mixtral 8x7B",
+      "family": "Mixtral",
+      "releaseDate": "2023-12-11",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "47B total / 13B active",
+      "description": "稀疏专家混合基础模型，8 个专家，总参数约 47B。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mixtral-8x7b-instruct-v0.1",
+      "displayName": "Mixtral 8x7B Instruct",
+      "family": "Mixtral",
+      "releaseDate": "2023-12-11",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "47B total / 13B active",
+      "description": "Mixtral 8x7B 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mixtral-8x22b-v0.1",
+      "displayName": "Mixtral 8x22B",
+      "family": "Mixtral",
+      "releaseDate": "2024-04-17",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "141B total / 39B active",
+      "description": "更大规模的 MoE 基础模型，8 个专家，总参数约 141B。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mixtral-8x22b-instruct-v0.1",
+      "displayName": "Mixtral 8x22B Instruct",
+      "family": "Mixtral",
+      "releaseDate": "2024-04-17",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "141B total / 39B active",
+      "description": "Mixtral 8x22B 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-large-2402",
+      "displayName": "Mistral Large 24.02",
+      "family": "Mistral Large",
+      "releaseDate": "2024-02-26",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "旗舰闭源模型首个版本，支持多语种与函数调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-large-2407",
+      "displayName": "Mistral Large 2",
+      "family": "Mistral Large",
+      "releaseDate": "2024-07-24",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "123B",
+      "description": "Mistral Large 2，123B 参数，128K 上下文，强化代码与多语种能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-large-2411",
+      "displayName": "Mistral Large 2.1",
+      "family": "Mistral Large",
+      "releaseDate": "2024-11-18",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "123B",
+      "description": "Mistral Large 更新版本，优化长上下文与工具使用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-large-3",
+      "displayName": "Mistral Large 3",
+      "family": "Mistral Large",
+      "releaseDate": "2025-12-02",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "675B total / 41B active",
+      "description": "Mistral 3 系列旗舰开放权重模型，MoE 架构，约 675B 总参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-large-4",
+      "displayName": "Mistral Large 4",
+      "family": "Mistral Large",
+      "releaseDate": "2026-10-06",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T total / 52B active",
+      "description": "Mistral 新一代旗舰模型，MoE 架构，约 1T 总参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "mistral-large-4-1t-a52b",
+      "displayName": "Mistral Large 4 Open Weights",
+      "family": "Mistral Large",
+      "releaseDate": "2026-10-29",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1T total / 52B active",
+      "description": "Mistral Large 4 的开放权重版本，1T 总参数、52B 激活参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "mistral-small-2402",
+      "displayName": "Mistral Small 24.02",
+      "family": "Mistral Small",
+      "releaseDate": "2024-02-26",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量级通用模型，延迟与成本优先。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-small-2409",
+      "displayName": "Mistral Small 2 24.09",
+      "family": "Mistral Small",
+      "releaseDate": "2024-09-17",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "22B",
+      "description": "Mistral Small 第二代，22B 参数，支持函数调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-small-3-2501",
+      "displayName": "Mistral Small 3 24B",
+      "family": "Mistral Small",
+      "releaseDate": "2025-01-30",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "低延迟开放权重模型，24B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-small-3.1-2503",
+      "displayName": "Mistral Small 3.1 24B",
+      "family": "Mistral Small",
+      "releaseDate": "2025-03-17",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "Mistral Small 3.1，支持 128K 上下文与视觉理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-small-3.2-2506",
+      "displayName": "Mistral Small 3.2 24B",
+      "family": "Mistral Small",
+      "releaseDate": "2025-06-20",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "Mistral Small 3.2，改进指令遵循与视觉推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-small-4",
+      "displayName": "Mistral Small 4",
+      "family": "Mistral Small",
+      "releaseDate": "2026-03-16",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "description": "Mistral Small 第四代模型，面向本地与边缘部署。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-medium-2312",
+      "displayName": "Mistral Medium 23.12",
+      "family": "Mistral Medium",
+      "releaseDate": "2023-12-11",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "中等规模闭源模型，平衡质量与成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mistral-medium-3",
+      "displayName": "Mistral Medium 3",
+      "family": "Mistral Medium",
+      "releaseDate": "2025-05-07",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "Mistral Medium 3，面向企业工作负载的通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-medium-3.1",
+      "displayName": "Mistral Medium 3.1",
+      "family": "Mistral Medium",
+      "releaseDate": "2025-08-12",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "Mistral Medium 3.1，增强指令遵循与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-medium-3.5-128b",
+      "displayName": "Mistral Medium 3.5 128B",
+      "family": "Mistral Medium",
+      "releaseDate": "2026-04-29",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "128B",
+      "description": "Mistral Medium 3.5，128B 参数，面向远程智能体场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-nemo-12b",
+      "displayName": "Mistral NeMo 12B",
+      "family": "Mistral NeMo",
+      "releaseDate": "2024-07-18",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "与 NVIDIA 合作的基础模型，12B 参数，128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-nemo-12b-instruct",
+      "displayName": "Mistral NeMo 12B Instruct",
+      "family": "Mistral NeMo",
+      "releaseDate": "2024-07-18",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "Mistral NeMo 的指令微调版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codestral-22b",
+      "displayName": "Codestral 22B",
+      "family": "Codestral",
+      "releaseDate": "2024-05-29",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "22B",
+      "description": "面向代码补全与生成的模型，支持 80 余种编程语言。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codestral-mamba-7b",
+      "displayName": "Codestral Mamba 7B",
+      "family": "Codestral",
+      "releaseDate": "2024-07-17",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "基于 Mamba 架构的代码模型，7B 参数，支持长上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codestral-2501",
+      "displayName": "Codestral 25.01",
+      "family": "Codestral",
+      "releaseDate": "2025-01-13",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "22B",
+      "description": "Codestral 更新版本，代码补全速度与准确率提升。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codestral-2508",
+      "displayName": "Codestral 25.08",
+      "family": "Codestral",
+      "releaseDate": "2025-07-30",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "22B",
+      "description": "Codestral 新版代码模型，强化仓库级理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codestral-embed-2505",
+      "displayName": "Codestral Embed",
+      "family": "Codestral",
+      "releaseDate": "2025-05-28",
+      "contextWindow": 8192,
+      "maxOutput": 1536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "代码检索嵌入模型，输出 1536 维向量。"
+    },
+    {
+      "id": "mathstral-7b",
+      "displayName": "Mathstral 7B",
+      "family": "Mathstral",
+      "releaseDate": "2024-07-16",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "面向数学推理与科学任务的模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "pixtral-12b",
+      "displayName": "Pixtral 12B",
+      "family": "Pixtral",
+      "releaseDate": "2024-09-17",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "支持图像输入的多模态模型，12B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "pixtral-large-2411",
+      "displayName": "Pixtral Large",
+      "family": "Pixtral",
+      "releaseDate": "2024-11-18",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "124B",
+      "description": "Pixtral 系列旗舰多模态模型，124B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ministral-8b-2410",
+      "displayName": "Ministral 8B",
+      "family": "Ministral",
+      "releaseDate": "2024-10-16",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "面向边缘计算的轻量模型，8B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ministral-3b-2410",
+      "displayName": "Ministral 3B",
+      "family": "Ministral",
+      "releaseDate": "2024-10-16",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "面向边缘计算的轻量模型，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ministral-3b",
+      "displayName": "Ministral 3 3B",
+      "family": "Ministral",
+      "releaseDate": "2025-12-02",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "Ministral 第三代开放权重模型，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ministral-8b",
+      "displayName": "Ministral 3 8B",
+      "family": "Ministral",
+      "releaseDate": "2025-12-02",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "Ministral 第三代开放权重模型，8B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ministral-14b",
+      "displayName": "Ministral 3 14B",
+      "family": "Ministral",
+      "releaseDate": "2025-12-02",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "Ministral 第三代旗舰规模模型，14B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mistral-ocr-2503",
+      "displayName": "Mistral OCR",
+      "family": "Mistral OCR",
+      "releaseDate": "2025-03-06",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "文档理解模型，将 PDF 与扫描件转换为结构化文本。"
+    },
+    {
+      "id": "mistral-embed",
+      "displayName": "Mistral Embed",
+      "family": "Mistral Embed",
+      "releaseDate": "2023-12-11",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "文本嵌入模型，输出 1024 维向量。"
+    },
+    {
+      "id": "devstral-small-2505",
+      "displayName": "Devstral Small 24B",
+      "family": "Devstral",
+      "releaseDate": "2025-05-21",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "面向软件工程智能体的开放权重模型，24B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "devstral-medium-2507",
+      "displayName": "Devstral Medium",
+      "family": "Devstral",
+      "releaseDate": "2025-07-10",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "123B",
+      "description": "Devstral 系列中等规模版本，面向代码智能体。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "devstral-small-2507",
+      "displayName": "Devstral Small 1.1",
+      "family": "Devstral",
+      "releaseDate": "2025-07-10",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "Devstral Small 更新版，提升工具调用稳定性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "magistral-small-2506",
+      "displayName": "Magistral Small 24B",
+      "family": "Magistral",
+      "releaseDate": "2025-06-10",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "面向多步推理的开放权重模型，24B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "magistral-medium-2506",
+      "displayName": "Magistral Medium",
+      "family": "Magistral",
+      "releaseDate": "2025-06-10",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "123B",
+      "description": "Magistral 系列推理模型，支持可追踪的思维链。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "magistral-small-1.1",
+      "displayName": "Magistral Small 1.1",
+      "family": "Magistral",
+      "releaseDate": "2025-07-10",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "Magistral Small 更新版本，改进多语种推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voxtral-small-2507",
+      "displayName": "Voxtral Small 24B",
+      "family": "Voxtral",
+      "releaseDate": "2025-07-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "24B",
+      "description": "支持语音输入与音频理解的开放权重模型，24B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voxtral-mini-3b-2507",
+      "displayName": "Voxtral Mini 3B",
+      "family": "Voxtral",
+      "releaseDate": "2025-07-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "轻量语音理解模型，3B 参数，支持转写与问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "voxtral-mini-transcribe-2507",
+      "displayName": "Voxtral Mini Transcribe",
+      "family": "Voxtral",
+      "releaseDate": "2025-07-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "专用语音转写模型，支持多语种音频转文本。"
+    },
+    {
+      "id": "mistral-saba-2502",
+      "displayName": "Mistral Saba",
+      "family": "Mistral Saba",
+      "releaseDate": "2025-02-17",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向中东与南亚语言的区域模型，支持多语种对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "leanstral",
+      "displayName": "Leanstral",
+      "family": "Leanstral",
+      "releaseDate": "2026-03-16",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向 Lean 形式化证明的模型，支持定理证明与验证。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "leanstral-1.5-119b-a6b",
+      "displayName": "Leanstral 1.5",
+      "family": "Leanstral",
+      "releaseDate": "2026-07-01",
+      "contextWindow": 262144,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "119B total / 6B active",
+      "description": "Leanstral 升级版，MoE 架构，119B 总参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "magistral-medium-2",
+      "displayName": "Magistral Medium 2",
+      "family": "Magistral",
+      "releaseDate": "2026-03-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "timestral-large",
+      "displayName": "Timestral Large",
+      "family": "Timestral",
+      "releaseDate": "2026-11-04",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "时序预测模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "timestral-medium",
+      "displayName": "Timestral Medium",
+      "family": "Timestral",
+      "releaseDate": "2026-11-04",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "时序预测模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "timestral-small",
+      "displayName": "Timestral Small",
+      "family": "Timestral",
+      "releaseDate": "2026-11-04",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "时序预测模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "timestral-tiny",
+      "displayName": "Timestral Tiny",
+      "family": "Timestral",
+      "releaseDate": "2026-11-04",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "5M",
+      "description": "轻量时序预测模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "name": "RWKV",
+  "models": [
+    {
+      "id": "rwkv-4-169m",
+      "displayName": "RWKV-4 169M",
+      "family": "RWKV-4",
+      "releaseDate": "2022-08-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "169M",
+      "description": "循环神经网络语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "rwkv-4-430m",
+      "displayName": "RWKV-4 430M",
+      "family": "RWKV-4",
+      "releaseDate": "2022-08-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "430M",
+      "description": "循环神经网络语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "rwkv-4-1.5b",
+      "displayName": "RWKV-4 1.5B",
+      "family": "RWKV-4",
+      "releaseDate": "2022-08-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "循环神经网络语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "rwkv-4-3b",
+      "displayName": "RWKV-4 3B",
+      "family": "RWKV-4",
+      "releaseDate": "2022-08-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "循环神经网络语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "rwkv-4-7b",
+      "displayName": "RWKV-4 7B",
+      "family": "RWKV-4",
+      "releaseDate": "2022-08-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "循环神经网络语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "rwkv-5-world-3b",
+      "displayName": "RWKV-5 World 3B",
+      "family": "RWKV-5",
+      "releaseDate": "2023-09-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "循环神经网络语言模型。"
+    },
+    {
+      "id": "rwkv-6-eagle-7b",
+      "displayName": "RWKV-6 Eagle 7B",
+      "family": "RWKV-6",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "循环神经网络语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "rwkv-7-g1",
+      "displayName": "RWKV-7 G1",
+      "family": "RWKV-7",
+      "releaseDate": "2025-03-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.9B",
+      "description": "循环神经网络语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

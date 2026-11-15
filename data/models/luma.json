@@ -1,0 +1,191 @@
+{
+  "name": "Luma AI",
+  "models": [
+    {
+      "id": "luma-dream-machine",
+      "displayName": "Dream Machine 1.0",
+      "family": "Dream Machine",
+      "releaseDate": "2024-06-12",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文生视频与图生视频模型，生成 5 秒片段。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "luma-dream-machine-1.5",
+      "displayName": "Dream Machine 1.5",
+      "family": "Dream Machine",
+      "releaseDate": "2024-09-05",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Dream Machine 更新版，提升提示词遵循与运镜。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "luma-dream-machine-1.6",
+      "displayName": "Dream Machine 1.6",
+      "family": "Dream Machine",
+      "releaseDate": "2024-12-17",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Dream Machine 新版本，改进画质与运动连贯性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "luma-photon",
+      "displayName": "Photon",
+      "family": "Photon",
+      "releaseDate": "2024-11-20",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "文生图模型，支持高分辨率写实图像生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "luma-modify-video",
+      "displayName": "Modify Video",
+      "family": "Dream Machine",
+      "releaseDate": "2024-12-04",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "视频重绘模型，按提示词修改已有视频的风格与内容。"
+    },
+    {
+      "id": "luma-ray-2",
+      "displayName": "Ray2",
+      "family": "Ray",
+      "releaseDate": "2025-01-15",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "新一代视频生成模型，提升物理运动与自然度。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "luma-ray-3",
+      "displayName": "Ray3",
+      "family": "Ray",
+      "releaseDate": "2025-09-18",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "推理式视频模型，支持 16 位 HDR 输出与草稿模式。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "Together AI",
+  "models": [
+    {
+      "id": "redpajama-incite-3b",
+      "displayName": "RedPajama-INCITE 3B",
+      "family": "RedPajama",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "开源基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "redpajama-incite-7b",
+      "displayName": "RedPajama-INCITE 7B",
+      "family": "RedPajama",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源基础模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-2-7b-32k",
+      "displayName": "Llama-2 7B 32K",
+      "family": "Llama 2",
+      "releaseDate": "2023-10-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "长上下文开源模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mixtral-8x22b-instruct",
+      "displayName": "Mixtral 8x22B Instruct",
+      "family": "Mixtral",
+      "releaseDate": "2024-04-17",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8x22B",
+      "description": "开源混合专家指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

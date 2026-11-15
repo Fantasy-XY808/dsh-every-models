@@ -1,0 +1,551 @@
+{
+  "name": "Apple",
+  "models": [
+    {
+      "id": "ferret-7b",
+      "displayName": "Ferret 7B",
+      "family": "Ferret",
+      "releaseDate": "2023-10-18",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "视觉指代模型，可按点或框定位图像中的区域。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mgie",
+      "displayName": "MGIE",
+      "family": "MGIE",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "指令驱动的图像编辑模型，按自然语言描述修改图片。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mm1-30b",
+      "displayName": "MM1 30B",
+      "family": "MM1",
+      "releaseDate": "2024-03-14",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "30B",
+      "description": "MM1 系列最大规模，展示多模态预训练的规模效应。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mm1-3b",
+      "displayName": "MM1 3B",
+      "family": "MM1",
+      "releaseDate": "2024-03-14",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B",
+      "description": "多模态预训练模型，研究图像与文本联合建模。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mm1-3b-chat",
+      "displayName": "MM1 3B Chat",
+      "family": "MM1",
+      "releaseDate": "2024-03-14",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B",
+      "description": "MM1 的对话版本，支持图像问答与多轮交互。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "mm1-7b",
+      "displayName": "MM1 7B",
+      "family": "MM1",
+      "releaseDate": "2024-03-14",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "中等规模多模态模型，验证视觉编码器与语言模型配比。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-1.1b",
+      "displayName": "OpenELM 1.1B",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.1B",
+      "description": "十亿级开源模型，兼顾推理质量与部署成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-1.1b-instruct",
+      "displayName": "OpenELM 1.1B Instruct",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.1B",
+      "description": "指令微调版十亿级模型，支持对话与文本生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-270m",
+      "displayName": "OpenELM 270M",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "270M",
+      "description": "开源高效语言模型，采用逐层参数缩放策略。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-270m-instruct",
+      "displayName": "OpenELM 270M Instruct",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "270M",
+      "description": "指令微调版超小模型，适合端侧实验与教学。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-3b",
+      "displayName": "OpenELM 3B",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "OpenELM 最大版本，用于研究高效预训练配方。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-3b-instruct",
+      "displayName": "OpenELM 3B Instruct",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "指令微调版旗舰小模型，面向端到端本地助手。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-450m",
+      "displayName": "OpenELM 450M",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "450M",
+      "description": "开源基础模型，在小型设备上提供通用文本能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "openelm-450m-instruct",
+      "displayName": "OpenELM 450M Instruct",
+      "family": "OpenELM",
+      "releaseDate": "2024-04-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "450M",
+      "description": "指令微调版小模型，面向轻量问答与改写任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "apple-foundation-model-on-device",
+      "displayName": "Apple Foundation Model (On-Device)",
+      "family": "Apple Foundation Model",
+      "releaseDate": "2024-06-10",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B",
+      "description": "设备端基础模型，为系统级写作与摘要功能提供支持。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "apple-foundation-model-server",
+      "displayName": "Apple Foundation Model (Server)",
+      "family": "Apple Foundation Model",
+      "releaseDate": "2024-06-10",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "云端基础模型，处理设备端算力不足的复杂请求。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "depth-pro",
+      "displayName": "Depth Pro",
+      "family": "Depth Pro",
+      "releaseDate": "2024-10-15",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "单目深度估计模型，从单张图片恢复米制深度。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "fastvlm-1.5b",
+      "displayName": "FastVLM 1.5B",
+      "family": "FastVLM",
+      "releaseDate": "2024-12-10",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.5B",
+      "description": "高效视觉语言模型，为设备端图像理解优化延迟。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

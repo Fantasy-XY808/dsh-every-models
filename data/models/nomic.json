@@ -1,0 +1,85 @@
+{
+  "name": "Nomic AI",
+  "models": [
+    {
+      "id": "nomic-embed-text-v1",
+      "displayName": "Nomic Embed Text v1",
+      "family": "Nomic Embed",
+      "releaseDate": "2024-02-01",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "137M",
+      "description": "开源文本嵌入模型。"
+    },
+    {
+      "id": "nomic-embed-text-v1.5",
+      "displayName": "Nomic Embed Text v1.5",
+      "family": "Nomic Embed",
+      "releaseDate": "2024-06-01",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "137M",
+      "description": "开源文本嵌入模型。"
+    },
+    {
+      "id": "nomic-embed-vision-v1",
+      "displayName": "Nomic Embed Vision v1",
+      "family": "Nomic Embed Vision",
+      "releaseDate": "2024-06-01",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "92M",
+      "description": "图像嵌入模型。"
+    },
+    {
+      "id": "nomic-embed-vision-v1.5",
+      "displayName": "Nomic Embed Vision v1.5",
+      "family": "Nomic Embed Vision",
+      "releaseDate": "2024-10-01",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "92M",
+      "description": "图像嵌入模型。"
+    },
+    {
+      "id": "nomic-embed-text-v2",
+      "displayName": "Nomic Embed Text v2",
+      "family": "Nomic Embed",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "多语言嵌入模型。"
+    },
+    {
+      "id": "nomic-embed-code",
+      "displayName": "Nomic Embed Code",
+      "family": "Nomic Embed",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 8192,
+      "maxOutput": 3584,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "代码嵌入模型。"
+    }
+  ]
+}

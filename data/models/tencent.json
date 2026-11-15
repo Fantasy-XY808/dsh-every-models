@@ -1,0 +1,696 @@
+{
+  "name": "Tencent",
+  "models": [
+    {
+      "id": "hunyuan-7b",
+      "displayName": "Hunyuan 7B",
+      "family": "Hunyuan",
+      "releaseDate": "2023-09-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "hunyuan-13b",
+      "displayName": "Hunyuan 13B",
+      "family": "Hunyuan",
+      "releaseDate": "2023-09-01",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "hunyuan-lite",
+      "displayName": "Hunyuan Lite",
+      "family": "Hunyuan",
+      "releaseDate": "2023-09-07",
+      "contextWindow": 4096,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "混元轻量模型，面向低成本通用问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "hunyuan-standard",
+      "displayName": "Hunyuan Standard",
+      "family": "Hunyuan",
+      "releaseDate": "2023-09-07",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "混元标准模型，支持中文多轮对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "hunyuan-pro",
+      "displayName": "Hunyuan Pro",
+      "family": "Hunyuan",
+      "releaseDate": "2023-09-07",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "混元专业模型，面向复杂文本生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "hunyuan-70b",
+      "displayName": "Hunyuan 70B",
+      "family": "Hunyuan",
+      "releaseDate": "2024-01-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "通用对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-dit",
+      "displayName": "HunyuanDiT",
+      "family": "Hunyuan",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "开源文生图模型，支持中英文提示。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-turbo",
+      "displayName": "Hunyuan Turbo",
+      "family": "Hunyuan",
+      "releaseDate": "2024-05-17",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "混元 Turbo 模型，提升推理速度。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-standard-256k",
+      "displayName": "Hunyuan Standard 256K",
+      "family": "Hunyuan",
+      "releaseDate": "2024-07-15",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "混元标准模型长上下文版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "conan-embedding-v1",
+      "displayName": "Conan-Embedding v1",
+      "family": "Embedding",
+      "releaseDate": "2024-09-10",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本嵌入模型，面向语义检索与排序。"
+    },
+    {
+      "id": "hunyuan-vision",
+      "displayName": "Hunyuan Vision",
+      "family": "Hunyuan",
+      "releaseDate": "2024-09-24",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "混元视觉模型，支持图像理解与问答。"
+    },
+    {
+      "id": "hunyuan-large",
+      "displayName": "Hunyuan-Large",
+      "family": "Hunyuan",
+      "releaseDate": "2024-11-05",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "389B (52B 激活)",
+      "description": "开源 MoE 模型，面向长文本与复杂推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-video",
+      "displayName": "HunyuanVideo",
+      "family": "HunyuanVideo",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "13B",
+      "description": "视频生成模型。"
+    },
+    {
+      "id": "hunyuan-image",
+      "displayName": "HunyuanImage",
+      "family": "HunyuanImage",
+      "releaseDate": "2024-12-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "文本到图像模型。"
+    },
+    {
+      "id": "hunyuanvideo",
+      "displayName": "HunyuanVideo",
+      "family": "Hunyuan",
+      "releaseDate": "2024-12-03",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "开源文生视频模型，支持高清短视频生成。"
+    },
+    {
+      "id": "hunyuan3d-2.0",
+      "displayName": "Hunyuan3D 2.0",
+      "family": "Hunyuan3D",
+      "releaseDate": "2025-01-21",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "开源 3D 生成模型，支持图像到三维资产。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-turbos",
+      "displayName": "Hunyuan TurboS",
+      "family": "Hunyuan",
+      "releaseDate": "2025-02-27",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "混元 Turbo S 模型，支持快速深度思考。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-t1",
+      "displayName": "Hunyuan T1",
+      "family": "Hunyuan",
+      "releaseDate": "2025-03-21",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "混元深度思考模型，面向数学与逻辑推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan3d-2.5",
+      "displayName": "Hunyuan3D 2.5",
+      "family": "Hunyuan3D",
+      "releaseDate": "2025-06-13",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "3D 生成模型升级版，提升几何细节。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-a13b",
+      "displayName": "Hunyuan-A13B",
+      "family": "Hunyuan",
+      "releaseDate": "2025-06-27",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "80B (13B 激活)",
+      "description": "开源 MoE 模型，兼顾效果与推理效率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-world",
+      "displayName": "Hunyuan World",
+      "family": "Hunyuan World",
+      "releaseDate": "2025-07-01",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "3D 世界生成模型。"
+    },
+    {
+      "id": "hunyuan-vision-1.5-thinking",
+      "displayName": "Hunyuan Vision 1.5 Thinking",
+      "family": "Hunyuan",
+      "releaseDate": "2025-07-28",
+      "contextWindow": 32768,
+      "maxOutput": 16384,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "混元视觉推理模型，支持图像链式思考。"
+    },
+    {
+      "id": "hunyuan-mt-7b",
+      "displayName": "Hunyuan-MT-7B",
+      "family": "Hunyuan",
+      "releaseDate": "2025-09-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源翻译模型，支持三十余种语言互译。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan3d-3.0",
+      "displayName": "Hunyuan3D 3.0",
+      "family": "Hunyuan3D",
+      "releaseDate": "2025-09-25",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "3D 生成模型，支持高精度三维内容创作。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-image-3.0",
+      "displayName": "HunyuanImage 3.0",
+      "family": "Hunyuan",
+      "releaseDate": "2025-09-28",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "80B",
+      "description": "开源文生图模型，支持多模态图像生成。"
+    },
+    {
+      "id": "hunyuan-2.0",
+      "displayName": "Hunyuan 2.0",
+      "family": "Hunyuan 2",
+      "releaseDate": "2026-03-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "通用多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hunyuan-t2",
+      "displayName": "Hunyuan T2",
+      "family": "Hunyuan T2",
+      "releaseDate": "2026-03-01",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "深度推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "hy4",
+      "displayName": "Hy4",
+      "family": "Hunyuan 4",
+      "releaseDate": "2026-11-04",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视觉理解与电脑操作模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

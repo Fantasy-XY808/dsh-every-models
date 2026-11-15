@@ -1,0 +1,233 @@
+{
+  "name": "Ideogram",
+  "models": [
+    {
+      "id": "ideogram-1.0",
+      "displayName": "Ideogram 1.0",
+      "family": "Ideogram",
+      "releaseDate": "2023-08-22",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "擅长图内文字排版的文生图模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ideogram-1.0-turbo",
+      "displayName": "Ideogram 1.0 Turbo",
+      "family": "Ideogram",
+      "releaseDate": "2024-02-12",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Ideogram 1.0 的加速版本，面向快速出图。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ideogram-2.0",
+      "displayName": "Ideogram 2.0",
+      "family": "Ideogram",
+      "releaseDate": "2024-08-21",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第二代文生图模型，提升文字准确度与写实感。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ideogram-2.0a",
+      "displayName": "Ideogram 2.0a",
+      "family": "Ideogram",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Ideogram 2.0 的美学增强版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ideogram-2a-turbo",
+      "displayName": "Ideogram 2a Turbo",
+      "family": "Ideogram",
+      "releaseDate": "2024-10-22",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "低延迟文生图模型，适合批量生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ideogram-3.0",
+      "displayName": "Ideogram 3.0",
+      "family": "Ideogram",
+      "releaseDate": "2025-03-26",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "第三代文生图模型，支持风格参考与更密集的文字渲染。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ideogram-3.0-turbo",
+      "displayName": "Ideogram 3.0 Turbo",
+      "family": "Ideogram",
+      "releaseDate": "2025-05-14",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "Ideogram 3.0 的快速版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "ideogram-4.0",
+      "displayName": "Ideogram 4.0",
+      "family": "Ideogram",
+      "releaseDate": "2026-06-03",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "description": "开放权重文生图模型，支持跨语言文字渲染与版式控制。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

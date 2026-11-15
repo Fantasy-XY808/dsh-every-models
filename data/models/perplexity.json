@@ -1,0 +1,561 @@
+{
+  "name": "Perplexity",
+  "models": [
+    {
+      "id": "pplx-7b-chat",
+      "displayName": "pplx-7b-chat",
+      "family": "pplx",
+      "releaseDate": "2023-11-29",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "早期对话模型，基于 Mistral 7B。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "pplx-70b-chat",
+      "displayName": "pplx-70b-chat",
+      "family": "pplx",
+      "releaseDate": "2023-11-29",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "早期对话模型，基于 Llama 2 70B。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "pplx-7b-online",
+      "displayName": "pplx-7b-online",
+      "family": "pplx",
+      "releaseDate": "2024-01-11",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "带联网检索的对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "pplx-70b-online",
+      "displayName": "pplx-70b-online",
+      "family": "pplx",
+      "releaseDate": "2024-01-11",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "带联网检索的大模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "pplx-8x7b-chat",
+      "displayName": "pplx-8x7b-chat",
+      "family": "pplx",
+      "releaseDate": "2024-01-11",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8x7B",
+      "description": "混合专家对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "pplx-8x22b-chat",
+      "displayName": "pplx-8x22b-chat",
+      "family": "pplx",
+      "releaseDate": "2024-04-17",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8x22B",
+      "description": "大规模混合专家对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-8b-instruct",
+      "displayName": "Llama 3 8B Instruct",
+      "family": "Llama 3",
+      "releaseDate": "2024-04-18",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "指令微调开源对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-70b-instruct",
+      "displayName": "Llama 3 70B Instruct",
+      "family": "Llama 3",
+      "releaseDate": "2024-04-18",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "大规模指令微调对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-sonar-small-32k-chat",
+      "displayName": "Llama 3 Sonar Small 32K Chat",
+      "family": "Sonar",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "32K 上下文对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-sonar-small-32k-online",
+      "displayName": "Llama 3 Sonar Small 32K Online",
+      "family": "Sonar",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "32K 上下文联网对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-sonar-large-32k-chat",
+      "displayName": "Llama 3 Sonar Large 32K Chat",
+      "family": "Sonar",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "大规模 32K 上下文对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-sonar-large-32k-online",
+      "displayName": "Llama 3 Sonar Large 32K Online",
+      "family": "Sonar",
+      "releaseDate": "2024-04-23",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "大规模 32K 上下文联网模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sonar",
+      "displayName": "Sonar",
+      "family": "Sonar",
+      "releaseDate": "2025-01-21",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "轻量联网问答模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sonar-pro",
+      "displayName": "Sonar Pro",
+      "family": "Sonar",
+      "releaseDate": "2025-01-21",
+      "contextWindow": 200000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "增强联网检索问答模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sonar-reasoning",
+      "displayName": "Sonar Reasoning",
+      "family": "Sonar",
+      "releaseDate": "2025-01-21",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "带推理链的联网问答模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sonar-reasoning-pro",
+      "displayName": "Sonar Reasoning Pro",
+      "family": "Sonar",
+      "releaseDate": "2025-02-11",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "增强推理联网问答模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sonar-deep-research",
+      "displayName": "Sonar Deep Research",
+      "family": "Sonar",
+      "releaseDate": "2025-02-11",
+      "contextWindow": 128000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "description": "多步深度研究模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sonar-pro-search",
+      "displayName": "Sonar Pro Search",
+      "family": "Sonar",
+      "releaseDate": "2025-10-30",
+      "contextWindow": 200000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "智能体式多轮检索模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "r1-1776",
+      "displayName": "R1 1776",
+      "family": "R1",
+      "releaseDate": "2025-02-18",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "无审查过滤的推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

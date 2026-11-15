@@ -1,0 +1,3033 @@
+{
+  "name": "Meta",
+  "models": [
+    {
+      "id": "fasttext",
+      "displayName": "fastText",
+      "family": "fastText",
+      "releaseDate": "2016-08-09",
+      "contextWindow": 1000,
+      "maxOutput": 300,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "词向量与文本分类模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "roberta-base",
+      "displayName": "RoBERTa Base",
+      "family": "RoBERTa",
+      "releaseDate": "2019-07-26",
+      "contextWindow": 514,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "125M",
+      "description": "鲁棒优化的 BERT 变体。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "roberta-large",
+      "displayName": "RoBERTa Large",
+      "family": "RoBERTa",
+      "releaseDate": "2019-07-26",
+      "contextWindow": 514,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "355M",
+      "description": "鲁棒优化的 BERT 变体。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bart-base",
+      "displayName": "BART Base",
+      "family": "BART",
+      "releaseDate": "2019-10-29",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "139M",
+      "description": "去噪自编码器预训练模型，基础规模。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bart-large",
+      "displayName": "BART Large",
+      "family": "BART",
+      "releaseDate": "2019-10-29",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "400M",
+      "description": "去噪自编码器预训练模型，400M 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bart-large-cnn",
+      "displayName": "BART Large CNN",
+      "family": "BART",
+      "releaseDate": "2019-10-29",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "400M",
+      "description": "面向新闻摘要任务的 BART 微调模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bart-large-xsum",
+      "displayName": "BART Large XSum",
+      "family": "BART",
+      "releaseDate": "2019-10-29",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "400M",
+      "description": "面向极短摘要任务的 BART 微调模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bart-large-mnli",
+      "displayName": "BART Large MNLI",
+      "family": "BART",
+      "releaseDate": "2019-10-29",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "400M",
+      "description": "面向自然语言推理任务的 BART 微调模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "xlm-roberta-large",
+      "displayName": "XLM-RoBERTa Large",
+      "family": "XLM-R",
+      "releaseDate": "2019-11-05",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "550M",
+      "description": "多语言 Transformer 编码器。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "blenderbot-90m",
+      "displayName": "BlenderBot 90M",
+      "family": "BlenderBot",
+      "releaseDate": "2020-04-30",
+      "contextWindow": 128,
+      "maxOutput": 128,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "90M",
+      "description": "开放域对话模型，90M 参数，支持多轮对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "blenderbot-2.7b",
+      "displayName": "BlenderBot 2.7B",
+      "family": "BlenderBot",
+      "releaseDate": "2020-04-30",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.7B",
+      "description": "开放域对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "blenderbot-9.4b",
+      "displayName": "BlenderBot 9.4B",
+      "family": "BlenderBot",
+      "releaseDate": "2020-04-30",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9.4B",
+      "description": "开放域对话模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "wav2vec-2.0",
+      "displayName": "wav2vec 2.0",
+      "family": "wav2vec",
+      "releaseDate": "2020-06-20",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "317M",
+      "description": "语音表征模型。"
+    },
+    {
+      "id": "blenderbot-2-2.7b",
+      "displayName": "BlenderBot 2.0 2.7B",
+      "family": "BlenderBot",
+      "releaseDate": "2021-07-16",
+      "contextWindow": 128,
+      "maxOutput": 128,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.7B",
+      "description": "支持长期记忆与网络检索的对话模型，2.7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-125m",
+      "displayName": "OPT 125M",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "125M",
+      "description": "OPT 系列开放权重预训练模型，125M 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-350m",
+      "displayName": "OPT 350M",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "350M",
+      "description": "OPT 系列开放权重预训练模型，350M 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-1.3b",
+      "displayName": "OPT 1.3B",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "OPT 系列开放权重预训练模型，1.3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-2.7b",
+      "displayName": "OPT 2.7B",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.7B",
+      "description": "OPT 系列开放权重预训练模型，2.7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-6.7b",
+      "displayName": "OPT 6.7B",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.7B",
+      "description": "OPT 系列开放权重预训练模型，6.7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-13b",
+      "displayName": "OPT 13B",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "OPT 系列开放权重预训练模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-30b",
+      "displayName": "OPT 30B",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B",
+      "description": "OPT 系列开放权重预训练模型，30B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-66b",
+      "displayName": "OPT 66B",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "66B",
+      "description": "OPT 系列开放权重预训练模型，66B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-175b",
+      "displayName": "OPT 175B",
+      "family": "OPT",
+      "releaseDate": "2022-05-03",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "OPT 系列最大规模模型，175B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "esm-2-650m",
+      "displayName": "ESM-2 650M",
+      "family": "ESM-2",
+      "releaseDate": "2022-07-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "650M",
+      "description": "蛋白质语言模型。"
+    },
+    {
+      "id": "nllb-200-54b-moe",
+      "displayName": "NLLB-200 54B MoE",
+      "family": "NLLB",
+      "releaseDate": "2022-07-11",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "54B",
+      "description": "覆盖 200 种语言的 MoE 机器翻译模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "nllb-200-3.3b",
+      "displayName": "NLLB-200 3.3B",
+      "family": "NLLB",
+      "releaseDate": "2022-07-11",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.3B",
+      "description": "覆盖 200 种语言的稠密机器翻译模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "nllb-200-1.3b",
+      "displayName": "NLLB-200 1.3B",
+      "family": "NLLB",
+      "releaseDate": "2022-07-11",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "NLLB 多语种翻译模型的 1.3B 版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "nllb-200-distilled-600m",
+      "displayName": "NLLB-200 Distilled 600M",
+      "family": "NLLB",
+      "releaseDate": "2022-07-11",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "600M",
+      "description": "NLLB 多语种翻译模型的蒸馏版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "nllb-200",
+      "displayName": "NLLB-200",
+      "family": "NLLB",
+      "releaseDate": "2022-07-11",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "54B",
+      "description": "多语言机器翻译模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "blenderbot-3-175b",
+      "displayName": "BlenderBot 3 175B",
+      "family": "BlenderBot",
+      "releaseDate": "2022-08-05",
+      "contextWindow": 128,
+      "maxOutput": 128,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "BlenderBot 3 对话模型，175B 参数，支持技能组合。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "blenderbot-3-3b",
+      "displayName": "BlenderBot 3 3B",
+      "family": "BlenderBot",
+      "releaseDate": "2022-08-05",
+      "contextWindow": 128,
+      "maxOutput": 128,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "BlenderBot 3 的小规模版本，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "galactica-125m",
+      "displayName": "Galactica 125M",
+      "family": "Galactica",
+      "releaseDate": "2022-11-15",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "125M",
+      "description": "面向科学文献的语言模型，125M 参数。"
+    },
+    {
+      "id": "galactica-1.3b",
+      "displayName": "Galactica 1.3B",
+      "family": "Galactica",
+      "releaseDate": "2022-11-15",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "面向科学文献的语言模型，1.3B 参数。"
+    },
+    {
+      "id": "galactica-6.7b",
+      "displayName": "Galactica 6.7B",
+      "family": "Galactica",
+      "releaseDate": "2022-11-15",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.7B",
+      "description": "面向科学文献的语言模型，6.7B 参数。"
+    },
+    {
+      "id": "galactica-30b",
+      "displayName": "Galactica 30B",
+      "family": "Galactica",
+      "releaseDate": "2022-11-15",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B",
+      "description": "面向科学文献的语言模型，30B 参数。"
+    },
+    {
+      "id": "galactica-120b",
+      "displayName": "Galactica 120B",
+      "family": "Galactica",
+      "releaseDate": "2022-11-15",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "120B",
+      "description": "Galactica 系列最大规模模型，120B 参数。"
+    },
+    {
+      "id": "opt-iml-30b",
+      "displayName": "OPT-IML 30B",
+      "family": "OPT",
+      "releaseDate": "2022-12-20",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B",
+      "description": "OPT 的指令微调版本，30B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "opt-iml-175b",
+      "displayName": "OPT-IML 175B",
+      "family": "OPT",
+      "releaseDate": "2022-12-20",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "175B",
+      "description": "OPT 的指令微调版本，175B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-7b",
+      "displayName": "LLaMA 7B",
+      "family": "LLaMA",
+      "releaseDate": "2023-02-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "LLaMA 系列开放权重基础语言模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-13b",
+      "displayName": "LLaMA 13B",
+      "family": "LLaMA",
+      "releaseDate": "2023-02-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "LLaMA 系列开放权重基础语言模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-33b",
+      "displayName": "LLaMA 33B",
+      "family": "LLaMA",
+      "releaseDate": "2023-02-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33B",
+      "description": "LLaMA 系列开放权重基础语言模型，33B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-65b",
+      "displayName": "LLaMA 65B",
+      "family": "LLaMA",
+      "releaseDate": "2023-02-24",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "65B",
+      "description": "LLaMA 系列开放权重基础语言模型，65B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "sam-vit-b",
+      "displayName": "Segment Anything ViT-B",
+      "family": "SAM",
+      "releaseDate": "2023-04-05",
+      "contextWindow": 4096,
+      "maxOutput": 3,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "91M",
+      "description": "可提示图像分割模型，ViT-B 主干。"
+    },
+    {
+      "id": "sam-vit-l",
+      "displayName": "Segment Anything ViT-L",
+      "family": "SAM",
+      "releaseDate": "2023-04-05",
+      "contextWindow": 4096,
+      "maxOutput": 3,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "308M",
+      "description": "可提示图像分割模型，ViT-L 主干。"
+    },
+    {
+      "id": "sam-vit-h",
+      "displayName": "Segment Anything ViT-H",
+      "family": "SAM",
+      "releaseDate": "2023-04-05",
+      "contextWindow": 4096,
+      "maxOutput": 3,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "636M",
+      "description": "可提示图像分割模型，ViT-H 主干。"
+    },
+    {
+      "id": "dinov2-vit-s14",
+      "displayName": "DINOv2 ViT-S/14",
+      "family": "DINOv2",
+      "releaseDate": "2023-04-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "21M",
+      "description": "自监督视觉特征模型，ViT-S/14 主干。"
+    },
+    {
+      "id": "dinov2-vit-b14",
+      "displayName": "DINOv2 ViT-B/14",
+      "family": "DINOv2",
+      "releaseDate": "2023-04-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "86M",
+      "description": "自监督视觉特征模型，ViT-B/14 主干。"
+    },
+    {
+      "id": "dinov2-vit-l14",
+      "displayName": "DINOv2 ViT-L/14",
+      "family": "DINOv2",
+      "releaseDate": "2023-04-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "300M",
+      "description": "自监督视觉特征模型，ViT-L/14 主干。"
+    },
+    {
+      "id": "dinov2-vit-g14",
+      "displayName": "DINOv2 ViT-g/14",
+      "family": "DINOv2",
+      "releaseDate": "2023-04-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.1B",
+      "description": "自监督视觉特征模型，ViT-g/14 主干。"
+    },
+    {
+      "id": "musicgen-small",
+      "displayName": "MusicGen Small",
+      "family": "MusicGen",
+      "releaseDate": "2023-06-09",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "300M",
+      "description": "文本生成音乐的音频模型，Small 规模。"
+    },
+    {
+      "id": "musicgen-medium",
+      "displayName": "MusicGen Medium",
+      "family": "MusicGen",
+      "releaseDate": "2023-06-09",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "文本生成音乐的音频模型，Medium 规模。"
+    },
+    {
+      "id": "musicgen-large",
+      "displayName": "MusicGen Large",
+      "family": "MusicGen",
+      "releaseDate": "2023-06-09",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3.3B",
+      "description": "文本生成音乐的音频模型，Large 规模。"
+    },
+    {
+      "id": "llama-2-7b",
+      "displayName": "Llama 2 7B",
+      "family": "Llama 2",
+      "releaseDate": "2023-07-18",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Llama 2 开放权重预训练模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-2-7b-chat",
+      "displayName": "Llama 2 7B Chat",
+      "family": "Llama 2",
+      "releaseDate": "2023-07-18",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Llama 2 对话微调模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-2-13b",
+      "displayName": "Llama 2 13B",
+      "family": "Llama 2",
+      "releaseDate": "2023-07-18",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "Llama 2 开放权重预训练模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-2-13b-chat",
+      "displayName": "Llama 2 13B Chat",
+      "family": "Llama 2",
+      "releaseDate": "2023-07-18",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "Llama 2 对话微调模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-2-70b",
+      "displayName": "Llama 2 70B",
+      "family": "Llama 2",
+      "releaseDate": "2023-07-18",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Llama 2 开放权重预训练模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-2-70b-chat",
+      "displayName": "Llama 2 70B Chat",
+      "family": "Llama 2",
+      "releaseDate": "2023-07-18",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Llama 2 对话微调模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "audiogen-medium",
+      "displayName": "AudioGen Medium",
+      "family": "AudioGen",
+      "releaseDate": "2023-08-02",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "文本生成环境音效的音频模型，1.5B 参数。"
+    },
+    {
+      "id": "seamless-m4t-v1",
+      "displayName": "SeamlessM4T v1",
+      "family": "Seamless",
+      "releaseDate": "2023-08-22",
+      "contextWindow": 2048,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.2B",
+      "description": "多语种语音与文本翻译模型，支持语音到语音输出。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-7b",
+      "displayName": "Code Llama 7B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "面向代码生成的开放权重模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-13b",
+      "displayName": "Code Llama 13B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "面向代码生成的开放权重模型，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-34b",
+      "displayName": "Code Llama 34B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "面向代码生成的开放权重模型，34B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-python-7b",
+      "displayName": "Code Llama Python 7B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Code Llama 的 Python 专项版本，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-python-13b",
+      "displayName": "Code Llama Python 13B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "Code Llama 的 Python 专项版本，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-python-34b",
+      "displayName": "Code Llama Python 34B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "Code Llama 的 Python 专项版本，34B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-instruct-7b",
+      "displayName": "Code Llama Instruct 7B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "Code Llama 指令微调版本，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-instruct-13b",
+      "displayName": "Code Llama Instruct 13B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "Code Llama 指令微调版本，13B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-instruct-34b",
+      "displayName": "Code Llama Instruct 34B",
+      "family": "Code Llama",
+      "releaseDate": "2023-08-24",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "Code Llama 指令微调版本，34B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "seamless-m4t-v2",
+      "displayName": "SeamlessM4T v2",
+      "family": "Seamless",
+      "releaseDate": "2023-11-30",
+      "contextWindow": 2048,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2.3B",
+      "description": "SeamlessM4T 升级版，提升翻译质量与语种覆盖。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "llama-guard-7b",
+      "displayName": "Llama Guard 7B",
+      "family": "Llama Guard",
+      "releaseDate": "2023-12-07",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "基于 Llama 2 的内容安全分类模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "seamless-expressive",
+      "displayName": "Seamless Expressive",
+      "family": "Seamless",
+      "releaseDate": "2023-12-14",
+      "contextWindow": 2048,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "保留语气与节奏的语音翻译模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "seamless-streaming",
+      "displayName": "Seamless Streaming",
+      "family": "Seamless",
+      "releaseDate": "2023-12-14",
+      "contextWindow": 2048,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "description": "支持低延迟流式语音翻译的模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-llama-70b",
+      "displayName": "Code Llama 70B",
+      "family": "Code Llama",
+      "releaseDate": "2024-01-29",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Code Llama 系列的最大规模基础版本，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "code-llama-python-70b",
+      "displayName": "Code Llama Python 70B",
+      "family": "Code Llama",
+      "releaseDate": "2024-01-29",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Code Llama 的 Python 专项版本，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "code-llama-instruct-70b",
+      "displayName": "Code Llama Instruct 70B",
+      "family": "Code Llama",
+      "releaseDate": "2024-01-29",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Code Llama 指令微调版本，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "musicgen-melody",
+      "displayName": "MusicGen Melody",
+      "family": "MusicGen",
+      "releaseDate": "2024-03-13",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "支持旋律条件的音乐生成模型，1.5B 参数。"
+    },
+    {
+      "id": "llama-3-8b",
+      "displayName": "Llama 3 8B",
+      "family": "Llama 3",
+      "releaseDate": "2024-04-18",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "Llama 3 开放权重预训练模型，8B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-8b-instruct",
+      "displayName": "Llama 3 8B Instruct",
+      "family": "Llama 3",
+      "releaseDate": "2024-04-18",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "开放权重的指令微调模型，8B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-70b",
+      "displayName": "Llama 3 70B",
+      "family": "Llama 3",
+      "releaseDate": "2024-04-18",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Llama 3 开放权重预训练模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3-70b-instruct",
+      "displayName": "Llama 3 70B Instruct",
+      "family": "Llama 3",
+      "releaseDate": "2024-04-18",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Llama 3 指令微调模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "chameleon-7b",
+      "displayName": "Chameleon 7B",
+      "family": "Chameleon",
+      "releaseDate": "2024-05-17",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "图文统一 token 的混合模态模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-guard-2-8b",
+      "displayName": "Llama Guard 2 8B",
+      "family": "Llama Guard",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "基于 Llama 3 的安全分类模型，8B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-prompt-guard-86m",
+      "displayName": "Llama Prompt Guard 86M",
+      "family": "Llama Guard",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "86M",
+      "description": "提示注入与越狱检测分类模型，86M 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.1-8b",
+      "displayName": "Llama 3.1 8B",
+      "family": "Llama 3.1",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "Llama 3.1 开放权重基础模型，8B 参数，支持 128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.1-8b-instruct",
+      "displayName": "Llama 3.1 8B Instruct",
+      "family": "Llama 3.1",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "Llama 3.1 指令微调模型，8B 参数，支持工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.1-70b",
+      "displayName": "Llama 3.1 70B",
+      "family": "Llama 3.1",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Llama 3.1 开放权重基础模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.1-70b-instruct",
+      "displayName": "Llama 3.1 70B Instruct",
+      "family": "Llama 3.1",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Llama 3.1 指令微调模型，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.1-405b",
+      "displayName": "Llama 3.1 405B",
+      "family": "Llama 3.1",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "405B",
+      "description": "Llama 3.1 系列最大规模开放权重模型，405B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.1-405b-instruct",
+      "displayName": "Llama 3.1 405B Instruct",
+      "family": "Llama 3.1",
+      "releaseDate": "2024-07-23",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "405B",
+      "description": "Llama 3.1 旗舰指令微调模型，405B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "sam-2-tiny",
+      "displayName": "SAM 2 Tiny",
+      "family": "SAM 2",
+      "releaseDate": "2024-07-29",
+      "contextWindow": 4096,
+      "maxOutput": 3,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "39M",
+      "description": "支持视频分割的提示式分割模型，Tiny 规模。"
+    },
+    {
+      "id": "sam-2-small",
+      "displayName": "SAM 2 Small",
+      "family": "SAM 2",
+      "releaseDate": "2024-07-29",
+      "contextWindow": 4096,
+      "maxOutput": 3,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "46M",
+      "description": "支持视频分割的提示式分割模型，Small 规模。"
+    },
+    {
+      "id": "sam-2-base-plus",
+      "displayName": "SAM 2 Base+",
+      "family": "SAM 2",
+      "releaseDate": "2024-07-29",
+      "contextWindow": 4096,
+      "maxOutput": 3,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "81M",
+      "description": "支持视频分割的提示式分割模型，Base+ 规模。"
+    },
+    {
+      "id": "sam-2-large",
+      "displayName": "SAM 2 Large",
+      "family": "SAM 2",
+      "releaseDate": "2024-07-29",
+      "contextWindow": 4096,
+      "maxOutput": 3,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "224M",
+      "description": "支持视频分割的提示式分割模型，Large 规模。"
+    },
+    {
+      "id": "sam-2",
+      "displayName": "SAM 2",
+      "family": "SAM",
+      "releaseDate": "2024-07-29",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图像分割模型。"
+    },
+    {
+      "id": "llama-guard-3-8b",
+      "displayName": "Llama Guard 3 8B",
+      "family": "Llama Guard",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "面向 Llama 3.2 生态的安全分类模型，8B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-guard-3-1b",
+      "displayName": "Llama Guard 3 1B",
+      "family": "Llama Guard",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B",
+      "description": "轻量级安全分类模型，基于 Llama 3.2 1B。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-guard-3-11b-vision",
+      "displayName": "Llama Guard 3 11B Vision",
+      "family": "Llama Guard",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "11B",
+      "description": "支持图像输入的安全分类模型，11B 参数。"
+    },
+    {
+      "id": "llama-3.2-1b",
+      "displayName": "Llama 3.2 1B",
+      "family": "Llama 3.2",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B",
+      "description": "面向端侧部署的轻量基础模型，1B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.2-1b-instruct",
+      "displayName": "Llama 3.2 1B Instruct",
+      "family": "Llama 3.2",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B",
+      "description": "端侧指令微调模型，1B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.2-3b",
+      "displayName": "Llama 3.2 3B",
+      "family": "Llama 3.2",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "面向端侧部署的轻量基础模型，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.2-3b-instruct",
+      "displayName": "Llama 3.2 3B Instruct",
+      "family": "Llama 3.2",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "端侧指令微调模型，3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-3.2-11b-vision-instruct",
+      "displayName": "Llama 3.2 11B Vision Instruct",
+      "family": "Llama 3.2",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "11B",
+      "description": "支持图文输入的视觉指令模型，11B 参数。"
+    },
+    {
+      "id": "llama-3.2-90b-vision-instruct",
+      "displayName": "Llama 3.2 90B Vision Instruct",
+      "family": "Llama 3.2",
+      "releaseDate": "2024-09-25",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "90B",
+      "description": "Llama 3.2 视觉旗舰模型，90B 参数，支持图像理解。"
+    },
+    {
+      "id": "llama-3.3-70b-instruct",
+      "displayName": "Llama 3.3 70B Instruct",
+      "family": "Llama 3.3",
+      "releaseDate": "2024-12-06",
+      "contextWindow": 131072,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "Llama 3.3 指令微调模型，70B 参数，支持 128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "esm-3",
+      "displayName": "ESM-3",
+      "family": "ESM-3",
+      "releaseDate": "2025-01-01",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "蛋白质语言模型。"
+    },
+    {
+      "id": "llama-guard-4-12b",
+      "displayName": "Llama Guard 4 12B",
+      "family": "Llama Guard",
+      "releaseDate": "2025-04-05",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12B",
+      "description": "Llama 4 配套的多模态安全分类模型，12B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-prompt-guard-2-22m",
+      "displayName": "Llama Prompt Guard 2 22M",
+      "family": "Llama Guard",
+      "releaseDate": "2025-04-05",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "22M",
+      "description": "轻量提示注入检测模型，22M 参数，面向低延迟过滤。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-4-scout-17b-16e",
+      "displayName": "Llama 4 Scout",
+      "family": "Llama 4",
+      "releaseDate": "2025-04-05",
+      "contextWindow": 10000000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "17B active / 109B total",
+      "description": "Llama 4 原生多模态 MoE 模型，16 专家，支持超长上下文与图像输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-4-maverick-17b-128e",
+      "displayName": "Llama 4 Maverick",
+      "family": "Llama 4",
+      "releaseDate": "2025-04-05",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "17B active / 400B total",
+      "description": "Llama 4 原生多模态 MoE 模型，128 专家，支持图像输入与 1M 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-4-behemoth",
+      "displayName": "Llama 4 Behemoth",
+      "family": "Llama 4",
+      "releaseDate": "2025-04-05",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "288B active / 2T total",
+      "description": "Llama 4 系列的教师模型，MoE 架构，约 2T 总参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "dinov3-vit-s16",
+      "displayName": "DINOv3 ViT-S/16",
+      "family": "DINOv3",
+      "releaseDate": "2025-08-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "21M",
+      "description": "自监督视觉特征模型，ViT-S/16 主干，输出密集特征。"
+    },
+    {
+      "id": "dinov3-vit-b16",
+      "displayName": "DINOv3 ViT-B/16",
+      "family": "DINOv3",
+      "releaseDate": "2025-08-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "86M",
+      "description": "自监督视觉特征模型，ViT-B/16 主干。"
+    },
+    {
+      "id": "dinov3-vit-l16",
+      "displayName": "DINOv3 ViT-L/16",
+      "family": "DINOv3",
+      "releaseDate": "2025-08-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "300M",
+      "description": "自监督视觉特征模型，ViT-L/16 主干。"
+    },
+    {
+      "id": "dinov3-vit-7b16",
+      "displayName": "DINOv3 ViT-7B/16",
+      "family": "DINOv3",
+      "releaseDate": "2025-08-14",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "DINOv3 旗舰视觉主干，7B 参数，面向高分辨率密集预测。"
+    },
+    {
+      "id": "llama-4.1-405b",
+      "displayName": "Llama 4.1 405B",
+      "family": "Llama 4.1",
+      "releaseDate": "2026-01-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "405B",
+      "description": "开放权重通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-spark",
+      "displayName": "Muse Spark",
+      "family": "Muse",
+      "releaseDate": "2026-04-08",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "description": "Meta 的 Muse 系列旗舰大模型，支持多步推理与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-spark-1.1",
+      "displayName": "Muse Spark 1.1",
+      "family": "Muse",
+      "releaseDate": "2026-07-09",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "description": "Muse Spark 的迭代版本，强化指令遵循与代码能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "llama-5-preview",
+      "displayName": "Llama 5 Preview",
+      "family": "Llama 5",
+      "releaseDate": "2026-08-01",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "开放权重预览模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "muse-spark-1.2",
+      "displayName": "Muse Spark 1.2",
+      "family": "Muse",
+      "releaseDate": "2026-08-05",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "description": "Muse Spark 系列更新版本，提升长任务表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-glimmer-30b",
+      "displayName": "Muse Glimmer 30B",
+      "family": "Muse",
+      "releaseDate": "2026-08-10",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "30B",
+      "description": "面向智能体执行的开放权重模型，30B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-voice-transcribe",
+      "displayName": "Muse Voice Transcribe",
+      "family": "Muse",
+      "releaseDate": "2026-09-01",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "语音转写模型，支持多语种音频转文本。"
+    },
+    {
+      "id": "muse-spark-1.3",
+      "displayName": "Muse Spark 1.3",
+      "family": "Muse",
+      "releaseDate": "2026-09-02",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "description": "Muse Spark 系列更新版本，面向智能体与推理场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-wonder",
+      "displayName": "Muse Wonder",
+      "family": "Muse",
+      "releaseDate": "2026-10-12",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "description": "Muse 系列多模态模型，支持文本与图像理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-wonder-full",
+      "displayName": "Muse Wonder Full",
+      "family": "Muse",
+      "releaseDate": "2026-10-12",
+      "contextWindow": 262144,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "description": "Muse Wonder 的完整能力版本，面向高难度推理任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-spark-open",
+      "displayName": "Muse Spark Open",
+      "family": "Muse",
+      "releaseDate": "2026-10-15",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "816B total / 42B active",
+      "description": "Muse Spark 的开放权重 MoE 版本，816B 总参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-ember",
+      "displayName": "Muse Ember",
+      "family": "Muse",
+      "releaseDate": "2026-11-09",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向智能体执行的轻量模型，低延迟响应。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

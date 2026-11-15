@@ -1,0 +1,2099 @@
+{
+  "name": "DeepSeek",
+  "models": [
+    {
+      "id": "deepseek-llm-7b",
+      "displayName": "DeepSeek LLM 7B",
+      "family": "DeepSeek LLM",
+      "releaseDate": "2023-11-29",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源基础语言模型，7B 参数，中英双语预训练。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-llm-67b",
+      "displayName": "DeepSeek LLM 67B",
+      "family": "DeepSeek LLM",
+      "releaseDate": "2023-11-29",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "67B",
+      "description": "开源基础语言模型，67B 参数，面向通用文本生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-llm-7b-chat",
+      "displayName": "DeepSeek LLM 7B Chat",
+      "family": "DeepSeek LLM",
+      "releaseDate": "2023-11-29",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "对话微调模型，7B 参数，支持中英双语问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-llm-67b-chat",
+      "displayName": "DeepSeek LLM 67B Chat",
+      "family": "DeepSeek LLM",
+      "releaseDate": "2023-11-29",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "67B",
+      "description": "对话微调模型，67B 参数，面向复杂指令与推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-coder-1.3b",
+      "displayName": "DeepSeek Coder 1.3B",
+      "family": "DeepSeek Coder",
+      "releaseDate": "2023-10-31",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "开源代码模型，1.3B 参数，支持多语言代码补全。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-coder-6.7b",
+      "displayName": "DeepSeek Coder 6.7B",
+      "family": "DeepSeek Coder",
+      "releaseDate": "2023-10-31",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.7B",
+      "description": "开源代码模型，6.7B 参数，覆盖主流编程语言。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-coder-33b",
+      "displayName": "DeepSeek Coder 33B",
+      "family": "DeepSeek Coder",
+      "releaseDate": "2023-10-31",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33B",
+      "description": "开源代码模型，33B 参数，面向仓库级代码理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-coder-1.3b-instruct",
+      "displayName": "DeepSeek Coder 1.3B Instruct",
+      "family": "DeepSeek Coder",
+      "releaseDate": "2023-10-31",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.3B",
+      "description": "代码指令微调模型，1.3B 参数，支持自然语言到代码生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-coder-6.7b-instruct",
+      "displayName": "DeepSeek Coder 6.7B Instruct",
+      "family": "DeepSeek Coder",
+      "releaseDate": "2023-10-31",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "6.7B",
+      "description": "代码指令微调模型，6.7B 参数，支持补全与解释。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-coder-33b-instruct",
+      "displayName": "DeepSeek Coder 33B Instruct",
+      "family": "DeepSeek Coder",
+      "releaseDate": "2023-10-31",
+      "contextWindow": 16384,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33B",
+      "description": "代码指令微调模型，33B 参数，面向复杂编程任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-moe-16b",
+      "displayName": "DeepSeekMoE 16B",
+      "family": "DeepSeekMoE",
+      "releaseDate": "2024-01-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B / 2.8B active",
+      "description": "稀疏专家语言模型，16B 总参数，2.8B 激活参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-moe-16b-chat",
+      "displayName": "DeepSeekMoE 16B Chat",
+      "family": "DeepSeekMoE",
+      "releaseDate": "2024-01-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B / 2.8B active",
+      "description": "稀疏专家对话模型，16B 总参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-math-7b",
+      "displayName": "DeepSeekMath 7B",
+      "family": "DeepSeekMath",
+      "releaseDate": "2024-02-05",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "数学推理模型，7B 参数，基于代码模型初始化。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-math-7b-instruct",
+      "displayName": "DeepSeekMath 7B Instruct",
+      "family": "DeepSeekMath",
+      "releaseDate": "2024-02-05",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "数学指令微调模型，7B 参数，支持分步解题。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-math-7b-rl",
+      "displayName": "DeepSeekMath 7B RL",
+      "family": "DeepSeekMath",
+      "releaseDate": "2024-02-05",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "强化学习优化的数学推理模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-vl-7b-base",
+      "displayName": "DeepSeek-VL 7B Base",
+      "family": "DeepSeek-VL",
+      "releaseDate": "2024-03-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "开源视觉语言模型，7B 参数，支持图文混合输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-vl-7b-chat",
+      "displayName": "DeepSeek-VL 7B Chat",
+      "family": "DeepSeek-VL",
+      "releaseDate": "2024-03-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "视觉语言对话模型，7B 参数，面向图文问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-vl-1.3b-base",
+      "displayName": "DeepSeek-VL 1.3B Base",
+      "family": "DeepSeek-VL",
+      "releaseDate": "2024-03-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.3B",
+      "description": "轻量视觉语言模型，1.3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-vl-1.3b-chat",
+      "displayName": "DeepSeek-VL 1.3B Chat",
+      "family": "DeepSeek-VL",
+      "releaseDate": "2024-03-11",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.3B",
+      "description": "轻量视觉对话模型，1.3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v2",
+      "displayName": "DeepSeek-V2",
+      "family": "DeepSeek-V2",
+      "releaseDate": "2024-05-06",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "236B total / 21B active",
+      "description": "MoE 通用语言模型，支持 128K 上下文与长文档处理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "none",
+            "name": "None"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          }
+        ],
+        "defaultEffort": "none"
+      }
+    },
+    {
+      "id": "deepseek-v2-chat",
+      "displayName": "DeepSeek-V2 Chat",
+      "family": "DeepSeek-V2",
+      "releaseDate": "2024-05-06",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "236B total / 21B active",
+      "description": "MoE 对话模型，支持 128K 上下文与多轮问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v2-lite",
+      "displayName": "DeepSeek-V2-Lite",
+      "family": "DeepSeek-V2",
+      "releaseDate": "2024-05-15",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B total / 2.4B active",
+      "description": "轻量 MoE 模型，16B 总参数，面向本地部署。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v2-lite-chat",
+      "displayName": "DeepSeek-V2-Lite Chat",
+      "family": "DeepSeek-V2",
+      "releaseDate": "2024-05-15",
+      "contextWindow": 32768,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B total / 2.4B active",
+      "description": "轻量 MoE 对话模型，支持 32K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-coder-v2-lite-base",
+      "displayName": "DeepSeek-Coder-V2 Lite Base",
+      "family": "DeepSeek-Coder-V2",
+      "releaseDate": "2024-06-17",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B total / 2.4B active",
+      "description": "轻量代码 MoE 模型，支持 128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-coder-v2-lite-instruct",
+      "displayName": "DeepSeek-Coder-V2 Lite Instruct",
+      "family": "DeepSeek-Coder-V2",
+      "releaseDate": "2024-06-17",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "16B total / 2.4B active",
+      "description": "轻量代码指令模型，支持长上下文编程。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-coder-v2-base",
+      "displayName": "DeepSeek-Coder-V2 Base",
+      "family": "DeepSeek-Coder-V2",
+      "releaseDate": "2024-06-17",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "236B total / 21B active",
+      "description": "代码 MoE 模型，338 种编程语言支持。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-coder-v2-instruct",
+      "displayName": "DeepSeek-Coder-V2 Instruct",
+      "family": "DeepSeek-Coder-V2",
+      "releaseDate": "2024-06-17",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "236B total / 21B active",
+      "description": "代码指令模型，面向仓库级补全与修复。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-coder-v2-instruct-0724",
+      "displayName": "DeepSeek-Coder-V2 Instruct 0724",
+      "family": "DeepSeek-Coder-V2",
+      "releaseDate": "2024-07-24",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "236B total / 21B active",
+      "description": "代码指令模型更新版，提升多语言生成质量。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v2-chat-0628",
+      "displayName": "DeepSeek-V2 Chat 0628",
+      "family": "DeepSeek-V2",
+      "releaseDate": "2024-06-28",
+      "contextWindow": 128000,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "236B total / 21B active",
+      "description": "对话模型快照，优化中文写作与指令跟随。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v2.5",
+      "displayName": "DeepSeek-V2.5",
+      "family": "DeepSeek-V2.5",
+      "releaseDate": "2024-09-05",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "236B total / 21B active",
+      "description": "通用与代码能力融合模型，支持 128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "janus-1.3b",
+      "displayName": "Janus 1.3B",
+      "family": "Janus",
+      "releaseDate": "2024-10-17",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.3B",
+      "description": "统一多模态理解与生成模型，1.3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "janusflow-1.3b",
+      "displayName": "JanusFlow 1.3B",
+      "family": "Janus",
+      "releaseDate": "2024-11-14",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.3B",
+      "description": "基于流式生成的统一多模态模型，1.3B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-vl2-tiny",
+      "displayName": "DeepSeek-VL2 Tiny",
+      "family": "DeepSeek-VL2",
+      "releaseDate": "2024-12-13",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B total / 0.5B active",
+      "description": "MoE 视觉语言模型，轻量版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-vl2-small",
+      "displayName": "DeepSeek-VL2 Small",
+      "family": "DeepSeek-VL2",
+      "releaseDate": "2024-12-13",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "16B total / 2.8B active",
+      "description": "MoE 视觉语言模型，小尺寸版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-vl2",
+      "displayName": "DeepSeek-VL2",
+      "family": "DeepSeek-VL2",
+      "releaseDate": "2024-12-13",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "27B total / 4.5B active",
+      "description": "MoE 视觉语言模型，支持高分辨率图文理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v3",
+      "displayName": "DeepSeek-V3",
+      "family": "DeepSeek-V3",
+      "releaseDate": "2024-12-26",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "通用大语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v3-base",
+      "displayName": "DeepSeek-V3 Base",
+      "family": "DeepSeek-V3",
+      "releaseDate": "2024-12-26",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "基础预训练模型，671B 总参数，支持 128K 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-r1-zero",
+      "displayName": "DeepSeek-R1-Zero",
+      "family": "DeepSeek-R1",
+      "releaseDate": "2025-01-22",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "纯强化学习训练的推理模型，展示长思维链能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1",
+      "displayName": "DeepSeek-R1",
+      "family": "DeepSeek-R1",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 128000,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "开源推理模型，面向数学、代码与逻辑任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1-0528",
+      "displayName": "DeepSeek-R1-0528",
+      "family": "DeepSeek-R1",
+      "releaseDate": "2025-05-28",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "推理模型更新版，提升复杂推理稳定性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1-distill-qwen-1.5b",
+      "displayName": "DeepSeek-R1-Distill-Qwen 1.5B",
+      "family": "DeepSeek-R1 Distill",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.5B",
+      "description": "推理蒸馏模型，基于 Qwen 架构，1.5B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1-distill-qwen-7b",
+      "displayName": "DeepSeek-R1-Distill-Qwen 7B",
+      "family": "DeepSeek-R1 Distill",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "推理蒸馏模型，基于 Qwen 架构，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1-distill-qwen-14b",
+      "displayName": "DeepSeek-R1-Distill-Qwen 14B",
+      "family": "DeepSeek-R1 Distill",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "14B",
+      "description": "推理蒸馏模型，基于 Qwen 架构，14B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1-distill-qwen-32b",
+      "displayName": "DeepSeek-R1-Distill-Qwen 32B",
+      "family": "DeepSeek-R1 Distill",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "32B",
+      "description": "推理蒸馏模型，基于 Qwen 架构，32B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1-distill-llama-8b",
+      "displayName": "DeepSeek-R1-Distill-Llama 8B",
+      "family": "DeepSeek-R1 Distill",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "推理蒸馏模型，基于 Llama 架构，8B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-r1-distill-llama-70b",
+      "displayName": "DeepSeek-R1-Distill-Llama 70B",
+      "family": "DeepSeek-R1 Distill",
+      "releaseDate": "2025-01-20",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "70B",
+      "description": "推理蒸馏模型，基于 Llama 架构，70B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-v3-0324",
+      "displayName": "DeepSeek-V3-0324",
+      "family": "DeepSeek-V3",
+      "releaseDate": "2025-03-24",
+      "contextWindow": 131072,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "通用模型更新版，强化推理与前端代码能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-prover-v2-671b",
+      "displayName": "DeepSeek-Prover-V2 671B",
+      "family": "DeepSeek-Prover",
+      "releaseDate": "2025-04-30",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "形式化数学定理证明模型，面向 Lean 4。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-prover-v2-7b",
+      "displayName": "DeepSeek-Prover-V2 7B",
+      "family": "DeepSeek-Prover",
+      "releaseDate": "2025-04-30",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "轻量形式化证明模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-v3.1",
+      "displayName": "DeepSeek-V3.1",
+      "family": "DeepSeek-V3.1",
+      "releaseDate": "2025-08-21",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "混合推理通用模型，支持思考与非思考模式。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "none",
+            "name": "None"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v3.1-base",
+      "displayName": "DeepSeek-V3.1 Base",
+      "family": "DeepSeek-V3.1",
+      "releaseDate": "2025-08-21",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "基础预训练模型，面向后训练与微调。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v3.1-terminus",
+      "displayName": "DeepSeek-V3.1-Terminus",
+      "family": "DeepSeek-V3.1",
+      "releaseDate": "2025-09-22",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "更新版本，改善中英混用与智能体任务表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "none",
+            "name": "None"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v3.2-exp",
+      "displayName": "DeepSeek-V3.2-Exp",
+      "family": "DeepSeek-V3.2",
+      "releaseDate": "2025-09-29",
+      "contextWindow": 163840,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "实验版本，引入稀疏注意力以优化长上下文效率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "none",
+            "name": "None"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v3.2",
+      "displayName": "DeepSeek-V3.2",
+      "family": "DeepSeek-V3.2",
+      "releaseDate": "2025-12-01",
+      "contextWindow": 163840,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "开源通用模型，强化工具调用与长程推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "none",
+            "name": "None"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v3.2-speciale",
+      "displayName": "DeepSeek-V3.2-Speciale",
+      "family": "DeepSeek-V3.2",
+      "releaseDate": "2025-12-01",
+      "contextWindow": 163840,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "671B total / 37B active",
+      "description": "推理增强版本，面向竞赛级数学与算法任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "deepseek-ocr",
+      "displayName": "DeepSeek-OCR",
+      "family": "DeepSeek-OCR",
+      "releaseDate": "2025-10-21",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B",
+      "description": "光学压缩视觉文本模型，面向文档识别与理解。"
+    },
+    {
+      "id": "deepseek-ocr-2",
+      "displayName": "DeepSeek-OCR 2",
+      "family": "DeepSeek-OCR",
+      "releaseDate": "2026-01-28",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B",
+      "description": "视觉文本模型更新版，引入视觉因果流机制。"
+    },
+    {
+      "id": "deepseek-math-v2",
+      "displayName": "DeepSeekMath-V2",
+      "family": "DeepSeekMath",
+      "releaseDate": "2025-11-27",
+      "contextWindow": 32768,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "description": "自验证数学推理模型，面向定理证明与数学竞赛。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "janus-pro-1b",
+      "displayName": "Janus-Pro 1B",
+      "family": "Janus",
+      "releaseDate": "2025-01-25",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1B",
+      "description": "统一多模态理解与生成模型，1B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "janus-pro-7b",
+      "displayName": "Janus-Pro 7B",
+      "family": "Janus",
+      "releaseDate": "2025-01-25",
+      "contextWindow": 4096,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "7B",
+      "description": "统一多模态理解与生成模型，7B 参数。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "deepseek-v4-preview",
+      "displayName": "DeepSeek-V4 Preview",
+      "family": "DeepSeek-V4",
+      "releaseDate": "2026-04-24",
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "开源预览版本，支持百万级上下文与原生视觉理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "displayName": "DeepSeek-V4-Pro",
+      "family": "DeepSeek-V4",
+      "releaseDate": "2026-05-11",
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.6T total / 49B active",
+      "description": "旗舰 MoE 模型，面向长上下文与复杂推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "displayName": "DeepSeek-V4-Flash",
+      "family": "DeepSeek-V4",
+      "releaseDate": "2026-05-11",
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "284B total / 13B active",
+      "description": "轻量 MoE 模型，兼顾吞吐与成本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-v4-flash-0731",
+      "displayName": "DeepSeek-V4-Flash-0731",
+      "family": "DeepSeek-V4",
+      "releaseDate": "2026-08-01",
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "284B total / 13B active",
+      "description": "轻量模型快照，优化高并发场景推理效率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-v4-pro-0813",
+      "displayName": "DeepSeek-V4-Pro-0813",
+      "family": "DeepSeek-V4",
+      "releaseDate": "2026-08-13",
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.6T total / 49B active",
+      "description": "旗舰模型快照，提升数学、代码与长文档分析。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "displayName": "DeepSeek-V4.1-Flash",
+      "family": "DeepSeek-V4.1",
+      "releaseDate": "2026-09-13",
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "552B total / 8B input + 16B output active",
+      "description": "轻量旗舰模型，采用因果编码解码非对称结构。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "displayName": "DeepSeek-V4.1-Flash-1017",
+      "family": "DeepSeek-V4.1",
+      "releaseDate": "2026-10-18",
+      "contextWindow": 1000000,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "552B total / 8B input + 16B output active",
+      "description": "轻量旗舰更新版，强化端到端项目构建能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

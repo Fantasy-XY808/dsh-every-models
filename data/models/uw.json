@@ -1,0 +1,109 @@
+{
+  "name": "University of Washington",
+  "models": [
+    {
+      "id": "guanaco-7b",
+      "displayName": "Guanaco 7B",
+      "family": "Guanaco",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "基于 LLaMA 的指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "guanaco-13b",
+      "displayName": "Guanaco 13B",
+      "family": "Guanaco",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "13B",
+      "description": "基于 LLaMA 的指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "guanaco-33b",
+      "displayName": "Guanaco 33B",
+      "family": "Guanaco",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33B",
+      "description": "基于 LLaMA 的指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "guanaco-65b",
+      "displayName": "Guanaco 65B",
+      "family": "Guanaco",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "65B",
+      "description": "基于 LLaMA 的指令模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    }
+  ]
+}

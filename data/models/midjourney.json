@@ -1,0 +1,185 @@
+{
+  "name": "Midjourney",
+  "models": [
+    {
+      "id": "midjourney-v1",
+      "displayName": "Midjourney v1",
+      "family": "Midjourney",
+      "releaseDate": "2022-07-12",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "Midjourney 公测初代文生图模型，单次提示输出四张图。"
+    },
+    {
+      "id": "midjourney-v2",
+      "displayName": "Midjourney v2",
+      "family": "Midjourney",
+      "releaseDate": "2022-08-15",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第二代文生图模型，提升构图与色彩表现。"
+    },
+    {
+      "id": "midjourney-v3",
+      "displayName": "Midjourney v3",
+      "family": "Midjourney",
+      "releaseDate": "2022-09-20",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第三代文生图模型，引入更丰富的艺术风格。"
+    },
+    {
+      "id": "midjourney-v4",
+      "displayName": "Midjourney v4",
+      "family": "Midjourney",
+      "releaseDate": "2022-11-05",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第四代文生图模型，显著提升写实度与细节。"
+    },
+    {
+      "id": "midjourney-v5",
+      "displayName": "Midjourney v5",
+      "family": "Midjourney",
+      "releaseDate": "2023-03-15",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第五代文生图模型，改进光影与材质表现。"
+    },
+    {
+      "id": "midjourney-v5.1",
+      "displayName": "Midjourney v5.1",
+      "family": "Midjourney",
+      "releaseDate": "2023-05-04",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "v5 更新版本，提升画面锐度与提示词理解。"
+    },
+    {
+      "id": "midjourney-v5.2",
+      "displayName": "Midjourney v5.2",
+      "family": "Midjourney",
+      "releaseDate": "2023-06-22",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "v5 系列最终版本，新增风格化与变焦外扩能力。"
+    },
+    {
+      "id": "midjourney-v6",
+      "displayName": "Midjourney v6",
+      "family": "Midjourney",
+      "releaseDate": "2023-12-21",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第六代文生图模型，改进提示词遵循与文字渲染。"
+    },
+    {
+      "id": "midjourney-v6.1",
+      "displayName": "Midjourney v6.1",
+      "family": "Midjourney",
+      "releaseDate": "2024-07-30",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "v6 更新版本，提升图像质量与细节连贯性。"
+    },
+    {
+      "id": "midjourney-v7",
+      "displayName": "Midjourney v7",
+      "family": "Midjourney",
+      "releaseDate": "2025-04-03",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第七代文生图模型，采用新架构并支持草稿模式。"
+    },
+    {
+      "id": "midjourney-v8",
+      "displayName": "Midjourney v8",
+      "family": "Midjourney",
+      "releaseDate": "2026-03-17",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第八代文生图模型，提升提示词还原与风格控制。"
+    },
+    {
+      "id": "midjourney-v8.1",
+      "displayName": "Midjourney v8.1",
+      "family": "Midjourney",
+      "releaseDate": "2026-04-14",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "v8 更新版本，优化细节表现与生成稳定性。"
+    },
+    {
+      "id": "midjourney-niji-4",
+      "displayName": "Niji 4",
+      "family": "Niji",
+      "releaseDate": "2022-12-01",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "面向动漫风格的文生图模型。"
+    },
+    {
+      "id": "midjourney-niji-5",
+      "displayName": "Niji 5",
+      "family": "Niji",
+      "releaseDate": "2023-04-20",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "Niji 系列动漫模型，改进角色与场景表现。"
+    },
+    {
+      "id": "midjourney-niji-6",
+      "displayName": "Niji 6",
+      "family": "Niji",
+      "releaseDate": "2024-01-10",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "Niji 第六代动漫模型，强化风格多样性与一致性。"
+    }
+  ]
+}

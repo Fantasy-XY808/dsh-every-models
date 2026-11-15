@@ -1,0 +1,3481 @@
+{
+  "name": "Google",
+  "models": [
+    {
+      "id": "word2vec",
+      "displayName": "Word2Vec",
+      "family": "Word2Vec",
+      "releaseDate": "2013-01-16",
+      "contextWindow": 1000,
+      "maxOutput": 300,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "词向量表示模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "seq2seq",
+      "displayName": "Seq2Seq",
+      "family": "Seq2Seq",
+      "releaseDate": "2014-09-10",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "序列到序列神经机器翻译模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gnmt",
+      "displayName": "GNMT",
+      "family": "GNMT",
+      "releaseDate": "2016-09-27",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "—",
+      "description": "谷歌神经机器翻译系统。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "transformer",
+      "displayName": "Transformer",
+      "family": "Transformer",
+      "releaseDate": "2017-06-12",
+      "contextWindow": 1024,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "65M",
+      "description": "基于自注意力机制的序列模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bert-base-uncased",
+      "displayName": "BERT Base",
+      "family": "BERT",
+      "releaseDate": "2018-10-11",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "110M",
+      "description": "双向编码器语言模型，用于文本分类、问答与语义匹配。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bert-large-uncased",
+      "displayName": "BERT Large",
+      "family": "BERT",
+      "releaseDate": "2018-10-11",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "340M",
+      "description": "大规模双向编码器，提供更强的上下文语义表示。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bert-base-multilingual-cased",
+      "displayName": "BERT Multilingual",
+      "family": "BERT",
+      "releaseDate": "2018-10-11",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "178M",
+      "description": "多语言双向 Transformer 编码器。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "albert-base-v2",
+      "displayName": "ALBERT Base v2",
+      "family": "ALBERT",
+      "releaseDate": "2019-09-26",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "12M",
+      "description": "轻量化 BERT 变体。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "t5-11b",
+      "displayName": "T5 11B",
+      "family": "T5",
+      "releaseDate": "2019-10-23",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "11B",
+      "description": "T5 系列最大版本，用于高精度文本迁移任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "t5-3b",
+      "displayName": "T5 3B",
+      "family": "T5",
+      "releaseDate": "2019-10-23",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "中大型 T5 模型，适合高质量条件生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "t5-base",
+      "displayName": "T5 Base",
+      "family": "T5",
+      "releaseDate": "2019-10-23",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "220M",
+      "description": "通用文本到文本模型，覆盖翻译、摘要与分类任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "t5-large",
+      "displayName": "T5 Large",
+      "family": "T5",
+      "releaseDate": "2019-10-23",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "770M",
+      "description": "参数量更大的 T5 版本，提升生成质量与稳定性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "t5-small",
+      "displayName": "T5 Small",
+      "family": "T5",
+      "releaseDate": "2019-10-23",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "60M",
+      "description": "文本到文本统一框架的小型版本，适合快速实验。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "electra-base",
+      "displayName": "ELECTRA Base",
+      "family": "ELECTRA",
+      "releaseDate": "2020-03-10",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "110M",
+      "description": "替换式预训练的 Transformer 编码器。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mt5-large",
+      "displayName": "mT5 Large",
+      "family": "mT5",
+      "releaseDate": "2020-10-22",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "580M",
+      "description": "多语言 T5 模型，覆盖上百种语言的生成任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "mt5-base",
+      "displayName": "mT5 Base",
+      "family": "mT5",
+      "releaseDate": "2020-10-22",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "580M",
+      "description": "多语言文本到文本模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "byt5-base",
+      "displayName": "ByT5 Base",
+      "family": "ByT5",
+      "releaseDate": "2021-05-17",
+      "contextWindow": 1024,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "580M",
+      "description": "直接处理字节序列的模型，对拼写噪声更稳健。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "lamda",
+      "displayName": "LaMDA",
+      "family": "LaMDA",
+      "releaseDate": "2021-05-18",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "137B",
+      "description": "对话专用语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "palm-540b",
+      "displayName": "PaLM 540B",
+      "family": "PaLM",
+      "releaseDate": "2022-04-04",
+      "contextWindow": 2048,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "540B",
+      "description": "密集解码器模型，展示大规模推理与少样本能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "palm",
+      "displayName": "PaLM",
+      "family": "PaLM",
+      "releaseDate": "2022-04-04",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "540B",
+      "description": "稠密解码器语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "flamingo",
+      "displayName": "Flamingo",
+      "family": "Flamingo",
+      "releaseDate": "2022-04-29",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "80B",
+      "description": "多模态视觉语言模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "chirp",
+      "displayName": "Chirp",
+      "family": "Chirp",
+      "releaseDate": "2022-05-11",
+      "contextWindow": 512,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "语音识别模型，支持多语种转写与说话人分离。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "ul2-20b",
+      "displayName": "UL2 20B",
+      "family": "UL2",
+      "releaseDate": "2022-05-12",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "20B",
+      "description": "统一语言学习模型，混合多种去噪目标训练。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "imagen",
+      "displayName": "Imagen",
+      "family": "Imagen",
+      "releaseDate": "2022-05-23",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "扩散文生图模型，借助大语言模型编码提示词。"
+    },
+    {
+      "id": "minerva-8b",
+      "displayName": "Minerva 8B",
+      "family": "Minerva",
+      "releaseDate": "2022-06-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B",
+      "description": "数学推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "minerva-62b",
+      "displayName": "Minerva 62B",
+      "family": "Minerva",
+      "releaseDate": "2022-06-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "62B",
+      "description": "数学推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "minerva-540b",
+      "displayName": "Minerva 540B",
+      "family": "Minerva",
+      "releaseDate": "2022-06-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "540B",
+      "description": "数学推理模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "flan-t5-xl",
+      "displayName": "FLAN-T5 XL",
+      "family": "FLAN-T5",
+      "releaseDate": "2022-10-21",
+      "contextWindow": 512,
+      "maxOutput": 512,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "3B",
+      "description": "指令微调的 T5 模型，支持零样本与少样本任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "musiclm",
+      "displayName": "MusicLM",
+      "family": "MusicLM",
+      "releaseDate": "2023-01-26",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本到音乐生成模型，按描述合成音乐片段。"
+    },
+    {
+      "id": "siglip",
+      "displayName": "SigLIP",
+      "family": "SigLIP",
+      "releaseDate": "2023-05-01",
+      "contextWindow": 64,
+      "maxOutput": 768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "400M",
+      "description": "图文对比模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "chat-bison@001",
+      "displayName": "Chat Bison",
+      "family": "PaLM 2",
+      "releaseDate": "2023-05-10",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "多轮对话模型，适合客服与虚拟助手场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "code-bison@001",
+      "displayName": "Code Bison",
+      "family": "PaLM 2",
+      "releaseDate": "2023-05-10",
+      "contextWindow": 6144,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "代码生成模型，支持补全、解释与单元测试编写。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "codechat-bison@001",
+      "displayName": "Code Chat Bison",
+      "family": "PaLM 2",
+      "releaseDate": "2023-05-10",
+      "contextWindow": 6144,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "面向编程问答的对话模型，可结合代码上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "palm-2",
+      "displayName": "PaLM 2",
+      "family": "PaLM 2",
+      "releaseDate": "2023-05-10",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "第二代 PaLM 模型，强化多语言、代码与推理能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "text-bison@001",
+      "displayName": "Text Bison",
+      "family": "PaLM 2",
+      "releaseDate": "2023-05-10",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Vertex AI 上的生成模型，面向通用文本任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "textembedding-gecko@001",
+      "displayName": "Text Embedding Gecko",
+      "family": "Gecko",
+      "releaseDate": "2023-05-10",
+      "contextWindow": 3072,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本嵌入模型，为语义搜索与聚类生成向量。"
+    },
+    {
+      "id": "text-unicorn@001",
+      "displayName": "Text Unicorn",
+      "family": "PaLM 2",
+      "releaseDate": "2023-06-07",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "540B",
+      "description": "PaLM 2 最大规模变体，用于高难度生成与推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "med-palm-2",
+      "displayName": "Med-PaLM 2",
+      "family": "Med-PaLM",
+      "releaseDate": "2023-08-08",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "面向医疗问答调优的模型，强调专业领域准确性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "text-bison-32k",
+      "displayName": "Text Bison 32K",
+      "family": "PaLM 2",
+      "releaseDate": "2023-08-29",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "长上下文版本，支持整份文档的摘要与问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gemini-nano-1",
+      "displayName": "Gemini Nano 1",
+      "family": "Gemini 1.0",
+      "releaseDate": "2023-12-06",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.8B",
+      "description": "端侧模型，为手机本地任务提供离线推理能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gemini-pro",
+      "displayName": "Gemini 1.0 Pro",
+      "family": "Gemini 1.0",
+      "releaseDate": "2023-12-13",
+      "contextWindow": 32768,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Gemini 首批通用模型，支持文本生成与多轮对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gemini-pro-vision",
+      "displayName": "Gemini 1.0 Pro Vision",
+      "family": "Gemini 1.0",
+      "releaseDate": "2023-12-13",
+      "contextWindow": 16384,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "支持图像理解的多模态模型，可描述图表与照片。"
+    },
+    {
+      "id": "imagen-2",
+      "displayName": "Imagen 2",
+      "family": "Imagen",
+      "releaseDate": "2023-12-13",
+      "contextWindow": 480,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "第二代图像模型，提升写实度与文字渲染质量。"
+    },
+    {
+      "id": "medlm-large",
+      "displayName": "MedLM Large",
+      "family": "MedLM",
+      "releaseDate": "2023-12-13",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "医疗领域大型模型，面向复杂医学推理任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "medlm-medium",
+      "displayName": "MedLM Medium",
+      "family": "MedLM",
+      "releaseDate": "2023-12-13",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "医疗领域生成模型，用于病历摘要与临床问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gemini-1.0-ultra",
+      "displayName": "Gemini 1.0 Ultra",
+      "family": "Gemini 1.0",
+      "releaseDate": "2024-02-08",
+      "contextWindow": 32768,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Gemini 1.0 旗舰模型，面向高复杂度多模态任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "ultra"
+      }
+    },
+    {
+      "id": "gemini-1.0-pro-001",
+      "displayName": "Gemini 1.0 Pro 001",
+      "family": "Gemini 1.0",
+      "releaseDate": "2024-02-15",
+      "contextWindow": 32768,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Gemini 1.0 Pro 的稳定快照，供生产环境固定调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-1.5-pro",
+      "displayName": "Gemini 1.5 Pro",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-02-15",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "引入百万级上下文的多模态模型，支持长视频理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "textembedding-gecko@003",
+      "displayName": "Text Embedding Gecko 003",
+      "family": "Gecko",
+      "releaseDate": "2024-02-15",
+      "contextWindow": 3072,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "升级版嵌入模型，提升多语言检索表现。"
+    },
+    {
+      "id": "gemma-2b",
+      "displayName": "Gemma 2B",
+      "family": "Gemma 1",
+      "releaseDate": "2024-02-21",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "轻量开源模型，适合本地推理与端侧应用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-2b-it",
+      "displayName": "Gemma 2B Instruct",
+      "family": "Gemma 1",
+      "releaseDate": "2024-02-21",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "指令微调版本，支持对话与轻量任务自动化。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-7b",
+      "displayName": "Gemma 7B",
+      "family": "Gemma 1",
+      "releaseDate": "2024-02-21",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源通用模型，覆盖问答、摘要与代码辅助。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-7b-it",
+      "displayName": "Gemma 7B Instruct",
+      "family": "Gemma 1",
+      "releaseDate": "2024-02-21",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "指令微调版本，面向对话助手与内容生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "recurrentgemma-2b",
+      "displayName": "RecurrentGemma 2B",
+      "family": "RecurrentGemma",
+      "releaseDate": "2024-03-13",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "混合循环架构模型，降低长序列推理的内存占用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codegemma-2b",
+      "displayName": "CodeGemma 2B",
+      "family": "CodeGemma",
+      "releaseDate": "2024-04-09",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "代码专用模型，支持行内补全与语法纠错。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "codegemma-7b",
+      "displayName": "CodeGemma 7B",
+      "family": "CodeGemma",
+      "releaseDate": "2024-04-09",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "代码专用模型，面向仓库级补全与测试生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-1.1-2b-it",
+      "displayName": "Gemma 1.1 2B Instruct",
+      "family": "Gemma 1.1",
+      "releaseDate": "2024-04-09",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "1.1 版本小模型，减少重复输出并提升事实性。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-1.1-7b-it",
+      "displayName": "Gemma 1.1 7B Instruct",
+      "family": "Gemma 1.1",
+      "releaseDate": "2024-04-09",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "1.1 版本主力模型，改善多轮对话与代码生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-1.5-flash",
+      "displayName": "Gemini 1.5 Flash",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "轻量高速多模态模型，适合大规模在线服务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-1.5-flash-001",
+      "displayName": "Gemini 1.5 Flash 001",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Flash 的稳定快照，提供可预期的吞吐与配额。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-nano-2",
+      "displayName": "Gemini Nano 2",
+      "family": "Gemini 1.0",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 8192,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B",
+      "description": "第二代端侧模型，提升本地摘要与回复质量。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "paligemma-3b",
+      "displayName": "PaliGemma 3B",
+      "family": "PaliGemma",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 2048,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "3B",
+      "description": "视觉语言模型，支持图像描述、检测与分割提示。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "text-embedding-004",
+      "displayName": "Text Embedding 004",
+      "family": "Gecko",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 2048,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "通用文本嵌入模型，用于检索增强与相似度排序。"
+    },
+    {
+      "id": "text-multilingual-embedding-002",
+      "displayName": "Text Multilingual Embedding 002",
+      "family": "Gecko",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "多语言嵌入模型，支持跨语言语义匹配。"
+    },
+    {
+      "id": "veo-001",
+      "displayName": "Veo",
+      "family": "Veo",
+      "releaseDate": "2024-05-14",
+      "contextWindow": 480,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视频生成模型，可根据文本或图像生成 1080p 片段。"
+    },
+    {
+      "id": "gemini-1.5-pro-001",
+      "displayName": "Gemini 1.5 Pro 001",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-05-24",
+      "contextWindow": 2097152,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "稳定版快照，扩展上下文并改善指令跟随。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "semantic-ranker-default-004",
+      "displayName": "Semantic Ranker 004",
+      "family": "Semantic Ranker",
+      "releaseDate": "2024-06-18",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "检索重排序模型，按语义相关性对候选文档打分。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "lyria-002",
+      "displayName": "Lyria 2",
+      "family": "Lyria",
+      "releaseDate": "2024-06-24",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "音乐生成模型，支持风格控制与乐器编排。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-2-27b",
+      "displayName": "Gemma 2 27B",
+      "family": "Gemma 2",
+      "releaseDate": "2024-06-27",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "27B",
+      "description": "第二代大尺寸模型，接近同级闭源模型表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-2-27b-it",
+      "displayName": "Gemma 2 27B Instruct",
+      "family": "Gemma 2",
+      "releaseDate": "2024-06-27",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "27B",
+      "description": "指令微调版本，用于高质量长文生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-2-9b",
+      "displayName": "Gemma 2 9B",
+      "family": "Gemma 2",
+      "releaseDate": "2024-06-27",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "第二代开源模型，引入交替注意力提升效率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-2-9b-it",
+      "displayName": "Gemma 2 9B Instruct",
+      "family": "Gemma 2",
+      "releaseDate": "2024-06-27",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "指令微调版本，适合对话与知识问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "shieldgemma-9b",
+      "displayName": "ShieldGemma 9B",
+      "family": "ShieldGemma",
+      "releaseDate": "2024-07-31",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "9B",
+      "description": "内容安全模型，对有害提示与回复进行分类。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-1.5-pro-exp-0801",
+      "displayName": "Gemini 1.5 Pro Exp 0801",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 2097152,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "实验版本，用于验证更强推理与代码能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-2-2b",
+      "displayName": "Gemma 2 2B",
+      "family": "Gemma 2",
+      "releaseDate": "2024-08-01",
+      "contextWindow": 8192,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "第二代最小版本，面向浏览器与移动端部署。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "imagen-3.0-generate-001",
+      "displayName": "Imagen 3",
+      "family": "Imagen",
+      "releaseDate": "2024-08-14",
+      "contextWindow": 480,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "第三代图像模型，细节更丰富且伪影更少。"
+    },
+    {
+      "id": "gemini-1.5-flash-002",
+      "displayName": "Gemini 1.5 Flash 002",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-09-24",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "升级版 Flash 快照，提升长上下文检索与多语言表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-1.5-pro-002",
+      "displayName": "Gemini 1.5 Pro 002",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-09-24",
+      "contextWindow": 2097152,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "性能优化快照，降低延迟并提升数学与视觉表现。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "chirp-2",
+      "displayName": "Chirp 2",
+      "family": "Chirp",
+      "releaseDate": "2024-09-26",
+      "contextWindow": 512,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "第二代语音模型，提升嘈杂环境下的识别准确率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-1.5-flash-8b",
+      "displayName": "Gemini 1.5 Flash 8B",
+      "family": "Gemini 1.5",
+      "releaseDate": "2024-10-03",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "小尺寸 Flash 模型，面向高吞吐与低成本场景。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "imagen-3.0-fast-generate-001",
+      "displayName": "Imagen 3 Fast",
+      "family": "Imagen",
+      "releaseDate": "2024-10-16",
+      "contextWindow": 480,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "快速版图像模型，以更低延迟生成高质量图片。"
+    },
+    {
+      "id": "gemini-2.0-flash-exp",
+      "displayName": "Gemini 2.0 Flash Exp",
+      "family": "Gemini 2.0",
+      "releaseDate": "2024-12-11",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "第二代 Flash 实验版，原生支持工具调用与多模态输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "veo-2.0-generate-001",
+      "displayName": "Veo 2",
+      "family": "Veo",
+      "releaseDate": "2024-12-16",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "第二代视频模型，改善物理一致性与镜头控制。"
+    },
+    {
+      "id": "gemini-2.0-flash-thinking-exp",
+      "displayName": "Gemini 2.0 Flash Thinking Exp",
+      "family": "Gemini 2.0",
+      "releaseDate": "2024-12-19",
+      "contextWindow": 32768,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "带思考过程的实验模型，先推理再给出答案。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.0-flash-thinking-exp-01-21",
+      "displayName": "Gemini 2.0 Flash Thinking 0121",
+      "family": "Gemini 2.0",
+      "releaseDate": "2025-01-21",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "更新版思考模型，扩大上下文并提升数学推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.0-flash",
+      "displayName": "Gemini 2.0 Flash",
+      "family": "Gemini 2.0",
+      "releaseDate": "2025-02-05",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "正式版多模态模型，兼顾速度与推理质量。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.0-flash-lite",
+      "displayName": "Gemini 2.0 Flash-Lite",
+      "family": "Gemini 2.0",
+      "releaseDate": "2025-02-05",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "高性价比轻量模型，适合海量简单请求。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.0-pro-exp-02-05",
+      "displayName": "Gemini 2.0 Pro Exp",
+      "family": "Gemini 2.0",
+      "releaseDate": "2025-02-05",
+      "contextWindow": 2097152,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Pro 级实验模型，面向复杂代码与推理任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.0-flash-live-001",
+      "displayName": "Gemini 2.0 Flash Live 001",
+      "family": "Gemini 2.0",
+      "releaseDate": "2025-02-24",
+      "contextWindow": 1048576,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "实时语音与视频交互模型，支持低延迟双向对话。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-embedding-exp-03-07",
+      "displayName": "Gemini Embedding Exp",
+      "family": "Gemini Embedding",
+      "releaseDate": "2025-03-07",
+      "contextWindow": 8192,
+      "maxOutput": 3072,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "实验版嵌入模型，支持弹性维度与长文本输入。"
+    },
+    {
+      "id": "gemma-3-12b-it",
+      "displayName": "Gemma 3 12B Instruct",
+      "family": "Gemma 3",
+      "releaseDate": "2025-03-12",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "12B",
+      "description": "多模态中型模型，支持上百种语言与长文档。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-3-1b-it",
+      "displayName": "Gemma 3 1B Instruct",
+      "family": "Gemma 3",
+      "releaseDate": "2025-03-12",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1B",
+      "description": "第三代最轻量版本，适合离线文本任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-3-27b-it",
+      "displayName": "Gemma 3 27B Instruct",
+      "family": "Gemma 3",
+      "releaseDate": "2025-03-12",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "27B",
+      "description": "第三代旗舰模型，在推理与视觉理解上大幅提升。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-3-4b-it",
+      "displayName": "Gemma 3 4B Instruct",
+      "family": "Gemma 3",
+      "releaseDate": "2025-03-12",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "4B",
+      "description": "支持图像输入的紧凑模型，可运行在单张加速卡上。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.5-pro-preview-03-25",
+      "displayName": "Gemini 2.5 Pro Preview 0325",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-03-25",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "2.5 系列首个预览版，强化推理与代码生成。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.5-flash-preview-04-17",
+      "displayName": "Gemini 2.5 Flash Preview 0417",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-04-17",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "可调思考预算的预览模型，在成本与质量间平衡。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.0-flash-preview-image-generation",
+      "displayName": "Gemini 2.0 Flash Image Generation",
+      "family": "Gemini 2.0",
+      "releaseDate": "2025-05-07",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "支持原生图像生成与编辑的多模态预览模型。"
+    },
+    {
+      "id": "chirp-3-hd",
+      "displayName": "Chirp 3 HD",
+      "family": "Chirp",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 512,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高保真语音合成模型，提供自然的多语言发音。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.5-flash-preview-tts",
+      "displayName": "Gemini 2.5 Flash TTS",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 32768,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "语音合成模型，支持多说话人与情感化朗读。"
+    },
+    {
+      "id": "gemini-2.5-pro-preview-tts",
+      "displayName": "Gemini 2.5 Pro TTS",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 32768,
+      "maxOutput": 16384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "高质量语音合成模型，用于有声书与播报场景。"
+    },
+    {
+      "id": "imagen-4.0-generate-001",
+      "displayName": "Imagen 4",
+      "family": "Imagen",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 480,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "第四代图像模型，支持 2K 分辨率与准确排版。"
+    },
+    {
+      "id": "imagen-4.0-ultra-generate-001",
+      "displayName": "Imagen 4 Ultra",
+      "family": "Imagen",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 480,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图像模型高质量档位，强调细节与提示词遵循。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "ultra"
+      }
+    },
+    {
+      "id": "veo-3.0-fast-generate-001",
+      "displayName": "Veo 3 Fast",
+      "family": "Veo",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "快速版视频模型，适合批量创意迭代。"
+    },
+    {
+      "id": "veo-3.0-generate-001",
+      "displayName": "Veo 3",
+      "family": "Veo",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "原生支持音频的视频生成模型，可同步对白与音效。"
+    },
+    {
+      "id": "imagen-4",
+      "displayName": "Imagen 4",
+      "family": "Imagen",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "文本到图像模型。"
+    },
+    {
+      "id": "veo-3",
+      "displayName": "Veo 3",
+      "family": "Veo",
+      "releaseDate": "2025-05-20",
+      "contextWindow": 256,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视频生成模型。"
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "displayName": "Gemini 2.5 Flash",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-06-17",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "正式版高速模型，支持思考预算与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.5-flash-lite-preview-06-17",
+      "displayName": "Gemini 2.5 Flash-Lite Preview",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-06-17",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "轻量预览模型，面向高并发分类与信息抽取。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "displayName": "Gemini 2.5 Pro",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-06-17",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "正式版旗舰模型，在长上下文与多模态推理上领先。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-3n-e2b",
+      "displayName": "Gemma 3n E2B",
+      "family": "Gemma 3n",
+      "releaseDate": "2025-06-26",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "2B",
+      "description": "面向端侧的多模态模型，采用逐层参数加载降低内存。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-3n-e4b",
+      "displayName": "Gemma 3n E4B",
+      "family": "Gemma 3n",
+      "releaseDate": "2025-06-26",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "4B",
+      "description": "端侧多模态模型，支持音频、图像与文本输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "medgemma-27b",
+      "displayName": "MedGemma 27B",
+      "family": "MedGemma",
+      "releaseDate": "2025-07-10",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "27B",
+      "description": "医疗文本模型，面向临床推理与医学知识问答。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "medgemma-4b",
+      "displayName": "MedGemma 4B",
+      "family": "MedGemma",
+      "releaseDate": "2025-07-10",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "4B",
+      "description": "医疗多模态模型，用于影像问答与病历理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-embedding-001",
+      "displayName": "Gemini Embedding 001",
+      "family": "Gemini Embedding",
+      "releaseDate": "2025-07-14",
+      "contextWindow": 2048,
+      "maxOutput": 3072,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "正式版嵌入模型，覆盖多语言检索与代码检索。"
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "displayName": "Gemini 2.5 Flash-Lite",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-07-22",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "正式版轻量模型，提供最低单位成本的多模态推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.5-pro-deep-think",
+      "displayName": "Gemini 2.5 Pro Deep Think",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-08-01",
+      "contextWindow": 196608,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "并行推理增强版本，用于高难度数学与科学问题。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "genie-3",
+      "displayName": "Genie 3",
+      "family": "Genie",
+      "releaseDate": "2025-08-05",
+      "contextWindow": 1024,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "交互式世界模型，根据提示实时生成可探索环境。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemma-3-270m",
+      "displayName": "Gemma 3 270M",
+      "family": "Gemma 3",
+      "releaseDate": "2025-08-14",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "270M",
+      "description": "超小型模型，用于分类、抽取与端侧指令任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-2.5-flash-image",
+      "displayName": "Gemini 2.5 Flash Image",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-08-26",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图像生成与编辑模型，支持多轮一致性修改。"
+    },
+    {
+      "id": "embeddinggemma-300m",
+      "displayName": "EmbeddingGemma 300M",
+      "family": "EmbeddingGemma",
+      "releaseDate": "2025-09-09",
+      "contextWindow": 2048,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "300M",
+      "description": "多语言嵌入模型，可在设备端生成检索向量。"
+    },
+    {
+      "id": "gemini-2.5-flash-native-audio-preview-09-2025",
+      "displayName": "Gemini 2.5 Flash Native Audio",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-09-12",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "原生音频对话模型，直接处理语音输入与输出。"
+    },
+    {
+      "id": "gemini-robotics-er-1.5-preview",
+      "displayName": "Gemini Robotics-ER 1.5",
+      "family": "Gemini Robotics",
+      "releaseDate": "2025-09-25",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "具身推理模型，为机器人提供空间理解与动作规划。"
+    },
+    {
+      "id": "gemini-2.5-computer-use-preview-10-2025",
+      "displayName": "Gemini 2.5 Computer Use",
+      "family": "Gemini 2.5",
+      "releaseDate": "2025-10-07",
+      "contextWindow": 131072,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "面向界面操作的模型，可规划并执行浏览器动作。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-3-pro-preview",
+      "displayName": "Gemini 3 Pro Preview",
+      "family": "Gemini 3",
+      "releaseDate": "2025-11-18",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "第三代旗舰预览模型，强化多步推理与代理能力。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-3-ultra",
+      "displayName": "Gemini 3 Ultra",
+      "family": "Gemini 3",
+      "releaseDate": "2025-12-10",
+      "contextWindow": 2000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "ultra"
+      }
+    },
+    {
+      "id": "gemini-3-flash",
+      "displayName": "Gemini 3 Flash",
+      "family": "Gemini 3",
+      "releaseDate": "2026-01-15",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "高速多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-3.1-pro",
+      "displayName": "Gemini 3.1 Pro",
+      "family": "Gemini 3.1",
+      "releaseDate": "2026-04-01",
+      "contextWindow": 2000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态通用模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-3.5-pro",
+      "displayName": "Gemini 3.5 Pro",
+      "family": "Gemini 3.5",
+      "releaseDate": "2026-06-01",
+      "contextWindow": 2000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "新一代多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "displayName": "Gemini 3.5 Flash",
+      "family": "Gemini 3.5",
+      "releaseDate": "2026-06-01",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "新一代高速模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "displayName": "Gemini 4 Carbon",
+      "family": "Gemini 4",
+      "releaseDate": "2026-11-11",
+      "contextWindow": 2000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "displayName": "Gemini 4 Hydrogen",
+      "family": "Gemini 4",
+      "releaseDate": "2026-11-13",
+      "contextWindow": 2000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "搜索增强多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gemini-decision-1",
+      "displayName": "Gemini Decision 1",
+      "family": "Gemini Decision",
+      "releaseDate": "2026-11-12",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "批量决策评分模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-omni-1.2-flash",
+      "displayName": "Gemini Omni 1.2 Flash",
+      "family": "Gemini Omni",
+      "releaseDate": "2026-11-06",
+      "contextWindow": 1000000,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "原生音视频多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

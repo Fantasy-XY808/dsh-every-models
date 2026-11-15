@@ -1,0 +1,340 @@
+{
+  "name": "BAAI",
+  "models": [
+    {
+      "id": "aquila-7b",
+      "displayName": "Aquila 7B",
+      "family": "Aquila",
+      "releaseDate": "2023-06-01",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "7B",
+      "description": "开源中文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-large-en",
+      "displayName": "BGE Large EN",
+      "family": "BGE",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "326M",
+      "description": "英文文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-large-zh",
+      "displayName": "BGE Large ZH",
+      "family": "BGE",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "326M",
+      "description": "中文文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-base-en",
+      "displayName": "BGE Base EN",
+      "family": "BGE",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "109M",
+      "description": "英文文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-base-zh",
+      "displayName": "BGE Base ZH",
+      "family": "BGE",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "109M",
+      "description": "中文文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-small-en",
+      "displayName": "BGE Small EN",
+      "family": "BGE",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33M",
+      "description": "英文文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-small-zh",
+      "displayName": "BGE Small ZH",
+      "family": "BGE",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 384,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "33M",
+      "description": "中文文本嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-reranker-base",
+      "displayName": "BGE Reranker Base",
+      "family": "BGE Reranker",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "278M",
+      "description": "文本重排模型。"
+    },
+    {
+      "id": "bge-reranker-large",
+      "displayName": "BGE Reranker Large",
+      "family": "BGE Reranker",
+      "releaseDate": "2023-08-01",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "560M",
+      "description": "文本重排模型。"
+    },
+    {
+      "id": "aquila-34b",
+      "displayName": "Aquila 34B",
+      "family": "Aquila",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "34B",
+      "description": "开源中文模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-visualized",
+      "displayName": "BGE Visualized",
+      "family": "BGE",
+      "releaseDate": "2023-12-01",
+      "contextWindow": 512,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图文嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "bge-m3",
+      "displayName": "BGE-M3",
+      "family": "BGE-M3",
+      "releaseDate": "2024-01-30",
+      "contextWindow": 8192,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "568M",
+      "description": "多语言多粒度嵌入模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "bge-reranker-v2-m3",
+      "displayName": "BGE Reranker v2 M3",
+      "family": "BGE Reranker",
+      "releaseDate": "2024-01-30",
+      "contextWindow": 8192,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "568M",
+      "description": "多语言文本重排模型。"
+    },
+    {
+      "id": "emu-3",
+      "displayName": "Emu 3",
+      "family": "Emu",
+      "releaseDate": "2024-09-01",
+      "contextWindow": 4096,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态生成模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}
