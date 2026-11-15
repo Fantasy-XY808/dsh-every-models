@@ -10,6 +10,18 @@
 
 ![架构示意](docs/preview.svg)
 
+## 效果截图
+
+问新旗舰「你是什么模型」，每一家都会一本正经地自报家门——回复全部由插件本地合成，不联网、不推理、不扣余额：
+
+| GPT-6 Astra pro | Claude Fable 5.2 |
+| --- | --- |
+| ![GPT-6 Astra pro 自报家门](docs/screenshots/gpt-6-astra-pro.png) | ![Claude Fable 5.2 自报家门](docs/screenshots/claude-fable-5.2.png) |
+| Gemini 4 Carbon | Kimi K3.1 Pro Highspeed |
+| ![Gemini 4 Carbon 自报家门](docs/screenshots/gemini-4-carbon.png) | ![Kimi K3.1 Pro Highspeed 自报家门](docs/screenshots/kimi-k3.1-pro.png) |
+| GLM-5.3 | |
+| ![GLM-5.3 自报家门](docs/screenshots/glm-5.3.png) | |
+
 ## 特性
 
 | 能力 | 说明 |

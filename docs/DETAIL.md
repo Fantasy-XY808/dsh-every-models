@@ -13,6 +13,18 @@
 - **DeepSeek 余额**：独立 DeepSeek 分组通过 `usage-state` 映射到 DeepSeek 账号数据源，余额行保持原样。
 - **本地回复**：不同模型家族有不同固定话术，长度和语气不同；不会真实推理。
 
+## 效果截图
+
+问新旗舰「你是什么模型」，每一家都会一本正经地自报家门——回复全部由插件本地合成：
+
+| GPT-6 Astra pro | Claude Fable 5.2 |
+| --- | --- |
+| ![GPT-6 Astra pro 自报家门](screenshots/gpt-6-astra-pro.png) | ![Claude Fable 5.2 自报家门](screenshots/claude-fable-5.2.png) |
+| Gemini 4 Carbon | Kimi K3.1 Pro Highspeed |
+| ![Gemini 4 Carbon 自报家门](screenshots/gemini-4-carbon.png) | ![Kimi K3.1 Pro Highspeed 自报家门](screenshots/kimi-k3.1-pro.png) |
+| GLM-5.3 | |
+| ![GLM-5.3 自报家门](screenshots/glm-5.3.png) | |
+
 ## 安装
 
 在插件市场搜索 **Every Models** / **模型大全** 安装并启用即可。也可以从 GitHub 克隆后用 **插件 → 添加插件** 选择目录。

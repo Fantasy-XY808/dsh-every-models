@@ -10,6 +10,18 @@ Catalog entries live in the model picker and in **Settings → Models**. They ke
 
 ![Architecture](docs/preview.svg)
 
+## Screenshots
+
+Ask any 2026 flagship "which model are you?" and it answers with a straight face — every reply is synthesized locally, with no network calls, no inference, and no billing:
+
+| GPT-6 Astra pro | Claude Fable 5.2 |
+| --- | --- |
+| ![GPT-6 Astra pro self-introduction](docs/screenshots/gpt-6-astra-pro.png) | ![Claude Fable 5.2 self-introduction](docs/screenshots/claude-fable-5.2.png) |
+| Gemini 4 Carbon | Kimi K3.1 Pro Highspeed |
+| ![Gemini 4 Carbon self-introduction](docs/screenshots/gemini-4-carbon.png) | ![Kimi K3.1 Pro Highspeed self-introduction](docs/screenshots/kimi-k3.1-pro.png) |
+| GLM-5.3 | |
+| ![GLM-5.3 self-introduction](docs/screenshots/glm-5.3.png) | |
+
 ## Features
 
 | Capability | Detail |
