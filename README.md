@@ -1,17 +1,26 @@
-# dsh-every-models
-
 <div align="center">
+
+<h1>EVERY MODELS</h1>
 
 [English](README.en.md) · 简体中文
 
+<br>
+
 <img src="docs/banner-zh.svg" alt="Every Models —— 全是假模型的全模型目录" width="100%">
+
+[![stars](https://img.shields.io/github/stars/Fantasy-XY808/dsh-every-models?style=social)](https://github.com/Fantasy-XY808/dsh-every-models/stargazers)
+[![forks](https://img.shields.io/github/forks/Fantasy-XY808/dsh-every-models?style=social)](https://github.com/Fantasy-XY808/dsh-every-models/forks)
+[![issues](https://img.shields.io/github/issues/Fantasy-XY808/dsh-every-models?labelColor=101a2e)](https://github.com/Fantasy-XY808/dsh-every-models/issues)
+[![downloads](https://img.shields.io/github/downloads/Fantasy-XY808/dsh-every-models/total?labelColor=101a2e&color=f59e0b)](https://github.com/Fantasy-XY808/dsh-every-models/releases)
+[![license](https://img.shields.io/github/license/Fantasy-XY808/dsh-every-models?labelColor=101a2e&color=94a3b8)](LICENSE)
+
+<br>
 
 ![version](https://img.shields.io/badge/version-1.8.0-38bdf8?labelColor=101a2e)
 ![models](https://img.shields.io/badge/models-1692-6ee7b7?labelColor=101a2e)
 ![vendors](https://img.shields.io/badge/vendors-75-a78bfa?labelColor=101a2e)
 ![inference](https://img.shields.io/badge/inference-0-red?labelColor=101a2e)
-![cost](https://img.shields.io/badge/cost-free-f59e0b?labelColor=101a2e)
-[![license](https://img.shields.io/badge/license-MIT-94a3b8?labelColor=101a2e)](LICENSE)
+![cost](https://img.shields.io/badge/cost-free-f472b6?labelColor=101a2e)
 
 </div>
 
@@ -136,6 +145,18 @@
 不会留下任何持久化配置；停用后目录分组与设置卡片消失，真实模型恢复原版目录。
 
 </details>
+
+## ▍Star 历史
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Fantasy-XY808/dsh-every-models&type=Date&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Fantasy-XY808/dsh-every-models&type=Date" />
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Fantasy-XY808/dsh-every-models&type=Date" />
+</picture>
+
+</div>
 
 ## ▍许可证
 
