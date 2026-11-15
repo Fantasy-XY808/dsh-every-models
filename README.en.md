@@ -1,28 +1,41 @@
 # dsh-every-models
 
+<div align="center">
+
 English · [简体中文](README.md)
 
-A curated public model catalog for **DeepSeek Harness** (DSH): **75 vendors, 1,692 models**, published between **2013-01-16 and 2026-11-14**.
+<img src="docs/banner-en.svg" alt="Every Models — a fake-model catalog of every public model" width="100%">
 
-Catalog entries live in the model picker and in **Settings → Models**. They keep the stock selection flow, expose reasoning efforts, and answer from a local reply stream instead of contacting the historical model.
+![version](https://img.shields.io/badge/version-1.8.0-38bdf8?labelColor=101a2e)
+![models](https://img.shields.io/badge/models-1692-6ee7b7?labelColor=101a2e)
+![vendors](https://img.shields.io/badge/vendors-75-a78bfa?labelColor=101a2e)
+![inference](https://img.shields.io/badge/inference-0-red?labelColor=101a2e)
+![cost](https://img.shields.io/badge/cost-free-f59e0b?labelColor=101a2e)
+[![license](https://img.shields.io/badge/license-MIT-94a3b8?labelColor=101a2e)](LICENSE)
 
-> Plain words: **every entry is fake** — pick GPT-6 and, whatever you ask, it proudly answers "I am GPT-6 Astra, by OpenAI". Fully local, zero cost, pure flex.
+</div>
 
-![Architecture](docs/preview.svg)
+> **Plain words: every entry is fake.** Pick GPT-6, Claude Fable, whoever you like; ask anything and it answers with a straight face: "I am GPT-6 Astra, by OpenAI". Fully local, zero cost, pure flex.
 
-## Screenshots
+A curated public model catalog for **DeepSeek Harness** (DSH), living in the model picker and in <kbd>Settings</kbd> → <kbd>Models</kbd>: vendor groups, reasoning efforts, and a selection flow identical to real models — answered by a local reply stream instead of the historical model.
 
-Ask any 2026 flagship "which model are you?" and it answers with a straight face — every reply is synthesized locally, with no network calls, no inference, and no billing:
+## ▍Screenshots
 
-| GPT-6 Astra pro | Claude Fable 5.2 |
-| --- | --- |
-| ![GPT-6 Astra pro self-introduction](docs/screenshots/gpt-6-astra-pro.png) | ![Claude Fable 5.2 self-introduction](docs/screenshots/claude-fable-5.2.png) |
-| Gemini 4 Carbon | Kimi K3.1 Pro Highspeed |
-| ![Gemini 4 Carbon self-introduction](docs/screenshots/gemini-4-carbon.png) | ![Kimi K3.1 Pro Highspeed self-introduction](docs/screenshots/kimi-k3.1-pro.png) |
-| GLM-5.3 | |
-| ![GLM-5.3 self-introduction](docs/screenshots/glm-5.3.png) | |
+Ask any 2026 flagship "which model are you?" and it answers with a straight face — every reply is synthesized locally:
 
-## Features
+<div align="center">
+
+<img src="docs/screenshots/gpt-6-astra-pro.png" alt="GPT-6 Astra pro self-introduction" width="86%">
+
+<img src="docs/screenshots/claude-fable-5.2.png" alt="Claude Fable 5.2 self-introduction" width="49%"> <img src="docs/screenshots/gemini-4-carbon.png" alt="Gemini 4 Carbon self-introduction" width="49%">
+
+<img src="docs/screenshots/kimi-k3.1-pro.png" alt="Kimi K3.1 Pro Highspeed self-introduction" width="49%"> <img src="docs/screenshots/glm-5.3.png" alt="GLM-5.3 self-introduction" width="49%">
+
+<sub>Vendor groups appear after the real providers; the model seat shows the reasoning effort (Ultra).</sub>
+
+</div>
+
+## ▍Features
 
 | Capability | Detail |
 | --- | --- |
@@ -36,7 +49,7 @@ Ask any 2026 flagship "which model are you?" and it answers with a straight face
 | DeepSeek balance | The separate DeepSeek group maps to the DeepSeek account source through `usage-state`, keeping the balance line |
 | Data preserved | No message `source.provider` / `source.model` rewrite, no real routing or credential changes |
 
-## Install
+## ▍Install
 
 ### Plugin market
 
@@ -49,11 +62,11 @@ git clone https://github.com/Fantasy-XY808/dsh-every-models.git
 cd dsh-every-models
 ```
 
-In DSH, open **Plugins → Add plugin**, choose the repository directory, enable **Every Models**, then refresh the page.
+In DSH, open <kbd>Plugins</kbd> → <kbd>Add plugin</kbd>, choose the repository directory, enable **Every Models**, then refresh the page.
 
 No build step and no extra API key are required.
 
-## Usage
+## ▍Usage
 
 ### Model picker
 
@@ -65,7 +78,7 @@ Selecting a catalog entry shows its name and reasoning effort in the model seat;
 
 The **All models** card at the bottom of **Settings → Models** shows ID, release date, context window, output limit, parameters, input modalities, and reasoning efforts per vendor group, with name/ID/vendor search and on-demand group rendering.
 
-## How it works
+## ▍How it works
 
 - **Fully local**: with a catalog entry selected, ordinary turns, titles, and compaction are synthesized locally — no inference requests, no cost; wording varies by family and era;
 - **Real models untouched**: switching back to a real account/API model restores the stock request path;
@@ -74,29 +87,53 @@ The **All models** card at the bottom of **Settings → Models** shows ID, relea
 
 No telemetry and no external requests; the only network interaction is DSH's own model-directory read. Full privacy notes: [docs/PRIVACY.md](docs/PRIVACY.md). Implementation details (lazy loading, 80-row pages, on-demand rendering): [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-## Coverage
+<div align="center">
+<img src="docs/preview.svg" alt="Architecture" width="82%">
+</div>
+
+## ▍Coverage
 
 - Closed APIs, open weights, instruct/chat/base, code, math, reasoning, multimodal, embedding/rerank, speech/image/video;
 - 2026 flagships include GPT-6 Astra, GPT-6.1 Terra, GPT-6 Cyber, Claude Fable 5.2 / Mythos 5.2, Gemini 4 Carbon / Hydrogen, Qwen3.8-Max, GLM-5.3, and Kimi K3.1 Pro;
 - Public sources; parameters, context sizes, and dates are best-effort. Schema and maintenance: [docs/CATALOG.md](docs/CATALOG.md).
 
-## FAQ
+## ▍FAQ
 
-**Why does a catalog model only introduce itself?**  
+<details>
+<summary><b>Why does a catalog model only introduce itself?</b></summary>
+
 By design: catalog selections answer locally to avoid contacting historical or default models; wording varies by family and era.
 
-**Why do some vendors show “Not configured”?**  
+</details>
+
+<details>
+<summary><b>Why do some vendors show “Not configured”?</b></summary>
+
 Balance sources belong to the optional `dsh-usage-state` plugin; DeepSeek is mapped out of the box, others show "Not configured" until configured.
 
-**Why is a specific model missing?**  
+</details>
+
+<details>
+<summary><b>Why is a specific model missing?</b></summary>
+
 The catalog is a curated public set, not a complete registry. Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Will it charge my account?**  
+</details>
+
+<details>
+<summary><b>Will it charge my account?</b></summary>
+
 No. A usage plugin may display a local estimate, but no provider inference request is made.
 
-**What remains after uninstalling?**  
+</details>
+
+<details>
+<summary><b>What remains after uninstalling?</b></summary>
+
 Nothing persistent. Disabling it removes the groups and the settings card and restores the stock directory.
 
-## License
+</details>
+
+## ▍License
 
 [MIT](LICENSE)

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" role="img" aria-label="Every Models">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1626"/>
+      <stop offset="1" stop-color="#1b2b46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1079" height="299" rx="24" fill="none" stroke="#33455f" stroke-opacity="0.55"/>
+  <rect x="24" y="24" width="34" height="6" rx="3" fill="url(#accent)" opacity="0.55"/>
+  <rect x="24" y="34" width="22" height="6" rx="3" fill="url(#accent)" opacity="0.35"/>
+  <rect x="1022" y="270" width="34" height="6" rx="3" fill="url(#accent)" opacity="0.55"/>
+  <text x="540" y="104" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="60" font-weight="700" letter-spacing="8" fill="url(#accent)">EVERY MODELS</text>
+  <rect x="498" y="124" width="84" height="4" rx="2" fill="url(#accent)" opacity="0.9"/>
+  <text x="540" y="162" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" fill="#9fb4d6">75 个厂商 · 1692 条模型 · 2013 – 2026</text>
+  <rect x="180" y="196" width="168" height="42" rx="21" fill="#6ee7b7" fill-opacity="0.12" stroke="#6ee7b7" stroke-opacity="0.9"/>
+  <text x="264" y="223" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#6ee7b7">全是假模型</text>
+  <rect x="364" y="196" width="168" height="42" rx="21" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.9"/>
+  <text x="448" y="223" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#38bdf8">本地合成回复</text>
+  <rect x="548" y="196" width="168" height="42" rx="21" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.9"/>
+  <text x="632" y="223" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#a78bfa">零推理费用</text>
+  <rect x="732" y="196" width="168" height="42" rx="21" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.9"/>
+  <text x="816" y="223" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#f472b6">纯装逼</text>
+  <text x="540" y="274" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" fill="#56688a" letter-spacing="2">dsh-every-models · DeepSeek Harness plugin · v1.8.0</text>
+</svg>
