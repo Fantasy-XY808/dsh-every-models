@@ -16,7 +16,7 @@
 
 <br>
 
-![version](https://img.shields.io/badge/version-1.8.0-38bdf8?labelColor=101a2e)
+![version](https://img.shields.io/badge/version-1.8.1-38bdf8?labelColor=101a2e)
 ![models](https://img.shields.io/badge/models-1692-6ee7b7?labelColor=101a2e)
 ![vendors](https://img.shields.io/badge/vendors-75-a78bfa?labelColor=101a2e)
 ![inference](https://img.shields.io/badge/inference-0-red?labelColor=101a2e)

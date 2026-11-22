@@ -415,6 +415,30 @@ function jsonResponse(value, status = 200) {
   })
 }
 
+/**
+ * Host admission for the two local HTTP routes. Newer DSH releases enforce the
+ * route's `auth` policy in the web server; older ones expose
+ * `connection.requestRejection` instead. Use the latter when present so the
+ * routes are not left open on hosts that predate route admission.
+ * @returns the rejection status, or undefined when the host admits the request.
+ */
+function accessRejection(scope, request) {
+  let connection
+  try {
+    connection = scope.get('connection')
+  } catch {
+    return 403
+  }
+  if (!isRecord(connection) || typeof connection.requestRejection !== 'function') return undefined
+  try {
+    const verdict = connection.requestRejection(request)
+    if (verdict === undefined) return undefined
+    return verdict === 401 ? 401 : 403
+  } catch {
+    return 403
+  }
+}
+
 /** Stable non-cryptographic hash for deterministic per-model voices. */
 function modelHash(text) {
   let hash = 2166136261
@@ -792,7 +816,10 @@ export function apply(ctx) {
       const disposeCatalog = scope.webServer.register({
         kind: 'exact',
         path: '/api/dsh-every-models/catalog',
+        auth: 'required',
         handler: async (request) => {
+          const rejection = accessRejection(scope, request)
+          if (rejection !== undefined) return jsonResponse({ error: 'forbidden' }, rejection)
           const url = new URL(request.url, 'http://127.0.0.1')
           const paginated = url.searchParams.get('flat') === '1'
             || url.searchParams.has('offset')
@@ -817,7 +844,10 @@ export function apply(ctx) {
       const disposeSelect = scope.webServer.register({
         kind: 'exact',
         path: '/api/dsh-every-models/select',
+        auth: 'required',
         handler: async (request) => {
+          const rejection = accessRejection(scope, request)
+          if (rejection !== undefined) return jsonResponse({ error: 'forbidden' }, rejection)
           if (request.method !== 'POST') return jsonResponse({ error: 'method-not-allowed' }, 405)
           try {
             const body = await request.json()

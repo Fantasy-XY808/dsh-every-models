@@ -1,6 +1,6 @@
 {
   "name": "dsh-every-models",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "type": "module",
   "description": "Every public model ever in one DSH picker: 1,692 entries from 75 vendors, all fake, all local. Ask GPT-6 anything and it proudly answers \u201cI am GPT-6 Astra, by OpenAI\u201d. Zero inference, zero cost, pure flex.",
   "license": "MIT",

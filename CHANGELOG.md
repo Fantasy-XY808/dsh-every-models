@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## 1.8.1 — 2026-11-22
+
+- Require route admission for the two local HTTP routes (`auth: 'required'`).
+- Backport the `connection.requestRejection` guard so routes stay closed on hosts that predate route admission.
+- No catalog or conversation behavior changes.
+
 ## 1.8.0 — 2026-11-14
 
 - Prepared the package for GitHub and plugin-market publication.
