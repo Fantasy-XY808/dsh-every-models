@@ -28,6 +28,11 @@ window.__ModuleLoader__.load({
         'catalog.params': '参数 {value}',
         'catalog.reasoning': '推理 {value}',
         'catalog.modalities': '{value} 输入',
+        'handoff.title': '假模型对话接力',
+        'handoff.desc': '切换到真实模型后，给真实模型附上一段说明：此前哪些回复来自虚构模型。历史消息本身始终保留。',
+        'handoff.error': '设置保存失败，请稍后重试。',
+        'hidden.show': '显示隐藏信息',
+        'hidden.hide': '隐藏隐藏信息',
         'library.open': '全部模型',
         'library.close': '收起',
         'library.search': '搜索模型名称、ID 或厂商',
@@ -49,6 +54,11 @@ window.__ModuleLoader__.load({
         'catalog.params': 'Parameters {value}',
         'catalog.reasoning': 'Reasoning {value}',
         'catalog.modalities': '{value} input',
+        'handoff.title': 'Fictional-model handoff',
+        'handoff.desc': 'When you switch to a real model, add a note naming the fictional models behind earlier replies. The history itself is always kept.',
+        'handoff.error': 'Could not save the setting. Try again later.',
+        'hidden.show': 'Show hidden text',
+        'hidden.hide': 'Hide hidden text',
         'library.open': 'All models',
         'library.close': 'Collapse',
         'library.search': 'Search model name, ID, or vendor',
@@ -105,7 +115,153 @@ window.__ModuleLoader__.load({
 .dsh-every-models-library-more{border:0;background:transparent;color:var(--dsw-alias-label-secondary);font:inherit;font-size:11px;padding:5px 4px;cursor:pointer;border-radius:5px}
 .dsh-every-models-library-more:hover{background:var(--dsw-alias-interactive-bg-hover)}
 .dsh-every-models-library-error{margin:6px 0 0;color:var(--dsw-alias-label-tertiary);font-size:11px;line-height:17px}
+.dsh-every-models-setting{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-top:12px;padding-top:12px;border-top:1px solid var(--dsw-alias-border-l2)}
+.dsh-every-models-setting-copy{min-width:0}
+.dsh-every-models-setting-title{font-size:13px;font-weight:500;line-height:20px}
+.dsh-every-models-setting-desc{margin:2px 0 0;font-size:12px;line-height:18px;color:var(--dsw-alias-label-tertiary)}
+.dsh-every-models-setting-error{margin:4px 0 0;font-size:11px;line-height:17px;color:var(--dsw-alias-label-tertiary)}
+.dsh-every-models-switch{position:relative;flex:none;display:inline-flex;align-items:center;width:36px;height:20px;margin-top:2px;cursor:pointer}
+.dsh-every-models-switch input{position:absolute;width:1px;height:1px;opacity:0}
+.dsh-every-models-switch-track{box-sizing:border-box;display:flex;align-items:center;width:36px;height:20px;padding:2px;border-radius:999px;background:var(--dsw-alias-border-l2);transition:background .15s}
+.dsh-every-models-switch-thumb{width:16px;height:16px;border-radius:50%;background:var(--dsw-alias-bg-module-platform);box-shadow:0 1px 2px rgba(0,0,0,.2);transform:translateX(0);transition:transform .15s}
+.dsh-every-models-switch input:checked+.dsh-every-models-switch-track{background:var(--dsw-alias-button-primary-fill,#4d6bfe)}
+.dsh-every-models-switch input:checked+.dsh-every-models-switch-track .dsh-every-models-switch-thumb{transform:translateX(16px)}
+.dsh-every-models-switch input:focus-visible+.dsh-every-models-switch-track{outline:2px solid var(--dsw-alias-border-l1);outline-offset:2px}
+.dsh-every-models-switch input:disabled+.dsh-every-models-switch-track{opacity:.55;cursor:default}
+.dsh-every-models-hidden-node{display:none}
+[data-dsh-hidden-open] .dsh-every-models-hidden-node{display:inline}
+.dsh-every-models-hidden-action{padding:5px 10px;border:0;border-radius:999px;background:var(--dsw-alias-button-floating-fill);box-shadow:var(--dsw-elevation-panel);color:var(--dsw-alias-label-primary);font:var(--dsw-font-xs-13);cursor:pointer}
+.dsh-every-models-hidden-action:hover{background:var(--dsw-alias-button-floating-hover)}
 `
+
+    /** The message bubble that owns the hidden text currently offered in the menu. */
+    let hiddenSource = null
+    /** Right-click target recorded before the Chat text-interaction dispatcher runs. */
+    let contextTarget = null
+
+    function nextHidden(text, from) {
+      let cursor = from
+      while (cursor < text.length) {
+        const start = text.indexOf('&', cursor)
+        if (start < 0) return undefined
+        const end = text.indexOf('&', start + 1)
+        if (end < 0) return undefined
+        const value = text.slice(start + 1, end)
+        if (value.trim().length > 0) return { start, end: end + 1, value }
+        cursor = end + 1
+      }
+      return undefined
+    }
+
+    /** Hides `&...&` in sent user text; the composer keeps the literal spelling. */
+    const hiddenRule = {
+      id: 'dsh-every-models-hidden',
+      order: 10,
+      match(text, from) {
+        const found = nextHidden(text, from)
+        if (found === undefined) return undefined
+        return {
+          id: 'dsh-every-models-hidden',
+          start: found.start,
+          end: found.end,
+          data: { text: found.value },
+        }
+      },
+    }
+
+    function HiddenText({ node, raw, interactive }) {
+      if (!interactive) return h('span', null, raw)
+      return h('span', {
+        className: 'dsh-every-models-hidden-node',
+        'data-dsh-hidden-node': '',
+      }, node.data.text)
+    }
+
+    function HiddenTextAction({ trigger, dismiss, t }) {
+      if (trigger !== 'contextmenu' || hiddenSource === null) return null
+      const open = hiddenSource.hasAttribute('data-dsh-hidden-open')
+      return h('button', {
+        type: 'button',
+        className: 'dsh-every-models-hidden-action',
+        onPointerDown: event => event.preventDefault(),
+        onClick: () => {
+          if (open) hiddenSource.removeAttribute('data-dsh-hidden-open')
+          else hiddenSource.setAttribute('data-dsh-hidden-open', '')
+          dismiss()
+        },
+      }, open ? t('hidden.hide') : t('hidden.show'))
+    }
+
+    function useSettings() {
+      const [state, setState] = React.useState({ status: 'loading', handoff: true, error: null })
+      React.useEffect(() => {
+        let alive = true
+        fetch('/api/dsh-every-models/settings', { headers: { accept: 'application/json' } })
+          .then((response) => {
+            if (!response.ok) throw new Error(`settings ${String(response.status)}`)
+            return response.json()
+          })
+          .then((payload) => {
+            if (alive) setState({ status: 'ready', handoff: payload?.handoff !== false, error: null })
+          })
+          .catch((error) => {
+            if (alive) {
+              setState({
+                status: 'error',
+                handoff: true,
+                error: error instanceof Error ? error.message : String(error),
+              })
+            }
+          })
+        return () => { alive = false }
+      }, [])
+      const update = React.useCallback(async (handoff) => {
+        setState(previous => ({ ...previous, status: 'saving', handoff, error: null }))
+        try {
+          const response = await fetch('/api/dsh-every-models/settings', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ handoff }),
+          })
+          const payload = await response.json().catch(() => ({}))
+          if (!response.ok) throw new Error(payload?.error ?? `settings ${String(response.status)}`)
+          setState({ status: 'ready', handoff: payload?.handoff !== false, error: null })
+        } catch (error) {
+          setState(previous => ({
+            ...previous,
+            status: 'error',
+            handoff: !handoff,
+            error: error instanceof Error ? error.message : String(error),
+          }))
+        }
+      }, [])
+      return { ...state, update }
+    }
+
+    function HandoffSetting({ t }) {
+      const settings = useSettings()
+      return h('div', { className: 'dsh-every-models-setting' },
+        h('div', { className: 'dsh-every-models-setting-copy' },
+          h('div', { className: 'dsh-every-models-setting-title' }, t('handoff.title')),
+          h('p', { className: 'dsh-every-models-setting-desc' }, t('handoff.desc')),
+          settings.status === 'error'
+            ? h('p', { className: 'dsh-every-models-setting-error' }, settings.error ?? t('handoff.error'))
+            : null,
+        ),
+        h('label', { className: 'dsh-every-models-switch' },
+          h('input', {
+            type: 'checkbox',
+            checked: settings.handoff,
+            disabled: settings.status === 'loading' || settings.status === 'saving',
+            'aria-label': t('handoff.title'),
+            onChange: event => { void settings.update(event.target.checked) },
+          }),
+          h('span', { className: 'dsh-every-models-switch-track' },
+            h('span', { className: 'dsh-every-models-switch-thumb' }),
+          ),
+        ),
+      )
+    }
 
     function formatTokens(value) {
       if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) return ''
@@ -244,6 +400,7 @@ window.__ModuleLoader__.load({
             ? h('span', { className: 'dsh-every-models-count' }, t('catalog.count', { count: modelCount, providers: providerCount }))
             : null,
         ),
+        h(HandoffSetting, { t }),
         h('label', { className: 'dsh-every-models-search' },
           h('span', { className: 'dsh-every-models-sr' }, t('catalog.search')),
           h('input', {
@@ -411,7 +568,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots', 'locale', 'remote', 'remote.session'],
+      inject: ['slots', 'locale', 'remote', 'remote.session', 'uiConversation'],
       apply(ctx) {
         ctx.effect(() => ctx.locale.register(NS, COPY), 'dsh-every-models: locale')
         ctx.effect(() => {
@@ -421,6 +578,39 @@ window.__ModuleLoader__.load({
           document.head.appendChild(style)
           return () => { style.remove() }
         }, 'dsh-every-models: catalog styles')
+        ctx.effect(() => {
+          const remember = (event) => {
+            contextTarget = event.target instanceof Element ? event.target : null
+            hiddenSource = null
+          }
+          document.addEventListener('contextmenu', remember, true)
+          return () => document.removeEventListener('contextmenu', remember, true)
+        }, 'dsh-every-models: context target')
+        ctx.effect(() => ctx.uiConversation.userText.register(hiddenRule), 'dsh-every-models: hidden text rule')
+        ctx.effect(() => ctx.uiConversation.interactions.register({
+          id: 'dsh-every-models-hidden',
+          onInteraction(request) {
+            if (request.trigger !== 'contextmenu') return
+            const target = contextTarget
+            if (!(target instanceof Element)) return
+            const source = target.closest('[data-text-interaction-source]')
+            if (!(source instanceof HTMLElement)) return
+            if (source.querySelector('[data-dsh-hidden-node]') === null) return
+            hiddenSource = source
+            request.preventDefault()
+            request.open()
+          },
+        }), 'dsh-every-models: hidden text interaction')
+        ctx.slots.inject('conversation.chat.text-interaction', () => ctx.slots.register({
+          name: 'conversation.chat.text-interaction',
+          key: 'dsh-every-models-hidden',
+          locale: NS,
+        }, HiddenTextAction))
+        ctx.slots.inject('conversation.user.text.node', () => ctx.slots.register({
+          name: 'conversation.user.text.node',
+          key: 'dsh-every-models-hidden',
+          priority: 100,
+        }, HiddenText))
         const t = ctx.locale.bind(NS)
         ctx.slots.inject('settings.models.footer', () => ctx.slots.register({
           name: 'settings.models.footer',

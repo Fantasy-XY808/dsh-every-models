@@ -844,11 +844,12 @@
       "id": "kimi-k3.1-pro",
       "displayName": "Kimi K3.1 Pro",
       "family": "Kimi K3.1",
-      "releaseDate": "2026-11-11",
-      "contextWindow": 1000000,
-      "maxOutput": 65536,
+      "releaseDate": "2026-10-23",
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "parameters": "未公开",
       "description": "编程与智能体旗舰模型。",
@@ -882,14 +883,54 @@
       "id": "kimi-k3.1-pro-highspeed",
       "displayName": "Kimi K3.1 Pro Highspeed",
       "family": "Kimi K3.1",
-      "releaseDate": "2026-11-11",
-      "contextWindow": 1000000,
-      "maxOutput": 65536,
+      "releaseDate": "2026-10-23",
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "parameters": "未公开",
       "description": "高速编程与智能体模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro-prime",
+      "displayName": "Kimi K3.1 Pro Prime",
+      "family": "Kimi K3.1",
+      "releaseDate": "2026-11-20",
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Kimi K3.1 Pro 高速版本。",
       "reasoning": {
         "efforts": [
           {

@@ -7,7 +7,7 @@
 - [ ] `npm run validate` passes
 - [ ] `npm run index` was run after editing `data/models/*.json`
 - [ ] No generated AWQ/GPTQ/GGUF packaging entries
-- [ ] Dates are within 2013-01-01 to 2026-11-14
+- [ ] Dates are within 2013-01-01 and today
 - [ ] Public source links are included below
 
 ## Sources

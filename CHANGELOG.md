@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here.
 
+## 1.9.0 — 2026-11-29
+
+- Added `&...&` hidden text: sent user messages hide wrapped segments, right-click reveals them, and real-model requests strip them before dispatch.
+- Catalog models answer the hidden segments of the last user message directly.
+- Added the fictional-model handoff: after switching back to a real model, an optional developer note names the fictional models behind earlier replies. The toggle lives in **Settings → Models** and persists to `~/.dsh/dsh-every-models.json`.
+- Added `GET/POST /api/dsh-every-models/settings`; all routes keep `auth: 'required'` plus the legacy rejection guard.
+- Catalog audit: 1,697 models. Added GPT-6.2 Sol / Astra Pro / Sol Pro, GPT-6 Rosalind, Gemini 4 Argon / Neon, GLM-5.4, Qwen4-Max, and Kimi K3.1 Pro Prime.
+- Fixed GPT-6.2 Astra to its 2026-11-17 release, normalized Pro display names, corrected Gemini 4 dates and 1M context/output, repaired the Muse family context/output, and replaced the invented Timestral Large/Medium/Small/Tiny entries with the real 5M/28M/123M/209M sizes.
+- Removed the nonexistent GPT-6 Terra and the bare GPT-6.1 / GPT-6.2 entries.
+
 ## 1.8.1 — 2026-11-22
 
 - Require route admission for the two local HTTP routes (`auth: 'required'`).

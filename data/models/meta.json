@@ -2721,10 +2721,11 @@
       "displayName": "Muse Spark",
       "family": "Muse",
       "releaseDate": "2026-04-08",
-      "contextWindow": 131072,
-      "maxOutput": 32768,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "description": "Meta 的 Muse 系列旗舰大模型，支持多步推理与工具调用。",
       "reasoning": {
@@ -2740,6 +2741,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"
@@ -2750,10 +2755,11 @@
       "displayName": "Muse Spark 1.1",
       "family": "Muse",
       "releaseDate": "2026-07-09",
-      "contextWindow": 131072,
-      "maxOutput": 32768,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "description": "Muse Spark 的迭代版本，强化指令遵循与代码能力。",
       "reasoning": {
@@ -2769,6 +2775,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"
@@ -2817,10 +2827,11 @@
       "displayName": "Muse Spark 1.2",
       "family": "Muse",
       "releaseDate": "2026-08-05",
-      "contextWindow": 131072,
-      "maxOutput": 32768,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "description": "Muse Spark 系列更新版本，提升长任务表现。",
       "reasoning": {
@@ -2836,6 +2847,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"
@@ -2888,10 +2903,11 @@
       "displayName": "Muse Spark 1.3",
       "family": "Muse",
       "releaseDate": "2026-09-02",
-      "contextWindow": 131072,
-      "maxOutput": 32768,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "description": "Muse Spark 系列更新版本，面向智能体与推理场景。",
       "reasoning": {
@@ -2907,6 +2923,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"
@@ -2917,10 +2937,11 @@
       "displayName": "Muse Wonder",
       "family": "Muse",
       "releaseDate": "2026-10-12",
-      "contextWindow": 262144,
-      "maxOutput": 32768,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "description": "Muse 系列多模态模型，支持文本与图像理解。",
       "reasoning": {
@@ -2936,6 +2957,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"
@@ -2946,10 +2971,11 @@
       "displayName": "Muse Wonder Full",
       "family": "Muse",
       "releaseDate": "2026-10-12",
-      "contextWindow": 262144,
-      "maxOutput": 65536,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "description": "Muse Wonder 的完整能力版本，面向高难度推理任务。",
       "reasoning": {
@@ -2965,6 +2991,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"
@@ -2975,10 +3005,11 @@
       "displayName": "Muse Spark Open",
       "family": "Muse",
       "releaseDate": "2026-10-15",
-      "contextWindow": 262144,
-      "maxOutput": 32768,
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "parameters": "816B total / 42B active",
       "description": "Muse Spark 的开放权重 MoE 版本，816B 总参数。",
@@ -2995,6 +3026,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"
@@ -3005,12 +3040,13 @@
       "displayName": "Muse Ember",
       "family": "Muse",
       "releaseDate": "2026-11-09",
-      "contextWindow": 131072,
-      "maxOutput": 16384,
+      "contextWindow": 1048576,
+      "maxOutput": 524288,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
-      "description": "面向智能体执行的轻量模型，低延迟响应。",
+      "description": "面向智能体执行的轻量模型。",
       "reasoning": {
         "efforts": [
           {
@@ -3024,6 +3060,10 @@
           {
             "id": "high",
             "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
           }
         ],
         "defaultEffort": "medium"

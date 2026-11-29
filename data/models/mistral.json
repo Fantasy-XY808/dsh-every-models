@@ -1600,124 +1600,56 @@
       }
     },
     {
-      "id": "timestral-large",
-      "displayName": "Timestral Large",
+      "id": "timestral-5m",
+      "displayName": "Timestral 5M",
       "family": "Timestral",
-      "releaseDate": "2026-11-04",
-      "contextWindow": 32768,
-      "maxOutput": 8192,
-      "modalities": [
-        "text"
-      ],
-      "parameters": "未公开",
-      "description": "时序预测模型。",
-      "reasoning": {
-        "efforts": [
-          {
-            "id": "low",
-            "name": "Low"
-          },
-          {
-            "id": "medium",
-            "name": "Medium"
-          },
-          {
-            "id": "high",
-            "name": "High"
-          }
-        ],
-        "defaultEffort": "medium"
-      }
-    },
-    {
-      "id": "timestral-medium",
-      "displayName": "Timestral Medium",
-      "family": "Timestral",
-      "releaseDate": "2026-11-04",
-      "contextWindow": 32768,
-      "maxOutput": 8192,
-      "modalities": [
-        "text"
-      ],
-      "parameters": "未公开",
-      "description": "时序预测模型。",
-      "reasoning": {
-        "efforts": [
-          {
-            "id": "low",
-            "name": "Low"
-          },
-          {
-            "id": "medium",
-            "name": "Medium"
-          },
-          {
-            "id": "high",
-            "name": "High"
-          }
-        ],
-        "defaultEffort": "medium"
-      }
-    },
-    {
-      "id": "timestral-small",
-      "displayName": "Timestral Small",
-      "family": "Timestral",
-      "releaseDate": "2026-11-04",
-      "contextWindow": 32768,
-      "maxOutput": 8192,
-      "modalities": [
-        "text"
-      ],
-      "parameters": "未公开",
-      "description": "时序预测模型。",
-      "reasoning": {
-        "efforts": [
-          {
-            "id": "low",
-            "name": "Low"
-          },
-          {
-            "id": "medium",
-            "name": "Medium"
-          },
-          {
-            "id": "high",
-            "name": "High"
-          }
-        ],
-        "defaultEffort": "medium"
-      }
-    },
-    {
-      "id": "timestral-tiny",
-      "displayName": "Timestral Tiny",
-      "family": "Timestral",
-      "releaseDate": "2026-11-04",
+      "releaseDate": "2026-10-15",
       "contextWindow": 32768,
       "maxOutput": 8192,
       "modalities": [
         "text"
       ],
       "parameters": "5M",
-      "description": "轻量时序预测模型。",
-      "reasoning": {
-        "efforts": [
-          {
-            "id": "low",
-            "name": "Low"
-          },
-          {
-            "id": "medium",
-            "name": "Medium"
-          },
-          {
-            "id": "high",
-            "name": "High"
-          }
-        ],
-        "defaultEffort": "medium"
-      }
+      "description": "时序预测基础模型。"
+    },
+    {
+      "id": "timestral-28m",
+      "displayName": "Timestral 28M",
+      "family": "Timestral",
+      "releaseDate": "2026-10-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "28M",
+      "description": "时序预测基础模型。"
+    },
+    {
+      "id": "timestral-123m",
+      "displayName": "Timestral 123M",
+      "family": "Timestral",
+      "releaseDate": "2026-10-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "123M",
+      "description": "时序预测基础模型。"
+    },
+    {
+      "id": "timestral-209m",
+      "displayName": "Timestral 209M",
+      "family": "Timestral",
+      "releaseDate": "2026-10-15",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "209M",
+      "description": "时序预测基础模型。"
     }
   ]
 }

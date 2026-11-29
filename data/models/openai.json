@@ -2612,7 +2612,7 @@
     },
     {
       "id": "gpt-5-pro",
-      "displayName": "GPT-5 pro",
+      "displayName": "GPT-5 Pro",
       "family": "GPT-5",
       "releaseDate": "2025-10-06",
       "contextWindow": 400000,
@@ -2996,7 +2996,7 @@
     },
     {
       "id": "gpt-5.2-pro",
-      "displayName": "GPT-5.2 pro",
+      "displayName": "GPT-5.2 Pro",
       "family": "GPT-5.2",
       "releaseDate": "2025-12-11",
       "contextWindow": 400000,
@@ -3171,7 +3171,7 @@
     },
     {
       "id": "gpt-5.4-pro",
-      "displayName": "GPT-5.4 pro",
+      "displayName": "GPT-5.4 Pro",
       "family": "GPT-5.4",
       "releaseDate": "2026-03-05",
       "contextWindow": 1050000,
@@ -3350,7 +3350,7 @@
     },
     {
       "id": "gpt-5.5-pro",
-      "displayName": "GPT-5.5 pro",
+      "displayName": "GPT-5.5 Pro",
       "family": "GPT-5.5",
       "releaseDate": "2026-04-23",
       "contextWindow": 1050000,
@@ -3360,84 +3360,6 @@
         "image"
       ],
       "description": "GPT-5.5 系列高算力推理模型。",
-      "reasoning": {
-        "efforts": [
-          {
-            "id": "low",
-            "name": "Low"
-          },
-          {
-            "id": "medium",
-            "name": "Medium"
-          },
-          {
-            "id": "high",
-            "name": "High"
-          },
-          {
-            "id": "max",
-            "name": "Max"
-          },
-          {
-            "id": "ultra",
-            "name": "Ultra"
-          }
-        ],
-        "defaultEffort": "max"
-      }
-    },
-    {
-      "id": "gpt-6.1",
-      "displayName": "GPT-6.1",
-      "family": "GPT-6",
-      "releaseDate": "2026-05-01",
-      "contextWindow": 1000000,
-      "maxOutput": 65536,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "parameters": "未公开",
-      "description": "新一代通用模型。",
-      "reasoning": {
-        "efforts": [
-          {
-            "id": "low",
-            "name": "Low"
-          },
-          {
-            "id": "medium",
-            "name": "Medium"
-          },
-          {
-            "id": "high",
-            "name": "High"
-          },
-          {
-            "id": "max",
-            "name": "Max"
-          },
-          {
-            "id": "ultra",
-            "name": "Ultra"
-          }
-        ],
-        "defaultEffort": "max"
-      }
-    },
-    {
-      "id": "gpt-6.1-mini",
-      "displayName": "GPT-6.1 Mini",
-      "family": "GPT-6",
-      "releaseDate": "2026-05-01",
-      "contextWindow": 500000,
-      "maxOutput": 32768,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "parameters": "未公开",
-      "description": "轻量通用模型。",
       "reasoning": {
         "efforts": [
           {
@@ -3606,7 +3528,7 @@
     },
     {
       "id": "gpt-5.6-luna-pro",
-      "displayName": "GPT-5.6 Luna pro",
+      "displayName": "GPT-5.6 Luna Pro",
       "family": "GPT-5.6",
       "releaseDate": "2026-07-09",
       "contextWindow": 1050000,
@@ -3682,7 +3604,7 @@
     },
     {
       "id": "gpt-5.6-sol-pro",
-      "displayName": "GPT-5.6 Sol pro",
+      "displayName": "GPT-5.6 Sol Pro",
       "family": "GPT-5.6",
       "releaseDate": "2026-07-09",
       "contextWindow": 1050000,
@@ -3758,7 +3680,7 @@
     },
     {
       "id": "gpt-5.6-terra-pro",
-      "displayName": "GPT-5.6 Terra pro",
+      "displayName": "GPT-5.6 Terra Pro",
       "family": "GPT-5.6",
       "releaseDate": "2026-07-09",
       "contextWindow": 1050000,
@@ -3863,49 +3785,10 @@
       }
     },
     {
-      "id": "gpt-6.2",
-      "displayName": "GPT-6.2",
-      "family": "GPT-6",
-      "releaseDate": "2026-09-01",
-      "contextWindow": 1000000,
-      "maxOutput": 65536,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "parameters": "未公开",
-      "description": "新一代通用模型。",
-      "reasoning": {
-        "efforts": [
-          {
-            "id": "low",
-            "name": "Low"
-          },
-          {
-            "id": "medium",
-            "name": "Medium"
-          },
-          {
-            "id": "high",
-            "name": "High"
-          },
-          {
-            "id": "max",
-            "name": "Max"
-          },
-          {
-            "id": "ultra",
-            "name": "Ultra"
-          }
-        ],
-        "defaultEffort": "max"
-      }
-    },
-    {
       "id": "gpt-6-astra",
       "displayName": "GPT-6 Astra",
       "family": "GPT-6",
-      "releaseDate": "2026-09-04",
+      "releaseDate": "2026-09-03",
       "contextWindow": 1050000,
       "maxOutput": 128000,
       "modalities": [
@@ -3941,9 +3824,9 @@
     },
     {
       "id": "gpt-6-astra-pro",
-      "displayName": "GPT-6 Astra pro",
+      "displayName": "GPT-6 Astra Pro",
       "family": "GPT-6",
-      "releaseDate": "2026-09-04",
+      "releaseDate": "2026-09-03",
       "contextWindow": 1050000,
       "maxOutput": 128000,
       "modalities": [
@@ -4017,7 +3900,7 @@
     },
     {
       "id": "gpt-6-luna-pro",
-      "displayName": "GPT-6 Luna pro",
+      "displayName": "GPT-6 Luna Pro",
       "family": "GPT-6",
       "releaseDate": "2026-09-22",
       "contextWindow": 1050000,
@@ -4093,7 +3976,7 @@
     },
     {
       "id": "gpt-6-sol-pro",
-      "displayName": "GPT-6 Sol pro",
+      "displayName": "GPT-6 Sol Pro",
       "family": "GPT-6",
       "releaseDate": "2026-09-22",
       "contextWindow": 1050000,
@@ -4169,7 +4052,7 @@
     },
     {
       "id": "gpt-6.1-sol-pro",
-      "displayName": "GPT-6.1 Sol pro",
+      "displayName": "GPT-6.1 Sol Pro",
       "family": "GPT-6.1",
       "releaseDate": "2026-09-29",
       "contextWindow": 1050000,
@@ -4245,7 +4128,7 @@
     },
     {
       "id": "gpt-6.1-terra-pro",
-      "displayName": "GPT-6.1 Terra pro",
+      "displayName": "GPT-6.1 Terra Pro",
       "family": "GPT-6.1",
       "releaseDate": "2026-10-26",
       "contextWindow": 1050000,
@@ -4282,18 +4165,17 @@
       }
     },
     {
-      "id": "gpt-6-terra",
-      "displayName": "GPT-6 Terra",
+      "id": "gpt-6-rosalind",
+      "displayName": "GPT-6 Rosalind",
       "family": "GPT-6",
-      "releaseDate": "2026-09-23",
-      "contextWindow": 1000000,
+      "releaseDate": "2026-10-30",
+      "contextWindow": 922000,
       "maxOutput": 128000,
       "modalities": [
         "text",
         "image"
       ],
-      "parameters": "未公开",
-      "description": "计算机操作模型。",
+      "description": "面向生命科学研究的专业模型。",
       "reasoning": {
         "efforts": [
           {
@@ -4325,8 +4207,8 @@
       "displayName": "GPT-6 Cyber",
       "family": "GPT-6 Cyber",
       "releaseDate": "2026-11-05",
-      "contextWindow": 1000000,
-      "maxOutput": 65536,
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
       "modalities": [
         "text",
         "image"
@@ -4363,15 +4245,132 @@
       "id": "gpt-6.2-astra",
       "displayName": "GPT-6.2 Astra",
       "family": "GPT-6.2",
-      "releaseDate": "2026-11-10",
-      "contextWindow": 1000000,
+      "releaseDate": "2026-11-17",
+      "contextWindow": 1100000,
       "maxOutput": 128000,
       "modalities": [
         "text",
         "image"
       ],
       "parameters": "未公开",
-      "description": "新一代旗舰模型。",
+      "description": "GPT-6.2 旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "displayName": "GPT-6.2 Sol",
+      "family": "GPT-6.2",
+      "releaseDate": "2026-11-17",
+      "contextWindow": 1100000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "GPT-6.2 日常模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.2-astra-pro",
+      "displayName": "GPT-6.2 Astra Pro",
+      "family": "GPT-6.2",
+      "releaseDate": "2026-11-17",
+      "contextWindow": 1100000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "GPT-6.2 Astra 高算力版本。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.2-sol-pro",
+      "displayName": "GPT-6.2 Sol Pro",
+      "family": "GPT-6.2",
+      "releaseDate": "2026-11-17",
+      "contextWindow": 1100000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "GPT-6.2 Sol 高算力版本。",
       "reasoning": {
         "efforts": [
           {

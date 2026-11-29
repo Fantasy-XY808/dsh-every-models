@@ -3339,18 +3339,57 @@
       }
     },
     {
-      "id": "gemini-4-carbon",
-      "displayName": "Gemini 4 Carbon",
+      "id": "gemini-4-argon",
+      "displayName": "Gemini 4 Argon",
       "family": "Gemini 4",
-      "releaseDate": "2026-11-11",
-      "contextWindow": 2000000,
-      "maxOutput": 128000,
+      "releaseDate": "2026-10-13",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
       "modalities": [
         "text",
         "image"
       ],
       "parameters": "未公开",
-      "description": "多模态旗舰模型。",
+      "description": "Gemini 4 旗舰模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "displayName": "Gemini 4 Carbon",
+      "family": "Gemini 4",
+      "releaseDate": "2026-11-10",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Gemini 4 多模态模型。",
       "reasoning": {
         "efforts": [
           {
@@ -3381,15 +3420,54 @@
       "id": "gemini-4-hydrogen",
       "displayName": "Gemini 4 Hydrogen",
       "family": "Gemini 4",
-      "releaseDate": "2026-11-13",
-      "contextWindow": 2000000,
-      "maxOutput": 128000,
+      "releaseDate": "2026-11-12",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
       "modalities": [
         "text",
         "image"
       ],
       "parameters": "未公开",
-      "description": "搜索增强多模态模型。",
+      "description": "Gemini 4 高效多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "displayName": "Gemini 4 Neon",
+      "family": "Gemini 4",
+      "releaseDate": "2026-11-18",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Gemini 4 中端模型，面向复杂编码与分析。",
       "reasoning": {
         "efforts": [
           {
@@ -3420,7 +3498,7 @@
       "id": "gemini-decision-1",
       "displayName": "Gemini Decision 1",
       "family": "Gemini Decision",
-      "releaseDate": "2026-11-12",
+      "releaseDate": "2026-11-11",
       "contextWindow": 1000000,
       "maxOutput": 32768,
       "modalities": [

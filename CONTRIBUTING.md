@@ -6,7 +6,7 @@
 
 1. 找到对应厂商文件：`data/models/<vendor>.json`。
 2. 按现有格式新增条目，至少提供 `id`、`displayName`、`family`、`contextWindow`、`maxOutput`、`modalities`。
-3. `releaseDate` 必须在 `2013-01-01` 到 `2026-11-14` 之间；不确定日期时宁可省略，不要编造。
+3. `releaseDate` 必须在 `2013-01-01` 到当前日期之间；不确定日期时宁可省略，不要编造。
 4. 对话模型请提供 `reasoning`；旗舰模型可以包含 `max` / `ultra` 档。
 5. 蒸馏模型使用真实名称并包含 `distill`；不要用脚本批量生成 AWQ/GPTQ/GGUF 包装条目。
 6. 新建厂商文件后运行 `npm run index`，或在 PR 中说明由维护者重建。

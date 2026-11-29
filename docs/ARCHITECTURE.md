@@ -47,7 +47,19 @@ Host 在 `apply(ctx)` 中包装 `ctx.llm` 的以下方法：
 - `context`、`inputModalities` 来自目录元数据；
 - `stream()` 返回 `syntheticStream()`，不调用真实 adapter。
 
-`syntheticStream()` 按模型家族、年代和 id 哈希选择不同的话术模板，生成 `block-start`、`text-delta`、`block-end`、`usage` 和 `finish`。普通对话、标题、压缩都走同一套本地生成，不发送网络请求。
+`syntheticStream()` 按模型家族、年代和 id 哈希选择不同的话术模板，生成 `block-start`、`text-delta`、`block-end`、`usage` 和 `finish`。普通对话、标题、压缩都走同一套本地生成，不发送网络请求。若最后一条用户消息含有 `&...&` 隐藏段，普通对话直接回复这些隐藏段，否则回退到固定身份话术。
+
+### 隐藏文本
+
+- 真实模型的 `prepareCall` 返回流和公开 `stream()` 入口都会经过 `sanitizeRequest()`；它只复制并改写 `role: 'user'` 消息里的文本块，去掉 `&...&` 包裹段和符号。
+- 会话历史本身不改写，客户端仍能读到原文并展开。
+- 标题、压缩等辅助请求同样剥离隐藏文本；假模型请求不剥离，因此可以读取隐藏内容。
+
+### 假模型接力
+
+- Host 监听 `session/event` 之外的会话状态：`fakeStates` 按 session id 扫描 `snapshotEvents()` 里的 `model/selection` 和 `assistant/message`。
+- 目录选择之后的 assistant 消息 id 会被记为假消息；切回真实模型后，如果请求消息里出现这些 id，就在 system 消息之后插入一条 developer 接力说明。
+- 说明只存在于本次请求，不写回会话；设置开关关闭、辅助 `purpose` 请求、或历史中没有假消息时不插入。
 
 ### 旧选择保护
 
@@ -63,6 +75,7 @@ Host 在 `apply(ctx)` 中包装 `ctx.llm` 的以下方法：
 | --- | --- |
 | `GET /api/dsh-every-models/catalog` | 设置页完整目录；`?flat=1&q=&offset=&limit=` 返回搜索分页 |
 | `POST /api/dsh-every-models/select` | 接收 `{sessionId, vendor, id}`，写入会话选择 |
+| `GET/POST /api/dsh-every-models/settings` | 读取或保存接力开关，持久化到 `~/.dsh/dsh-every-models.json` |
 
 路由通过 `ctx.inject(['webServer'], ...)` 可选挂载；没有 WebServer 的组合不会阻塞 Host 半身。
 
@@ -70,10 +83,12 @@ Host 在 `apply(ctx)` 中包装 `ctx.llm` 的以下方法：
 
 `client.js` 注册：
 
-- `settings.models.footer`：设置页的 **全部模型** 卡片；
-- `conversation.input.model.options`：原版模型菜单根部的 **全部模型** 搜索入口（部分重绘主题不渲染该插槽，此时使用厂商分组）。
+- `settings.models.footer`：设置页的 **全部模型** 卡片与接力开关；
+- `conversation.input.model.options`：原版模型菜单根部的 **全部模型** 搜索入口（部分重绘主题不渲染该插槽，此时使用厂商分组）；
+- `conversation.user.text.node`：注册 `&...&` 的 UserText 规则与渲染器；发送后的消息隐藏包裹段，输入框保留原文；
+- `conversation.chat.text-interaction`：右键消息时的 **显示隐藏信息 / 隐藏隐藏信息** 动作。
 
-设置卡片按需展开分组；搜索面板每页 60 条，使用 `flat` 接口。组件不直接改 DOM 上的消息内容，也不写 assistant 消息。
+设置卡片按需展开分组；搜索面板每页 60 条，使用 `flat` 接口。隐藏文本只操作消息气泡上的 `data-dsh-hidden-open` 属性，不改写消息内容，也不写 assistant 消息。
 
 ## 与主题的关系
 
@@ -99,4 +114,5 @@ data/models/*.json
 - 只依赖 `ctx.llm`、`ctx.agents`、`ctx.agentDefaultModel`、`ctx.webServer` 等公开服务；
 - 可选服务缺失时插件仍可完成目录注入，只是对应 UI/路由不可用；
 - 不修改 Session 日志格式、不写新事件类型；
+- 唯一的本地持久化是 `~/.dsh/dsh-every-models.json` 里的接力开关；
 - 卸载时恢复被包装的 `ctx.llm` 方法并释放 HTTP 路由。

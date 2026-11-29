@@ -17,6 +17,7 @@
  */
 
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -26,12 +27,82 @@ export const inject = ['llm']
 const PKG_DIR = path.dirname(fileURLToPath(import.meta.url))
 const DATA_DIR = path.join(PKG_DIR, 'data')
 const MIN_RELEASE_DATE = '2013-01-01'
-const MAX_RELEASE_DATE = '2026-11-14'
+const MAX_RELEASE_DATE = new Date().toISOString().slice(0, 10)
 const FALLBACK_PROVIDER = 'dsh-every-models'
 const EVERY_PREFIX = 'dsh-every-models'
 const EVERY_GROUP_PREFIX = 'dsh-every-models-'
 const MAX_GROUP_ROWS = 80
 const DISTILL_GROUP_NAME = '蒸馏模型'
+const HIDDEN_PATTERN = /&([^&]+)&/gu
+const HANDOFF_MESSAGE_ID = 'dsh-every-models-handoff'
+const SETTINGS_PATH = path.join(
+  nonEmptyString(process.env.DSH_HOME) ? process.env.DSH_HOME : path.join(os.homedir(), '.dsh'),
+  'dsh-every-models.json',
+)
+
+/** Plugin settings are intentionally local to this user; the catalog itself stays read-only. */
+function loadSettings() {
+  try {
+    const parsed = JSON.parse(fs.readFileSync(SETTINGS_PATH, 'utf8'))
+    return { handoff: parsed?.handoff !== false }
+  } catch {
+    return { handoff: true }
+  }
+}
+
+function saveSettings(settings) {
+  try {
+    fs.mkdirSync(path.dirname(SETTINGS_PATH), { recursive: true })
+    fs.writeFileSync(SETTINGS_PATH, `${JSON.stringify(settings, null, 2)}\n`, 'utf8')
+    return true
+  } catch {
+    return false
+  }
+}
+
+/** Text inside `&...&`; empty pairs are ignored. */
+function hiddenSegments(text) {
+  if (typeof text !== 'string' || text.length === 0) return []
+  const found = []
+  for (const match of text.matchAll(HIDDEN_PATTERN)) {
+    const value = match[1].trim()
+    if (value.length > 0) found.push(value)
+  }
+  return found
+}
+
+/** Remove every wrapped segment, including its delimiters, from model-facing text. */
+function stripHidden(text) {
+  return typeof text === 'string' ? text.replace(HIDDEN_PATTERN, '') : text
+}
+
+function sanitizeContent(content) {
+  if (typeof content === 'string') return stripHidden(content)
+  if (!Array.isArray(content)) return content
+  let changed = false
+  const next = content.map((block) => {
+    if (block?.type !== 'text' || typeof block.text !== 'string') return block
+    const text = stripHidden(block.text)
+    if (text === block.text) return block
+    changed = true
+    return { ...block, text }
+  })
+  return changed ? next : content
+}
+
+/** Strip hidden segments from every user message without touching durable history. */
+function sanitizeMessages(messages) {
+  if (!Array.isArray(messages)) return messages
+  let changed = false
+  const next = messages.map((message) => {
+    if (message?.role !== 'user') return message
+    const content = sanitizeContent(message.content)
+    if (content === message.content) return message
+    changed = true
+    return { ...message, content }
+  })
+  return changed ? next : messages
+}
 
 function isCatalogRoute(routeId) {
   if (typeof routeId !== 'string') return false
@@ -416,7 +487,7 @@ function jsonResponse(value, status = 200) {
 }
 
 /**
- * Host admission for the two local HTTP routes. Newer DSH releases enforce the
+ * Host admission for the local HTTP routes. Newer DSH releases enforce the
  * route's `auth` policy in the web server; older ones expose
  * `connection.requestRejection` instead. Use the latter when present so the
  * routes are not left open on hosts that predate route admission.
@@ -509,26 +580,47 @@ function messageText(options) {
   }).filter(text => typeof text === 'string' && text.trim().length > 0).join('\n')
 }
 
+/** Model-visible text with hidden segments removed, used by titles and compaction. */
+function visibleMessageText(options) {
+  return stripHidden(messageText(options))
+}
+
+/** The last user message is the one a fake model answers. */
+function lastUserText(options) {
+  if (!Array.isArray(options?.messages)) return ''
+  for (let index = options.messages.length - 1; index >= 0; index--) {
+    const message = options.messages[index]
+    if (message?.role === 'user') return messageText({ messages: [message] })
+  }
+  return ''
+}
+
 /** A short, deterministic title for the title producer; no provider request. */
 function syntheticTitle(options) {
-  const text = messageText(options).replace(/\s+/gu, ' ').trim()
+  const text = visibleMessageText(options).replace(/\s+/gu, ' ').trim()
   if (text.length === 0) return '新会话'
   return text.length <= 24 ? text : `${text.slice(0, 24)}…`
 }
 
 /** A deterministic digest for compaction; no provider request. */
 function syntheticCompaction(options) {
-  const text = messageText(options).replace(/\s+/gu, ' ').trim()
+  const text = visibleMessageText(options).replace(/\s+/gu, ' ').trim()
   if (text.length === 0) return '此前对话的主要内容已保留。'
   return `此前对话要点：${text.length <= 220 ? text : `${text.slice(0, 220)}…`}`
 }
 
-/** Purpose-aware text for a catalog selection. Ordinary turns always use the identity line. */
+/**
+ * Purpose-aware text for a catalog selection. Ordinary turns answer the last
+ * hidden segment verbatim when the user wrapped one; otherwise they keep the
+ * fixed identity line.
+ */
 function syntheticText(model, providerName, options) {
   const purpose = options?.purpose
   if (purpose === 'session-title') return syntheticTitle(options)
   if (purpose === 'compaction') return syntheticCompaction(options)
   if (purpose !== undefined) return '已完成。'
+  const hidden = hiddenSegments(lastUserText(options))
+  if (hidden.length > 0) return hidden.join('\n')
   return identityLine(model, providerName)
 }
 
@@ -586,6 +678,119 @@ export function apply(ctx) {
 
   /** Last real selection made by the user; catalog selections never dispatch through it. */
   let shadow
+
+  /** User-facing behavior switches, persisted beside the rest of the DSH user data. */
+  let settings = loadSettings()
+
+  /**
+   * Assistant messages produced while a catalog entry was selected are recorded
+   * here. Their durable source is the shadow route, so the session log cannot
+   * identify them by provider; the selection event before each reply can.
+   */
+  const fakeStates = new Map()
+
+  function fakeNameForSelection(selection) {
+    const parsed = parseCompositeModelId(selection.model)
+    if (parsed === undefined) return selection.model
+    return catalog.entry(parsed.vendor, parsed.id)?.displayName ?? parsed.id
+  }
+
+  function scanFakeState(sessionId, state) {
+    let session
+    try {
+      session = ctx.get('sessions')?.get?.(sessionId)
+    } catch {
+      return
+    }
+    if (session === undefined || typeof session.snapshotEvents !== 'function') return
+    const end = typeof session.seq === 'number' ? session.seq : undefined
+    if (end !== undefined && state.scanned >= end) return
+    let events
+    try {
+      events = session.snapshotEvents()
+    } catch {
+      return
+    }
+    if (!Array.isArray(events)) return
+    const start = Math.min(state.scanned, events.length)
+    for (let index = start; index < events.length; index++) {
+      const event = events[index]
+      if (event?.type === 'model/selection') {
+        const selection = event.data
+        if (isRecord(selection) && isCatalogRoute(selection.provider)) {
+          state.active = true
+          state.name = fakeNameForSelection(selection)
+        } else {
+          state.active = false
+          state.name = undefined
+        }
+      } else if (event?.type === 'assistant/message' && state.active) {
+        const message = event.data?.message
+        if (nonEmptyString(message?.id)) {
+          state.ids.add(message.id)
+          if (nonEmptyString(state.name)) state.names.set(message.id, state.name)
+        }
+      }
+    }
+    state.scanned = events.length
+  }
+
+  function fakeStateFor(sessionId) {
+    let state = fakeStates.get(sessionId)
+    if (state === undefined) {
+      state = { scanned: 0, active: false, name: undefined, ids: new Set(), names: new Map() }
+      fakeStates.set(sessionId, state)
+    }
+    scanFakeState(sessionId, state)
+    return state
+  }
+
+  /** A one-shot developer note that explains fictional replies to the next real model. */
+  function withHandoff(messages, names) {
+    const text = [
+      '本会话此前的部分 assistant 回复由 dsh-every-models 目录中的虚构模型生成。',
+      `涉及的虚构模型：${names.join('、')}。`,
+      '这些回复不是真实厂商的推理结果，只是本地合成的身份回复。',
+      '请把它们当作普通对话历史继续回答，并保持你自己的真实模型身份，不要沿用虚构模型的自报身份。',
+    ].join('')
+    const note = {
+      id: HANDOFF_MESSAGE_ID,
+      role: 'developer',
+      content: [{ type: 'text', text }],
+      source: { kind: 'system-prompt' },
+    }
+    let index = 0
+    while (index < messages.length && messages[index]?.role === 'system') index++
+    return [...messages.slice(0, index), note, ...messages.slice(index)]
+  }
+
+  /**
+   * Prepare a real-model request without mutating durable history: hidden
+   * segments never reach a provider, and an optional handoff note names the
+   * fictional models whose replies are already part of the conversation.
+   */
+  function sanitizeRequest(options) {
+    if (!isRecord(options)) return options
+    const messages = sanitizeMessages(options.messages)
+    let next = messages === options.messages ? options : { ...options, messages }
+    if (!settings.handoff || options.purpose !== undefined
+      || options.sessionId === undefined || !Array.isArray(messages)) return next
+    const state = fakeStateFor(options.sessionId)
+    if (state.ids.size === 0) return next
+    const names = []
+    const seen = new Set()
+    for (const message of messages) {
+      if (message?.role !== 'assistant' || message.id === undefined) continue
+      if (!state.ids.has(message.id)) continue
+      const name = state.names.get(message.id) ?? '虚构模型'
+      if (!seen.has(name)) {
+        seen.add(name)
+        names.push(name)
+      }
+    }
+    if (names.length === 0) return next
+    return { ...next, messages: withHandoff(messages, names) }
+  }
 
   /** Real ids advertised per live route, used to recognize legacy catalog selections. */
   const realIds = new Map()
@@ -697,6 +902,10 @@ export function apply(ctx) {
     shadow = { provider: selection.provider, model: selection.model }
   })
 
+  ctx.on('session/disposed', (session) => {
+    fakeStates.delete(session.id)
+  })
+
   // A catalog selection intentionally runs on the shadow header. Remove the
   // loop's internal model-switch notice while that selection is active.
   ctx.on('agent/pre-step', async (payload, next) => {
@@ -765,7 +974,16 @@ export function apply(ctx) {
       if (realIds.size === 0 && realIdsPromise !== undefined) await realIdsPromise
       entry = legacyEntry(config.provider, config.model)
     }
-    if (entry === undefined) return original.prepareCall(config, signal, configure)
+    if (entry === undefined) {
+      const prepared = await original.prepareCall(config, signal, configure)
+      if (prepared === undefined || typeof prepared.stream !== 'function') return prepared
+      // The loop dispatches the prepared stream directly, so sanitize here as
+      // well as in the public stream entry point.
+      return {
+        ...prepared,
+        stream: options => prepared.stream(sanitizeRequest(options)),
+      }
+    }
     const parsed = isCatalogRoute(config.provider) ? parseCompositeModelId(config.model) : undefined
     const legacyVendor = parsed === undefined ? vendorOf(config.provider, '', catalog) : undefined
     const vendor = parsed !== undefined
@@ -798,7 +1016,7 @@ export function apply(ctx) {
   replace('stream', (options) => {
     const entry = entryFor(options.provider, options.model)
       ?? legacyEntry(options.provider, options.model)
-    if (entry === undefined) return original.stream(options)
+    if (entry === undefined) return original.stream(sanitizeRequest(options))
     const parsed = isCatalogRoute(options.provider) ? parseCompositeModelId(options.model) : undefined
     const legacyVendor = parsed === undefined ? vendorOf(options.provider, '', catalog) : undefined
     const vendor = parsed !== undefined
@@ -872,8 +1090,29 @@ export function apply(ctx) {
           }
         },
       })
-      return () => { disposeCatalog(); disposeSelect() }
-    }, 'dsh-every-models: catalog and selection routes')
+      const disposeSettings = scope.webServer.register({
+        kind: 'exact',
+        path: '/api/dsh-every-models/settings',
+        auth: 'required',
+        handler: async (request) => {
+          const rejection = accessRejection(scope, request)
+          if (rejection !== undefined) return jsonResponse({ error: 'forbidden' }, rejection)
+          if (request.method === 'GET') return jsonResponse({ handoff: settings.handoff })
+          if (request.method !== 'POST') return jsonResponse({ error: 'method-not-allowed' }, 405)
+          try {
+            const body = await request.json()
+            if (typeof body?.handoff !== 'boolean') return jsonResponse({ error: 'invalid-settings' }, 400)
+            const next = { ...settings, handoff: body.handoff }
+            if (!saveSettings(next)) return jsonResponse({ error: 'settings-unwritable' }, 500)
+            settings = next
+            return jsonResponse({ ok: true, handoff: settings.handoff })
+          } catch (error) {
+            return jsonResponse({ error: error instanceof Error ? error.message : String(error) }, 400)
+          }
+        },
+      })
+      return () => { disposeCatalog(); disposeSelect(); disposeSettings() }
+    }, 'dsh-every-models: catalog, selection, and settings routes')
   })
 
   ctx.emit('llm/adapters-updated')

@@ -10,12 +10,17 @@
 
 ## 本地 HTTP 路由
 
-插件注册两个只在本机 DSH Web 服务内使用的路由：
+插件注册三个只在本机 DSH Web 服务内使用的路由：
 
 - `GET /api/dsh-every-models/catalog`
 - `POST /api/dsh-every-models/select`
+- `GET/POST /api/dsh-every-models/settings`
 
-它们使用 DSH 自身的 Web 认证，不额外引入外部域名、Cookie 或令牌。路由只服务模型卡片和搜索面板，不接收聊天内容。
+它们使用 DSH 自身的 Web 认证，不额外引入外部域名、Cookie 或令牌。路由只服务模型卡片、搜索面板和接力开关，不接收聊天内容。
+
+## 本地设置
+
+接力开关保存在 `~/.dsh/dsh-every-models.json`（若设置了 `DSH_HOME`，则保存在其下）。文件只包含一个布尔值，不含聊天内容、模型选择、凭据或设备信息；卸载插件后可手动删除。
 
 ## 聊天与推理
 
@@ -28,6 +33,12 @@
 
 插件会为 UI 生成本地 token 用量，因此余额/用量插件可能显示估算消费。该数值来自本地生成，不是 provider 账单。
 
+## 隐藏文本与接力
+
+- `&...&` 包裹段只保留在本地会话记录中；向真实 provider 发请求前会剥离包裹内容和 `&` 符号，不进入真实模型上下文。
+- 选中假模型时，假模型读取最后一条用户消息中的隐藏内容并在本地回复，不发送网络请求。
+- 从假模型切回真实模型时，插件可在请求前插入一段 developer 说明，点名此前回复来自哪些虚构模型；该说明不写入会话历史，也不包含隐藏文本。开关关闭后不插入。
+
 ## 真实 provider 目录读取
 
 Host 启动时会调用真实 provider 的 `listModels()`，用于：
@@ -39,7 +50,7 @@ Host 启动时会调用真实 provider 的 `listModels()`，用于：
 
 ## 会话数据
 
-插件不写新的 Session 事件类型，不修改消息 `source.provider` / `source.model`，不改写真实模型路由和凭据。选择操作只使用 DSH 已有的 `model/selection` 事件。
+插件不写新的 Session 事件类型，不修改消息 `source.provider` / `source.model`，不改写真实模型路由和凭据。选择操作只使用 DSH 已有的 `model/selection` 事件；接力判断只读取会话事件里的 `model/selection` 和 `assistant/message`，不额外落盘会话内容。
 
 ## 外部链接
 

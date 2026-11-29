@@ -1143,6 +1143,45 @@
         ],
         "defaultEffort": "max"
       }
+    },
+    {
+      "id": "glm-5.4",
+      "displayName": "GLM-5.4",
+      "family": "GLM-5.4",
+      "releaseDate": "2026-11-23",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "GLM-5.4 旗舰模型，支持视觉输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
     }
   ]
 }

@@ -3708,6 +3708,45 @@
       }
     },
     {
+      "id": "qwen4-max",
+      "displayName": "Qwen4-Max",
+      "family": "Qwen4",
+      "releaseDate": "2026-11-16",
+      "contextWindow": 1000000,
+      "maxOutput": 131072,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "Qwen4 旗舰多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      },
+      "parameters": "2.4T（71B 激活）"
+    },
+    {
       "id": "qwen-image",
       "displayName": "Qwen-Image",
       "family": "Qwen-Image",

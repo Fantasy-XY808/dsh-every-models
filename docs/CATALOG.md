@@ -63,7 +63,7 @@ data/
 | `id` | 是 | provider 内唯一的公开模型 ID；同一文件内不可重复 |
 | `displayName` | 是 | 模型选择器与设置页显示的名称 |
 | `family` | 是 | 家族/系列，用于分组统计和话术选择 |
-| `releaseDate` | 建议 | `YYYY-MM-DD`，必须位于 `2013-01-01` 至 `2026-11-14` |
+| `releaseDate` | 建议 | `YYYY-MM-DD`，必须位于 `2013-01-01` 至当前日期 |
 | `contextWindow` | 是 | 正整数，单位 token；嵌入模型可用最大输入 token |
 | `maxOutput` | 是 | 正整数，单位 token；嵌入/重排可用向量维度等约定值 |
 | `modalities` | 是 | `["text"]` 或 `["text","image"]` |
