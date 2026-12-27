@@ -1,0 +1,18 @@
+{
+  "name": "General Reasoning",
+  "models": [
+    {
+      "id": "relic-y2k-20b-chat",
+      "displayName": "Relic-Y2K-20B-Chat",
+      "family": "Relic",
+      "releaseDate": "2026-12-17",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "20B",
+      "description": "仅使用 2000 年以前文本预训练的时间点语言模型，知识截止 1999 年底。"
+    }
+  ]
+}

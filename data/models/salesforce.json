@@ -237,6 +237,36 @@
         ],
         "defaultEffort": "high"
       }
+    },
+    {
+      "id": "sov-omni-1-mini",
+      "displayName": "SOV-Omni-1-Mini",
+      "family": "SOV-Omni",
+      "releaseDate": "2026-12-03",
+      "contextWindow": 128000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "31.4B",
+      "description": "语音理解模型，支持英语语音输入、文本回复与工具调用。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

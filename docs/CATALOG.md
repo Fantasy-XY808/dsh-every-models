@@ -20,7 +20,7 @@ data/
 ```json
 {
   "providers": [
-    { "slug": "openai", "name": "OpenAI", "file": "models/openai.json", "count": 158 }
+    { "slug": "openai", "name": "OpenAI", "file": "models/openai.json", "count": 162 }
   ]
 }
 ```

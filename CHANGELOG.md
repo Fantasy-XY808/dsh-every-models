@@ -2,6 +2,21 @@
 
 All notable changes to this project are documented here.
 
+## Unreleased
+
+- Catalog update: 1,775 models from 84 vendors (2013-01-16 through 2026-12-26). Added 24 mid/late-Dec 2026 entries: Claude Opus 5.6 and Claude Sonnet 5.6, GPT-Ada and OpenAI Sound, Kimi K3.2 Flash, Hy4.1 Flash and Hy Image 3.5, the four Voxtral 3.1 voice models, Nemotron-Labs Cascade-3, Drex Max v2.5, HappyShrimp 2.0, SenseNova Decision 4B, Sage-NCP-Preview-9B, Memor, and DeepSeek-V4.1-Flash-1214; five new vendors join the catalog: InclusionAI (`ling-3.3-flash`), Prime Intellect (`intellect-4`), Sakana AI (`fugu-max-v2`, `longtail-tts`), General Reasoning (`relic-y2k-20b-chat`), and vLLM Semantic Router (`mobius-1`).
+- Added a one-line parameter guide under the blank-session composer placeholder (`描述你想要构建的内容, / 调用指令, @ 文件或对话`), showing the full `&①思考秒,…,⑬思考&` reference format; it inherits the stock placeholder's font, size, line height, and caption color so both lines read as one block, hides itself in active sessions and plan mode, where the stock placeholder is kept (with readable fallbacks if a host renames the conversation locale keys).
+- Audit pass across permissions, performance, robustness, and UX: every local route now declares `auth: 'required'` again and refuses requests when the host connection service is missing; settings writes are atomic; body reads settle on abort; `/select` normalizes vendor/id and no longer echoes internal error text; catalog index entries are confined to the data directory and malformed provider files degrade to warnings instead of failing activation.
+- Performance: catalog snapshot, picker-group lookup, flat search index, and per-model rate derivation are cached instead of rebuilt per request; explicit timing fields (①/⑧/⑨) are capped at 3600 seconds and the pacing timer no longer overflows on very large delays.
+- Fixed a cold-start race where real models whose ids collide with a catalog id could be treated as legacy catalog selections before the real-id snapshot loaded; `resolveModelInfo`, `isModelInCatalog`, `resolveCallConfig`, `agent/pre-step`, and the public `stream()` wrapper now wait for the snapshot (bounded at 1.5 s) before classifying.
+- Settings/catalog/library error hints now use localized text with the raw detail in the tooltip.
+
+- Added the 13-field hidden protocol inside `&...&`: fields ①–⑩ control thinking seconds, token usage, cache hit, context usage, simulated cost, model time, TTFT, and TPS; ⑪/⑫/⑬ control the session title, reply text, and thinking block. Explicit fields win, blank/`-`/`auto` values are derived deterministically, the stream is paced to ⑨/①/⑧, and protocol titles stay pinned until a manual rename.
+- Hidden text escapes (`\&`, `\,`, `\{`, `\}`, `\\`), optional-title shorthand (`…,⑩,reply,{thinking}`), empty-reply fallback, and locally answered title prompts containing hidden segments.
+- Catalog update: 1,751 models from 79 vendors (2013-01-16 through 2026-12-18). Added 54 late-Nov/Dec 2026 entries across 15 existing vendors and four new vendors: Thinking Machines (`inkling-2-mini`), Cloudflare (`clef-2`), Zyphra (`zaya1.5-8b-diffusion`), and Kling AI (`kling-4-5-preview`).
+- Rewrote the Chinese and English README usage sections as complete tutorials (model picker, hidden text, hidden protocol, fictional-model handoff, settings) and synced counts, dates, and metadata.
+- Fixed DSH 0.3+ model selection in the stock picker and `/model` popup: the LLM directory overlay now also overrides `isModelInCatalog`, so catalog entries pass the new validation before `model/selection` is recorded. Virtual catalog groups are not registered adapters, so DSH 0.3 previously rejected every pick with `session/model-unavailable`.
+
 ## 1.9.0 — 2026-11-29
 
 - Added `&...&` hidden text: sent user messages hide wrapped segments, right-click reveals them, and real-model requests strip them before dispatch.

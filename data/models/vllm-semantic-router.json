@@ -1,0 +1,36 @@
+{
+  "name": "vLLM Semantic Router",
+  "models": [
+    {
+      "id": "mobius-1",
+      "displayName": "MOBIUS-1",
+      "family": "MOBIUS",
+      "releaseDate": "2026-12-24",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "28.4B（含视觉塔）",
+      "description": "开源多模态决策模型，单次读取即可对文本、图像、视频与 PDF 给出最多 128 个问题的概率判定。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

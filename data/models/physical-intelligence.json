@@ -93,6 +93,37 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "pi1",
+      "displayName": "π1",
+      "family": "π1",
+      "releaseDate": "2026-12-16",
+      "contextWindow": 2048,
+      "maxOutput": 2048,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "8B",
+      "description": "机器人控制模型，基于 Qwen3 8B 主干，支持长时程任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

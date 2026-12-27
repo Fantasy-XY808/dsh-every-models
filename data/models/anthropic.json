@@ -1354,6 +1354,84 @@
         ],
         "defaultEffort": "max"
       }
+    },
+    {
+      "id": "claude-opus-5.6",
+      "displayName": "Claude Opus 5.6",
+      "family": "Claude 5.6",
+      "releaseDate": "2026-12-21",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "面向长程智能体编程与知识工作的旗舰模型，视觉与空间理解能力增强。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "xhigh",
+            "name": "XHigh"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "claude-sonnet-5.6",
+      "displayName": "Claude Sonnet 5.6",
+      "family": "Claude 5.6",
+      "releaseDate": "2026-12-21",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "兼顾速度与成本的主力模型，面向长程智能体编程与知识工作。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "xhigh",
+            "name": "XHigh"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

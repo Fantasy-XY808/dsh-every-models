@@ -1,0 +1,36 @@
+{
+  "name": "Cloudflare",
+  "models": [
+    {
+      "id": "clef-2",
+      "displayName": "Clef 2",
+      "family": "Clef",
+      "releaseDate": "2026-12-11",
+      "contextWindow": 65536,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "57B",
+      "description": "多模态决策模型，对文本、JSON 与图像输出结构化概率判定。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

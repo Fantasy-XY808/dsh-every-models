@@ -4396,6 +4396,197 @@
         ],
         "defaultEffort": "max"
       }
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "family": "GPT-6.3",
+      "releaseDate": "2026-12-11",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "GPT-6.3 旗舰模型，支持原生音频与视频理解及持久推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-6.2-cyber",
+      "displayName": "GPT-6.2 Cyber",
+      "family": "GPT-6.2 Cyber",
+      "releaseDate": "2026-12-01",
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "面向授权防御方的网络安全模型，强化漏洞发现与利用验证。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gpt-live-1.1",
+      "displayName": "GPT-Live-1.1",
+      "family": "GPT-Live",
+      "releaseDate": "2026-11-19",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "全双工语音模型，支持多语言实时对话与后端任务委派。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-live-1.2",
+      "displayName": "GPT-Live-1.2",
+      "family": "GPT-Live",
+      "releaseDate": "2026-12-18",
+      "contextWindow": 128000,
+      "maxOutput": 32000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "支持实时视频输入的全双工语音模型，可边听边说边看。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gpt-ada",
+      "displayName": "GPT-Ada",
+      "family": "GPT-Ada",
+      "releaseDate": "2026-12-21",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "面向芯片设计、内核优化、软件工程与机器人等工程研究的推理模型，通过 Voyager 计划向受邀机构提供。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "openai-sound",
+      "displayName": "OpenAI Sound",
+      "family": "OpenAI Sound",
+      "releaseDate": "2026-12-23",
+      "contextWindow": 4096,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "文本生成音效、环境声、纯音乐与脚本语音的立体声音频模型。"
     }
   ]
 }

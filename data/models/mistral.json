@@ -1650,6 +1650,161 @@
       ],
       "parameters": "209M",
       "description": "时序预测基础模型。"
+    },
+    {
+      "id": "mistral-5-nano",
+      "displayName": "Mistral 5 Nano",
+      "family": "Mistral 5",
+      "releaseDate": "2026-12-17",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "95B total / 6.7B active",
+      "description": "Mistral 5 轻量 MoE 模型，面向高吞吐推理与智能体任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "mistral-5-flash",
+      "displayName": "Mistral 5 Flash",
+      "family": "Mistral 5",
+      "releaseDate": "2026-12-17",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "422B total / 24B active",
+      "description": "Mistral 5 高速 MoE 模型，面向智能体与编码工作负载。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "clipstral",
+      "displayName": "Clipstral",
+      "family": "Clipstral",
+      "releaseDate": "2026-12-01",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "1.2B",
+      "description": "多模态嵌入模型，支持文本、图像与视频帧的统一向量表示。"
+    },
+    {
+      "id": "voxtral-transcribe-3",
+      "displayName": "Voxtral Transcribe 3",
+      "family": "Voxtral",
+      "releaseDate": "2026-12-01",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "Mistral Small 4 / Ministral 3B",
+      "description": "语音转写模型，支持 53 种语言、说话人分离与上下文偏置。"
+    },
+    {
+      "id": "voxtral-small-transcribe-3-1",
+      "displayName": "Voxtral Small Transcribe 3.1",
+      "family": "Voxtral",
+      "releaseDate": "2026-12-21",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "旗舰级语音转写模型，支持 54 种语言与说话人分离。"
+    },
+    {
+      "id": "voxtral-mini-transcribe-3-1",
+      "displayName": "Voxtral Mini Transcribe 3.1",
+      "family": "Voxtral",
+      "releaseDate": "2026-12-21",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "轻量语音转写模型，支持 54 种语言与说话人分离。"
+    },
+    {
+      "id": "voxtral-mini-transcribe-realtime-3-1",
+      "displayName": "Voxtral Mini Transcribe Realtime 3.1",
+      "family": "Voxtral",
+      "releaseDate": "2026-12-21",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "实时流式语音转写模型，支持 46 种语言与方言、话轮检测。"
+    },
+    {
+      "id": "voxtral-mini-tts-3-1",
+      "displayName": "Voxtral Mini TTS 3.1",
+      "family": "Voxtral",
+      "releaseDate": "2026-12-21",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "语音合成模型，支持 39 种语言与 50 多种方言、预置音色与声音克隆。"
     }
   ]
 }

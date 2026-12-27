@@ -38,6 +38,45 @@
         ],
         "defaultEffort": "max"
       }
+    },
+    {
+      "id": "drex-max-v2.5",
+      "displayName": "Drex Max v2.5",
+      "family": "Drex",
+      "releaseDate": "2026-12-24",
+      "contextWindow": 262144,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "31B",
+      "description": "多模态决策模型，基于 Gemma 4 31B，输出各选项的概率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
     }
   ]
 }

@@ -216,6 +216,37 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "sensenova-decision-4b",
+      "displayName": "SenseNova Decision 4B",
+      "family": "SenseNova Decision",
+      "releaseDate": "2026-12-23",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "4B",
+      "description": "多模态决策模型，基于 Qwen3.5-4B，支持结构化预测以及图像与视频定位。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

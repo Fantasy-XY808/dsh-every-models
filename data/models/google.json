@@ -3554,6 +3554,302 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "gemini-helium",
+      "displayName": "Gemini Helium",
+      "family": "Gemini 4",
+      "releaseDate": "2026-12-18",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "Gemini 4 系列高效多模态模型，支持百万级上下文与高吞吐任务。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "gemini-titanium",
+      "displayName": "Gemini Titanium",
+      "family": "Gemini Titanium",
+      "releaseDate": "2026-12-16",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "面向授权防御方的前沿网络安全模型，覆盖漏洞发现、利用验证与修复。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "gemini-live-1",
+      "displayName": "Gemini Live 1",
+      "family": "Gemini Live",
+      "releaseDate": "2026-12-16",
+      "contextWindow": 131072,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "生产级实时语音模型，支持 70 多种语言与自然语音交互。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "displayName": "Gemini Live Duplex 1",
+      "family": "Gemini Live",
+      "releaseDate": "2026-12-16",
+      "contextWindow": 131072,
+      "maxOutput": 65536,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "全双工实时语音与视频对话模型，支持自然打断与持续视觉理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-4-live",
+      "displayName": "Gemini 4 Live",
+      "family": "Gemini 4",
+      "releaseDate": "2026-12-02",
+      "contextWindow": 128000,
+      "maxOutput": 64000,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "Gemini 4 实时多模态模型，提升语音翻译与实时对话体验。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "displayName": "Gemini Transcribe 1",
+      "family": "Transcribe",
+      "releaseDate": "2026-12-10",
+      "contextWindow": 1000000,
+      "maxOutput": 262144,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "批量语音转写模型，支持最长 8 小时音频、词级时间戳与说话人分离。"
+    },
+    {
+      "id": "gemini-transcribe-live-1",
+      "displayName": "Gemini Transcribe Live 1",
+      "family": "Transcribe",
+      "releaseDate": "2026-12-10",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "流式语音转写模型，支持 88 种语言与低延迟实时字幕。"
+    },
+    {
+      "id": "gemini-decision-2",
+      "displayName": "Gemini Decision 2",
+      "family": "Gemini Decision",
+      "releaseDate": "2026-12-15",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "多模态决策评分模型，支持批量结构化判定与概率输出。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "nano-banana-3",
+      "displayName": "Nano Banana 3",
+      "family": "Nano Banana",
+      "releaseDate": "2026-12-08",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "图像生成与编辑模型，支持精细局部编辑与多轮一致性。"
+    },
+    {
+      "id": "lyria-4",
+      "displayName": "Lyria 4",
+      "family": "Lyria",
+      "releaseDate": "2026-12-15",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "音乐生成模型，支持高质量编曲、人声与风格控制。"
+    },
+    {
+      "id": "embeddinggemma-for-biomedicine",
+      "displayName": "EmbeddingGemma for Biomedicine",
+      "family": "EmbeddingGemma",
+      "releaseDate": "2026-12-17",
+      "contextWindow": 8192,
+      "maxOutput": 768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "270M / 440M",
+      "description": "面向生物医学的轻量多模态嵌入模型，统一文本、医学图像与单细胞数据向量空间。"
+    },
+    {
+      "id": "cellgemma",
+      "displayName": "CellGemma",
+      "family": "CellGemma",
+      "releaseDate": "2026-12-01",
+      "contextWindow": 16384,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8B（4.5B 有效）",
+      "description": "面向细胞生物学研究的专用模型，支持细胞状态注释与扰动预测。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

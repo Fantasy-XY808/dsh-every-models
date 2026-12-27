@@ -1126,6 +1126,32 @@
         "text"
       ],
       "description": "面向阿拉伯语的语音转写模型。"
+    },
+    {
+      "id": "cohere-transcribe-2.0",
+      "displayName": "Cohere Transcribe 2.0",
+      "family": "Transcribe",
+      "releaseDate": "2026-12-07",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "开放权重语音转写模型，支持词级时间戳、语言检测与多语言识别。"
+    },
+    {
+      "id": "cohere-transcribe-2.0-nano",
+      "displayName": "Cohere Transcribe 2.0 Nano",
+      "family": "Transcribe",
+      "releaseDate": "2026-12-07",
+      "contextWindow": 448000,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "450M",
+      "description": "轻量语音转写模型，面向端侧与高吞吐场景。"
     }
   ]
 }

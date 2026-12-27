@@ -956,6 +956,45 @@
         ],
         "defaultEffort": "max"
       }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "displayName": "Kimi K3.2 Flash",
+      "family": "Kimi K3.2",
+      "releaseDate": "2026-12-22",
+      "contextWindow": 1048576,
+      "maxOutput": 1048576,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "首个 Flash 档模型，面向高频日常任务，支持图像与视频输入。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "xhigh",
+            "name": "XHigh"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          }
+        ],
+        "defaultEffort": "max"
+      }
     }
   ]
 }

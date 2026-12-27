@@ -556,6 +556,37 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "guardian-1-decider",
+      "displayName": "Guardian 1 Decider",
+      "family": "Guardian",
+      "releaseDate": "2026-12-16",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "35B（3B 激活）",
+      "description": "网络安全决策模型，对日志与会话内容输出是非判断概率。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

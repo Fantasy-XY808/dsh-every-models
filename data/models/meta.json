@@ -3068,6 +3068,132 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "muse-ember-1.1",
+      "displayName": "Muse Ember 1.1",
+      "family": "Muse",
+      "releaseDate": "2026-12-08",
+      "contextWindow": 1048576,
+      "maxOutput": 524288,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "面向高吞吐智能体与编码任务的轻量多模态模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "muse-video-2",
+      "displayName": "Muse Video 2",
+      "family": "Muse",
+      "releaseDate": "2026-12-16",
+      "contextWindow": 512,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "视频生成模型，支持文本与参考图像生成带音频的短视频。"
+    },
+    {
+      "id": "muse-image-2",
+      "displayName": "Muse Image 2",
+      "family": "Muse",
+      "releaseDate": "2026-12-16",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "description": "图像生成与编辑模型，支持参考图一致性与多轮局部修改。"
+    },
+    {
+      "id": "glimmer-1.5",
+      "displayName": "Glimmer 1.5",
+      "family": "Glimmer",
+      "releaseDate": "2026-12-18",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "开放权重多模态模型，支持百万级上下文理解。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "memor",
+      "displayName": "Memor",
+      "family": "Memor",
+      "releaseDate": "2026-12-23",
+      "contextWindow": 1048576,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "6B",
+      "description": "6B 空间智能基础模型，将多视角图像序列编码为共享场景记忆，用于 3D 重建、4D 跟踪与导航。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

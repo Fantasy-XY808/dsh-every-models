@@ -691,6 +691,51 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "hy-image-3.5",
+      "displayName": "Hy Image 3.5",
+      "family": "HunyuanImage",
+      "releaseDate": "2026-12-17",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "支持文生图、图生图与精准编辑的图像模型，最高 2K 分辨率。"
+    },
+    {
+      "id": "hy4.1-flash",
+      "displayName": "Hy4.1 Flash",
+      "family": "Hunyuan 4.1",
+      "releaseDate": "2026-12-24",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "面向高频任务的多模态推理模型，支持图像输入与 1M 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "none",
+            "name": "None"
+          },
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "high"
+      }
     }
   ]
 }

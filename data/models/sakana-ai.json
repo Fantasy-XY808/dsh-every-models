@@ -1,0 +1,49 @@
+{
+  "name": "Sakana AI",
+  "models": [
+    {
+      "id": "fugu-max-v2",
+      "displayName": "Fugu Max v2",
+      "family": "Fugu",
+      "releaseDate": "2026-12-15",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "通过调度多家实验室模型处理编程与智能体任务的编排模型。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "xhigh",
+            "name": "XHigh"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          }
+        ],
+        "defaultEffort": "high"
+      }
+    },
+    {
+      "id": "longtail-tts",
+      "displayName": "LongTail-TTS",
+      "family": "LongTail",
+      "releaseDate": "2026-12-23",
+      "contextWindow": 4096,
+      "maxOutput": 1,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "2B",
+      "description": "日语语音合成模型，可直接朗读罕见汉字与文学用字，基于 Qwen3-TTS 1.7B 微调。"
+    }
+  ]
+}

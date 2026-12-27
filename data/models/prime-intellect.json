@@ -1,0 +1,35 @@
+{
+  "name": "Prime Intellect",
+  "models": [
+    {
+      "id": "intellect-4",
+      "displayName": "INTELLECT-4",
+      "family": "INTELLECT",
+      "releaseDate": "2026-12-18",
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "284B / 13B active",
+      "description": "面向长程智能体任务的开源递归语言模型，基于 DeepSeek-V4-Flash 后训练。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    }
+  ]
+}

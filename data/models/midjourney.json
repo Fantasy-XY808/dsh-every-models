@@ -180,6 +180,18 @@
         "text"
       ],
       "description": "Niji 第六代动漫模型，强化风格多样性与一致性。"
+    },
+    {
+      "id": "midjourney-v9",
+      "displayName": "Midjourney V9",
+      "family": "Midjourney",
+      "releaseDate": "2026-12-11",
+      "contextWindow": 512,
+      "maxOutput": 4,
+      "modalities": [
+        "text"
+      ],
+      "description": "第九代图像生成模型，提升画面质感与风格一致性。"
     }
   ]
 }

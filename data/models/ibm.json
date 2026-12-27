@@ -675,6 +675,68 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "granite-docling-v2-2b",
+      "displayName": "Granite Docling V2 2B",
+      "family": "Granite Docling",
+      "releaseDate": "2026-12-02",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "2B",
+      "description": "文档转换模型，将版面元素还原为结构化标记。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    },
+    {
+      "id": "granite-docling-v2-500m",
+      "displayName": "Granite Docling V2 500M",
+      "family": "Granite Docling",
+      "releaseDate": "2026-12-02",
+      "contextWindow": 32768,
+      "maxOutput": 8192,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "500M",
+      "description": "文档转换模型，将版面元素还原为结构化标记。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }

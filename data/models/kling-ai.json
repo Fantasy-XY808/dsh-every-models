@@ -1,0 +1,19 @@
+{
+  "name": "Kling AI",
+  "models": [
+    {
+      "id": "kling-4-5-preview",
+      "displayName": "Kling 4.5 Preview",
+      "family": "Kling",
+      "releaseDate": "2026-12-14",
+      "contextWindow": 16000,
+      "maxOutput": 1,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "未公开",
+      "description": "视频生成模型，单次可生成最长 45 秒的带音频视频。"
+    }
+  ]
+}

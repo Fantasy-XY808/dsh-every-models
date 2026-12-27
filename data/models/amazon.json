@@ -585,6 +585,57 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "amazon.ergo-1.0",
+      "displayName": "Amazon Ergo",
+      "family": "Ergo",
+      "releaseDate": "2026-12-01",
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "1.1T total / 55B active",
+      "description": "开放权重编码模型，面向软件工程与长时程智能体工作流。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "amazon.chronos-3",
+      "displayName": "Amazon Chronos-3",
+      "family": "Chronos",
+      "releaseDate": "2026-12-06",
+      "contextWindow": 32768,
+      "maxOutput": 1024,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "25M–1.5B",
+      "description": "时序预测基础模型系列，覆盖多种参数规模。"
     }
   ]
 }

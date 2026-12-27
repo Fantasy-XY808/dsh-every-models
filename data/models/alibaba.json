@@ -4130,6 +4130,70 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "displayName": "Qwen4-35B-A3B",
+      "family": "Qwen4",
+      "releaseDate": "2026-12-04",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "35B（3.8B 激活）",
+      "description": "Qwen4 轻量 MoE 多模态模型，支持长上下文与高效推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
+    },
+    {
+      "id": "qwen-audio-3.1-live",
+      "displayName": "Qwen-Audio 3.1 Live",
+      "family": "Qwen-Audio",
+      "releaseDate": "2026-12-02",
+      "contextWindow": 65536,
+      "maxOutput": 8192,
+      "modalities": [
+        "text"
+      ],
+      "description": "实时全双工语音模型，支持边听边说与后台任务协作。"
+    },
+    {
+      "id": "happy-shrimp-2.0",
+      "displayName": "HappyShrimp 2.0",
+      "family": "HappyShrimp",
+      "releaseDate": "2026-12-25",
+      "contextWindow": 8192,
+      "maxOutput": 4096,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "未公开",
+      "description": "音乐生成模型，支持参考音频、人声模仿、局部编辑与最长 10 分钟曲目生成。"
     }
   ]
 }

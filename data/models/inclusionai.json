@@ -1,0 +1,36 @@
+{
+  "name": "InclusionAI",
+  "models": [
+    {
+      "id": "ling-3.3-flash",
+      "displayName": "Ling-3.3-flash",
+      "family": "Ling 3.3",
+      "releaseDate": "2026-12-25",
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "560B / 25B active",
+      "description": "原生多模态 MoE 模型，支持文本、图像与视频输入以及 1M 上下文。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

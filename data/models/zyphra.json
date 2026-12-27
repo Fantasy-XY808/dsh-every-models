@@ -1,0 +1,35 @@
+{
+  "name": "Zyphra",
+  "models": [
+    {
+      "id": "zaya1.5-8b-diffusion",
+      "displayName": "ZAYA1.5-8B-Diffusion",
+      "family": "ZAYA1.5",
+      "releaseDate": "2026-12-11",
+      "contextWindow": 131072,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8.8B（1.3B 激活）",
+      "description": "开放权重扩散语言模型，采用 MoE 架构。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

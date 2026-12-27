@@ -16,7 +16,7 @@
       "slug": "ai2",
       "name": "AI2",
       "file": "models/ai2.json",
-      "count": 33
+      "count": 43
     },
     {
       "slug": "ai21",
@@ -28,19 +28,19 @@
       "slug": "alibaba",
       "name": "Alibaba Cloud",
       "file": "models/alibaba.json",
-      "count": 144
+      "count": 147
     },
     {
       "slug": "amazon",
       "name": "Amazon",
       "file": "models/amazon.json",
-      "count": 23
+      "count": 25
     },
     {
       "slug": "anthropic",
       "name": "Anthropic",
       "file": "models/anthropic.json",
-      "count": 44
+      "count": 46
     },
     {
       "slug": "apple",
@@ -91,6 +91,12 @@
       "count": 7
     },
     {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "file": "models/cloudflare.json",
+      "count": 1
+    },
+    {
       "slug": "codegen",
       "name": "CodeGen",
       "file": "models/codegen.json",
@@ -100,7 +106,7 @@
       "slug": "cohere",
       "name": "Cohere",
       "file": "models/cohere.json",
-      "count": 54
+      "count": 56
     },
     {
       "slug": "databricks",
@@ -118,7 +124,7 @@
       "slug": "deepseek",
       "name": "DeepSeek",
       "file": "models/deepseek.json",
-      "count": 67
+      "count": 68
     },
     {
       "slug": "dharma-ai",
@@ -139,16 +145,22 @@
       "count": 15
     },
     {
+      "slug": "general-reasoning",
+      "name": "General Reasoning",
+      "file": "models/general-reasoning.json",
+      "count": 1
+    },
+    {
       "slug": "google",
       "name": "Google",
       "file": "models/google.json",
-      "count": 135
+      "count": 147
     },
     {
       "slug": "ibm",
       "name": "IBM",
       "file": "models/ibm.json",
-      "count": 28
+      "count": 30
     },
     {
       "slug": "ideogram",
@@ -163,6 +175,12 @@
       "count": 15
     },
     {
+      "slug": "inclusionai",
+      "name": "InclusionAI",
+      "file": "models/inclusionai.json",
+      "count": 1
+    },
+    {
       "slug": "inflection",
       "name": "Inflection AI",
       "file": "models/inflection.json",
@@ -173,6 +191,12 @@
       "name": "Jina AI",
       "file": "models/jina.json",
       "count": 12
+    },
+    {
+      "slug": "kling-ai",
+      "name": "Kling AI",
+      "file": "models/kling-ai.json",
+      "count": 1
     },
     {
       "slug": "koala",
@@ -214,7 +238,7 @@
       "slug": "meta",
       "name": "Meta",
       "file": "models/meta.json",
-      "count": 127
+      "count": 132
     },
     {
       "slug": "microsoft",
@@ -226,25 +250,25 @@
       "slug": "midjourney",
       "name": "Midjourney",
       "file": "models/midjourney.json",
-      "count": 15
+      "count": 16
     },
     {
       "slug": "minimax",
       "name": "MiniMax",
       "file": "models/minimax.json",
-      "count": 26
+      "count": 27
     },
     {
       "slug": "mistral",
       "name": "Mistral",
       "file": "models/mistral.json",
-      "count": 60
+      "count": 68
     },
     {
       "slug": "moonshot",
       "name": "Moonshot AI",
       "file": "models/moonshot.json",
-      "count": 33
+      "count": 34
     },
     {
       "slug": "mosaicml",
@@ -256,7 +280,7 @@
       "slug": "nace-ai",
       "name": "Nace AI",
       "file": "models/nace-ai.json",
-      "count": 1
+      "count": 2
     },
     {
       "slug": "nomic",
@@ -274,13 +298,13 @@
       "slug": "nvidia",
       "name": "NVIDIA",
       "file": "models/nvidia.json",
-      "count": 33
+      "count": 37
     },
     {
       "slug": "openai",
       "name": "OpenAI",
       "file": "models/openai.json",
-      "count": 158
+      "count": 164
     },
     {
       "slug": "openassistant",
@@ -304,19 +328,25 @@
       "slug": "perplexity",
       "name": "Perplexity",
       "file": "models/perplexity.json",
-      "count": 19
+      "count": 20
     },
     {
       "slug": "physical-intelligence",
       "name": "Physical Intelligence",
       "file": "models/physical-intelligence.json",
-      "count": 3
+      "count": 4
     },
     {
       "slug": "pika",
       "name": "Pika",
       "file": "models/pika.json",
       "count": 10
+    },
+    {
+      "slug": "prime-intellect",
+      "name": "Prime Intellect",
+      "file": "models/prime-intellect.json",
+      "count": 1
     },
     {
       "slug": "reka",
@@ -349,22 +379,28 @@
       "count": 8
     },
     {
+      "slug": "sakana-ai",
+      "name": "Sakana AI",
+      "file": "models/sakana-ai.json",
+      "count": 2
+    },
+    {
       "slug": "salesforce",
       "name": "Salesforce",
       "file": "models/salesforce.json",
-      "count": 9
+      "count": 10
     },
     {
       "slug": "sensetime",
       "name": "SenseTime",
       "file": "models/sensetime.json",
-      "count": 8
+      "count": 9
     },
     {
       "slug": "shanghai-ai-lab",
       "name": "Shanghai AI Lab",
       "file": "models/shanghai-ai-lab.json",
-      "count": 14
+      "count": 15
     },
     {
       "slug": "shizuku-ai",
@@ -400,7 +436,13 @@
       "slug": "tencent",
       "name": "Tencent",
       "file": "models/tencent.json",
-      "count": 28
+      "count": 30
+    },
+    {
+      "slug": "thinkingmachines",
+      "name": "Thinking Machines",
+      "file": "models/thinkingmachines.json",
+      "count": 1
     },
     {
       "slug": "tii",
@@ -419,6 +461,12 @@
       "name": "University of Washington",
       "file": "models/uw.json",
       "count": 4
+    },
+    {
+      "slug": "vllm-semantic-router",
+      "name": "vLLM Semantic Router",
+      "file": "models/vllm-semantic-router.json",
+      "count": 1
     },
     {
       "slug": "voyage",
@@ -449,6 +497,12 @@
       "name": "Zhipu AI",
       "file": "models/zhipu.json",
       "count": 39
+    },
+    {
+      "slug": "zyphra",
+      "name": "Zyphra",
+      "file": "models/zyphra.json",
+      "count": 1
     }
   ]
 }

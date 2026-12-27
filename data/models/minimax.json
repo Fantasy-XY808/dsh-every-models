@@ -841,6 +841,45 @@
         ],
         "defaultEffort": "max"
       }
+    },
+    {
+      "id": "minimax-m4",
+      "displayName": "MiniMax M4",
+      "family": "MiniMax M4",
+      "releaseDate": "2026-12-03",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "2.74T（66B 激活）",
+      "description": "MiniMax M4 开源多模态模型，支持百万级上下文与深度推理。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          },
+          {
+            "id": "max",
+            "name": "Max"
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra"
+          }
+        ],
+        "defaultEffort": "max"
+      }
     }
   ]
 }

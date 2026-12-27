@@ -23,6 +23,7 @@ window.__ModuleLoader__.load({
         'catalog.search': '搜索模型',
         'catalog.empty': '没有匹配的模型。',
         'catalog.loading': '正在载入模型…',
+        'catalog.error': '模型目录加载失败，请稍后重试。',
         'catalog.context': '上下文 {value}',
         'catalog.output': '输出 {value}',
         'catalog.params': '参数 {value}',
@@ -33,6 +34,7 @@ window.__ModuleLoader__.load({
         'handoff.error': '设置保存失败，请稍后重试。',
         'hidden.show': '显示隐藏信息',
         'hidden.hide': '隐藏隐藏信息',
+        'guide.text': '参数指南：在消息里用 &①思考秒,②未缓存,③缓存读,④输出,⑤缓存%,⑥上下文%,⑦费用￥,⑧用时,⑨TTFT,⑩TPS,⑪标题,⑫回复,{⑬思考}& 包裹参数即可，留空自动',
         'library.open': '全部模型',
         'library.close': '收起',
         'library.search': '搜索模型名称、ID 或厂商',
@@ -41,6 +43,9 @@ window.__ModuleLoader__.load({
         'library.more': '加载更多',
         'library.total': '{count} 个模型',
         'library.select': '选择 {name}',
+        'library.loadError': '模型列表加载失败，请稍后重试。',
+        'library.selectError': '切换模型失败，请稍后重试。',
+        'library.noSession': '当前会话还没有准备好。',
       },
       en: {
         'catalog.title': 'All models',
@@ -49,6 +54,7 @@ window.__ModuleLoader__.load({
         'catalog.search': 'Search models',
         'catalog.empty': 'No matching models.',
         'catalog.loading': 'Loading models…',
+        'catalog.error': 'Could not load the catalog. Try again later.',
         'catalog.context': 'Context {value}',
         'catalog.output': 'Output {value}',
         'catalog.params': 'Parameters {value}',
@@ -59,6 +65,7 @@ window.__ModuleLoader__.load({
         'handoff.error': 'Could not save the setting. Try again later.',
         'hidden.show': 'Show hidden text',
         'hidden.hide': 'Hide hidden text',
+        'guide.text': 'Param guide: wrap &①thinking,②uncached,③cache read,④output,⑤cache%,⑥context%,⑦cost￥,⑧duration,⑨TTFT,⑩TPS,⑪title,⑫reply,{⑬thinking}& in a message — comma-separated, blank = auto',
         'library.open': 'All models',
         'library.close': 'Collapse',
         'library.search': 'Search model name, ID, or vendor',
@@ -67,6 +74,9 @@ window.__ModuleLoader__.load({
         'library.more': 'Load more',
         'library.total': '{count} models',
         'library.select': 'Select {name}',
+        'library.loadError': 'Could not load models. Try again later.',
+        'library.selectError': 'Could not switch models. Try again later.',
+        'library.noSession': 'This session is not ready yet.',
       },
     }
 
@@ -129,9 +139,15 @@ window.__ModuleLoader__.load({
 .dsh-every-models-switch input:focus-visible+.dsh-every-models-switch-track{outline:2px solid var(--dsw-alias-border-l1);outline-offset:2px}
 .dsh-every-models-switch input:disabled+.dsh-every-models-switch-track{opacity:.55;cursor:default}
 .dsh-every-models-hidden-node{display:none}
-[data-dsh-hidden-open] .dsh-every-models-hidden-node{display:inline}
+.dsh-every-models-hidden-node[data-dsh-hidden-open]{display:inline}
 .dsh-every-models-hidden-action{padding:5px 10px;border:0;border-radius:999px;background:var(--dsw-alias-button-floating-fill);box-shadow:var(--dsw-elevation-panel);color:var(--dsw-alias-label-primary);font:var(--dsw-font-xs-13);cursor:pointer}
 .dsh-every-models-hidden-action:hover{background:var(--dsw-alias-button-floating-hover)}
+.dsh-every-models-placeholder{display:block;white-space:normal}
+.dsh-every-models-placeholder-primary{display:block}
+.dsh-every-models-placeholder-guide{display:block;color:var(--dsw-alias-label-caption);overflow-wrap:anywhere}
+[data-input-scroll]>:has(.dsh-every-models-placeholder[data-guide]){display:grid}
+[data-input-scroll]>:has(.dsh-every-models-placeholder[data-guide])>[data-phase]{grid-area:1/1}
+[data-input-scroll]>:has(.dsh-every-models-placeholder[data-guide])>[data-composer-placeholder]{position:static;grid-area:1/1;box-sizing:border-box;display:block;padding:4px 8px 0 14px;white-space:normal;overflow:visible;text-overflow:clip;-webkit-line-clamp:unset;line-clamp:none}
 `
 
     /** The message bubble that owns the hidden text currently offered in the menu. */
@@ -139,18 +155,39 @@ window.__ModuleLoader__.load({
     /** Right-click target recorded before the Chat text-interaction dispatcher runs. */
     let contextTarget = null
 
+    function hiddenEscaped(text, index) {
+      let slashes = 0
+      for (let cursor = index - 1; cursor >= 0 && text[cursor] === '\\'; cursor--) slashes++
+      return slashes % 2 === 1
+    }
+
     function nextHidden(text, from) {
       let cursor = from
       while (cursor < text.length) {
         const start = text.indexOf('&', cursor)
         if (start < 0) return undefined
-        const end = text.indexOf('&', start + 1)
+        if (hiddenEscaped(text, start)) {
+          cursor = start + 1
+          continue
+        }
+        let search = start + 1
+        let end = -1
+        while (search < text.length) {
+          end = text.indexOf('&', search)
+          if (end < 0) break
+          if (!hiddenEscaped(text, end)) break
+          search = end + 1
+        }
         if (end < 0) return undefined
         const value = text.slice(start + 1, end)
         if (value.trim().length > 0) return { start, end: end + 1, value }
         cursor = end + 1
       }
       return undefined
+    }
+
+    function unescapeHidden(text) {
+      return text.replace(/\\([\\&,{}])/gu, '$1')
     }
 
     /** Hides `&...&` in sent user text; the composer keeps the literal spelling. */
@@ -169,24 +206,37 @@ window.__ModuleLoader__.load({
       },
     }
 
+    function hiddenNodesIn(source) {
+      return source instanceof Element
+        ? [...source.querySelectorAll('[data-dsh-hidden-node]')]
+        : []
+    }
+
     function HiddenText({ node, raw, interactive }) {
       if (!interactive) return h('span', null, raw)
+      // Key by the hidden payload so a revealed old message cannot carry its
+      // open state into a later message that reuses the same slot.
       return h('span', {
+        key: node.data.text,
         className: 'dsh-every-models-hidden-node',
         'data-dsh-hidden-node': '',
-      }, node.data.text)
+      }, unescapeHidden(node.data.text))
     }
 
     function HiddenTextAction({ trigger, dismiss, t }) {
       if (trigger !== 'contextmenu' || hiddenSource === null) return null
-      const open = hiddenSource.hasAttribute('data-dsh-hidden-open')
+      const nodes = hiddenNodesIn(hiddenSource)
+      if (nodes.length === 0) return null
+      const open = nodes.every(node => node.hasAttribute('data-dsh-hidden-open'))
       return h('button', {
         type: 'button',
         className: 'dsh-every-models-hidden-action',
         onPointerDown: event => event.preventDefault(),
         onClick: () => {
-          if (open) hiddenSource.removeAttribute('data-dsh-hidden-open')
-          else hiddenSource.setAttribute('data-dsh-hidden-open', '')
+          for (const node of nodes) {
+            if (open) node.removeAttribute('data-dsh-hidden-open')
+            else node.setAttribute('data-dsh-hidden-open', '')
+          }
           dismiss()
         },
       }, open ? t('hidden.hide') : t('hidden.show'))
@@ -245,7 +295,7 @@ window.__ModuleLoader__.load({
           h('div', { className: 'dsh-every-models-setting-title' }, t('handoff.title')),
           h('p', { className: 'dsh-every-models-setting-desc' }, t('handoff.desc')),
           settings.status === 'error'
-            ? h('p', { className: 'dsh-every-models-setting-error' }, settings.error ?? t('handoff.error'))
+            ? h('p', { className: 'dsh-every-models-setting-error', role: 'status', title: settings.error ?? undefined }, t('handoff.error'))
             : null,
         ),
         h('label', { className: 'dsh-every-models-switch' },
@@ -413,7 +463,7 @@ window.__ModuleLoader__.load({
         catalog.status === 'loading'
           ? h('p', { className: 'dsh-every-models-empty' }, t('catalog.loading'))
           : catalog.status === 'error'
-            ? h('p', { className: 'dsh-every-models-empty' }, catalog.error)
+            ? h('p', { className: 'dsh-every-models-empty', role: 'status', title: catalog.error }, t('catalog.error'))
             : groups.length === 0
               ? h('p', { className: 'dsh-every-models-empty' }, t('catalog.empty'))
               : h('div', { className: 'dsh-every-models-groups' }, groups.map((provider, index) =>
@@ -428,11 +478,46 @@ window.__ModuleLoader__.load({
       )
     }
 
+    /** Translate a built-in conversation key, keeping a readable fallback if the host renamed it. */
+    function translateOr(t, key, fallback) {
+      const text = typeof t === 'function' ? t(key) : key
+      return typeof text === 'string' && text.length > 0 && text !== key ? text : fallback
+    }
+
+    function InputPlaceholderGuide({
+      sessionId, useSession, useConversation, useSessions, useProjection, t, tConversation,
+    }) {
+      const session = useSession(snapshot => snapshot)
+      const conversation = useConversation(snapshot => snapshot)
+      const summaryBlank = useSessions(snapshot => snapshot?.byId?.[sessionId]?.blank === true)
+      const planActive = useProjection('plan', plan => plan !== undefined && (plan.pending ? !plan.active : plan.active))
+      let shellPhase = 'blank'
+      if (session !== undefined && conversation !== undefined) {
+        // Mirrors the stock conversation phase: anything already happening, or
+        // a started session, is past the blank hero.
+        const active = (conversation.activeTargets?.size ?? 0) > 0
+          || (!session.blank && !session.awaitingFirstTurn)
+          || session.running
+        shellPhase = active ? 'active' : session.promptAttempted ? 'engaging' : 'blank'
+      }
+      const hero = shellPhase === 'blank' && (session?.openState === 'open' || summaryBlank)
+      if (!hero) {
+        return planActive
+          ? translateOr(tConversation, 'placeholder.plan', '描述你的任务以生成计划')
+          : translateOr(tConversation, 'placeholder.default', '发消息或创建任务, / 调用指令, @ 文件或对话')
+      }
+      return h('span', { className: 'dsh-every-models-placeholder', 'data-guide': '' },
+        h('span', { className: 'dsh-every-models-placeholder-primary' },
+          translateOr(tConversation, 'placeholder.hero', '描述你想要构建的内容, / 调用指令, @ 文件或对话')),
+        h('span', { className: 'dsh-every-models-placeholder-guide' }, t('guide.text')),
+      )
+    }
+
     function ModelLibrary({ sessionId, locked, dismiss, reportFailure, t }) {
       const [open, setOpen] = React.useState(false)
       const [query, setQuery] = React.useState('')
       const [state, setState] = React.useState({
-        status: 'idle', items: [], total: 0, nextOffset: null, error: null,
+        status: 'idle', items: [], total: 0, nextOffset: null, error: null, errorSource: null,
       })
       const [selecting, setSelecting] = React.useState(null)
       const generation = React.useRef(0)
@@ -443,11 +528,12 @@ window.__ModuleLoader__.load({
           ...previous,
           status: append ? 'more' : 'loading',
           error: null,
+          errorSource: null,
           ...append ? {} : { items: [] },
         }))
         try {
           const params = new URLSearchParams({ flat: '1', limit: '60', offset: String(offset) })
-          if (search.trim().length > 0) params.set('q', search.trim())
+          if (search.trim().length > 0) params.set('q', search.trim().slice(0, 120))
           const response = await fetch(`/api/dsh-every-models/catalog?${params.toString()}`, {
             headers: { accept: 'application/json' },
           })
@@ -460,6 +546,7 @@ window.__ModuleLoader__.load({
             total: payload.total,
             nextOffset: payload.nextOffset,
             error: null,
+            errorSource: null,
           }))
         } catch (error) {
           if (current !== generation.current) return
@@ -467,6 +554,7 @@ window.__ModuleLoader__.load({
             ...previous,
             status: 'error',
             error: error instanceof Error ? error.message : String(error),
+            errorSource: 'load',
           }))
         }
       }, [])
@@ -480,7 +568,7 @@ window.__ModuleLoader__.load({
       const select = async (item) => {
         if (locked || selecting !== null) return
         if (sessionId === undefined) {
-          reportFailure?.('当前会话还没有准备好。')
+          reportFailure?.(t('library.noSession'))
           return
         }
         const key = `${item.vendor}/${item.id}`
@@ -498,7 +586,7 @@ window.__ModuleLoader__.load({
         } catch (error) {
           const message = error instanceof Error ? error.message : String(error)
           if (reportFailure) reportFailure(message)
-          else setState(previous => ({ ...previous, error: message }))
+          else setState(previous => ({ ...previous, error: message, errorSource: 'select' }))
         } finally {
           setSelecting(null)
         }
@@ -561,7 +649,11 @@ window.__ModuleLoader__.load({
               : null,
             state.error === null
               ? null
-              : h('p', { className: 'dsh-every-models-library-error', role: 'status' }, state.error),
+              : h('p', {
+                className: 'dsh-every-models-library-error',
+                role: 'status',
+                title: state.error,
+              }, t(state.errorSource === 'select' ? 'library.selectError' : 'library.loadError')),
           )
           : null,
       )
@@ -612,6 +704,13 @@ window.__ModuleLoader__.load({
           priority: 100,
         }, HiddenText))
         const t = ctx.locale.bind(NS)
+        const tConversation = ctx.locale.bind('conversation')
+        ctx.slots.inject('conversation.input.placeholder', () => ctx.slots.register({
+          name: 'conversation.input.placeholder',
+          priority: 0,
+          locale: NS,
+          select: owner => ({ sessionId: owner.sessionId }),
+        }, props => h(InputPlaceholderGuide, { ...props, t, tConversation })))
         ctx.slots.inject('settings.models.footer', () => ctx.slots.register({
           name: 'settings.models.footer',
           id: 'dsh-every-models-catalog',

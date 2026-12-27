@@ -1,0 +1,36 @@
+{
+  "name": "Thinking Machines",
+  "models": [
+    {
+      "id": "inkling-2-mini",
+      "displayName": "Inkling 2 Mini",
+      "family": "Inkling 2",
+      "releaseDate": "2026-11-20",
+      "contextWindow": 1000000,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "parameters": "26.4B（5.4B 激活）",
+      "description": "开放权重多模态模型，采用循环深度 MoE 架构。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
+    }
+  ]
+}

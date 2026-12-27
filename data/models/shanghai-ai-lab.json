@@ -389,6 +389,36 @@
         ],
         "defaultEffort": "medium"
       }
+    },
+    {
+      "id": "sage-ncp-preview-9b",
+      "displayName": "Sage-NCP-Preview-9B",
+      "family": "Sage-NCP",
+      "releaseDate": "2026-12-23",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "modalities": [
+        "text"
+      ],
+      "parameters": "8.9B",
+      "description": "8.9B 概念预测（NCP）模型预览版，同时预测下一个词元与四词元概念表示。",
+      "reasoning": {
+        "efforts": [
+          {
+            "id": "low",
+            "name": "Low"
+          },
+          {
+            "id": "medium",
+            "name": "Medium"
+          },
+          {
+            "id": "high",
+            "name": "High"
+          }
+        ],
+        "defaultEffort": "medium"
+      }
     }
   ]
 }
