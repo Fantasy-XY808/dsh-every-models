@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
   <title id="title">dsh-every-models architecture</title>
-  <desc id="desc">Static catalog data flows into the DSH LLM directory, vendor groups and a settings catalog card; catalog selections use a local reply stream.</desc>
+  <desc id="desc">Static catalog data flows into the DSH LLM directory, vendor groups, a dedicated settings page, and a native parameter-flow panel; catalog selections use a local reply stream with local APIs.</desc>
   <rect width="1200" height="560" fill="#0b1220"/>
   <rect x="24" y="24" width="1152" height="512" rx="24" fill="#101a2e" stroke="#22304a"/>
   <text x="64" y="82" fill="#e8f1ff" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">dsh-every-models</text>
@@ -30,15 +30,15 @@
 
     <rect x="704" y="328" width="280" height="128" rx="16" fill="#15213a" stroke="#2c405f"/>
     <text x="728" y="368" fill="#9fb4d6" font-size="14">SETTINGS</text>
-    <text x="728" y="398" fill="#e8f1ff" font-size="21" font-weight="600">Models card</text>
-    <text x="728" y="424" fill="#8fa3c4" font-size="13">vendor groups · metadata</text>
+    <text x="728" y="398" fill="#e8f1ff" font-size="21" font-weight="600">Every Models page</text>
+    <text x="728" y="424" fill="#8fa3c4" font-size="13">plugin settings · catalog</text>
     <text x="728" y="444" fill="#8fa3c4" font-size="13">server-side search</text>
 
     <rect x="64" y="328" width="240" height="128" rx="16" fill="#15213a" stroke="#2c405f"/>
     <text x="88" y="368" fill="#9fb4d6" font-size="14">HOST API</text>
-    <text x="88" y="398" fill="#e8f1ff" font-size="17" font-weight="600">catalog / select</text>
-    <text x="88" y="424" fill="#8fa3c4" font-size="13">local routes</text>
-    <text x="88" y="444" fill="#8fa3c4" font-size="13">DSH Web auth</text>
+    <text x="88" y="398" fill="#e8f1ff" font-size="17" font-weight="600">panel &amp; cost APIs</text>
+    <text x="88" y="424" fill="#8fa3c4" font-size="13">panel-info / panel-state</text>
+    <text x="88" y="444" fill="#8fa3c4" font-size="13">message-params / last-params</text>
   </g>
 
   <g stroke="#3b5478" stroke-width="2" fill="none" marker-end="url(#arrow)">

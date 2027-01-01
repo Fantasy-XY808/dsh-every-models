@@ -22,15 +22,13 @@
 
 ## 效果截图
 
-问新旗舰「你是什么模型」，每一家都会一本正经地自报家门——回复全部由插件本地合成：
+三张截图展示实际使用流程——发送后的用户参数条与右键菜单、由 DSH 原生 UI 渲染的过程步骤与模型选择，以及输入区的参数流程面板。所有回复、步骤、统计与费用均由本地脚本合成：
 
-| GPT-6 Astra Pro | Claude Fable 5.2 |
+| 已发送消息的参数条与右键菜单 | 原生过程步骤与模型选择 |
 | --- | --- |
-| ![GPT-6 Astra Pro 自报家门](screenshots/gpt-6-astra-pro.png) | ![Claude Fable 5.2 自报家门](screenshots/claude-fable-5.2.png) |
-| Gemini 4 Carbon | Kimi K3.1 Pro Highspeed |
-| ![Gemini 4 Carbon 自报家门](screenshots/gemini-4-carbon.png) | ![Kimi K3.1 Pro Highspeed 自报家门](screenshots/kimi-k3.1-pro.png) |
-| GLM-5.3 | |
-| ![GLM-5.3 自报家门](screenshots/glm-5.3.png) | |
+| ![已发送消息上方的 14 项参数条，右键菜单可选择显示参数或隐藏参数](screenshots/1.png) | ![DSH 原生渲染的过程步骤与模型选择菜单](screenshots/2.png) |
+| 参数流程面板 | |
+| ![参数流程面板：紧凑参数条、总思考步骤、正式输出与用户消息](screenshots/3.png) | |
 
 ## 安装
 
@@ -55,7 +53,7 @@
 - 步骤中的写入/读取文件、搜索网站、浏览网页只生成本地原生工具事件与展示元数据，不会真的读写磁盘文件、调用真实工具或访问网络；合成工具执行由 `tools.execute` 拦截器在本地返回。
 - 插件会生成一份本地 token 用量与估算费用，余额/用量插件可能显示估算消费；真实 provider 账号不扣费。
 - 不改写真实消息 `source.provider` / `source.model`，不改写真实模型路由与凭据。
-- 本地持久化：`~/.dsh/dsh-every-models.json`（插件设置）、`~/.dsh/dsh-every-models-messages.json`（最近 300 条用户消息的顶部参数快照，权限 `0600`；收到目录模型的用户消息事件时预记录，流启动时按实际推理档位覆盖）、`~/.dsh/dsh-every-models-costs.json`（最近 2000 条生效费用/用量账本，权限 `0600`；通过 `GET /cost-ledger` 供浏览器费用显示桥消费）和浏览器本地存储中的面板参数、正式输出草稿及单条消息参数显示覆盖（`dsh-every-models:sent-params-visibility:v1`）；不另存用户消息正文副本，不新增 Session 事件类型（合成工具步骤复用原生 `tool/call` 与 `tool/result`）。
+- 本地持久化：`~/.dsh/dsh-every-models.json`（插件设置）、`~/.dsh/dsh-every-models-messages.json`（最近 300 条用户消息的顶部参数快照，权限 `0600`；收到目录模型的用户消息事件时预记录，流启动时按实际推理档位覆盖）、`~/.dsh/dsh-every-models-costs.json`（最近 2000 条生效费用/用量账本，权限 `0600`；通过 `GET /cost-ledger` 供浏览器费用显示桥消费）、`~/.dsh/dsh-every-models-last-params.json`（跨工作区的上次参数快照，权限 `0600`）和浏览器本地存储中的面板参数、正式输出草稿及单条消息参数显示覆盖（`dsh-every-models:sent-params-visibility:v1`）；不另存用户消息正文副本，不新增 Session 事件类型（合成工具步骤复用原生 `tool/call` 与 `tool/result`）。
 - 停用插件后，目录分组、搜索入口、参数面板和设置卡片一并消失。
 
 ## 兼容性

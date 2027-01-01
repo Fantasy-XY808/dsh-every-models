@@ -2,7 +2,7 @@
   "name": "dsh-every-models",
   "version": "2.0.13",
   "type": "module",
-  "description": "Every public model ever in one DSH picker: 1,775 entries from 84 vendors, all fake, all local. Pick a model and get a local parameter-flow panel that simulates thinking, tool steps, tokens, cost, pacing, and one formal reply. Zero inference, zero cost.",
+  "description": "Every public model ever in one DSH picker: 1,775 entries from 84 vendors, all fake, all local. Pick a model and get a native parameter-flow panel that simulates thinking, file/tool/search steps, tokens, cost, pacing, and one formal reply — with a show/hide parameter bar on sent messages, native-rendered process steps, and local API-driven stats. Zero inference, zero cost.",
   "license": "MIT",
   "author": {
     "name": "Fantasy-XY808",

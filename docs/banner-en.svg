@@ -17,11 +17,11 @@
   <rect x="180" y="136" width="168" height="42" rx="21" fill="#6ee7b7" fill-opacity="0.12" stroke="#6ee7b7" stroke-opacity="0.9"/>
   <text x="264" y="163" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" fill="#6ee7b7">Fake models</text>
   <rect x="364" y="136" width="168" height="42" rx="21" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.9"/>
-  <text x="448" y="163" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" fill="#38bdf8">Local replies</text>
+  <text x="448" y="163" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" fill="#38bdf8">Param-flow panel</text>
   <rect x="548" y="136" width="168" height="42" rx="21" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.9"/>
-  <text x="632" y="163" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" fill="#a78bfa">Zero inference</text>
+  <text x="632" y="163" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" fill="#a78bfa">Native UI steps</text>
   <rect x="732" y="136" width="168" height="42" rx="21" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.9"/>
-  <text x="816" y="163" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" fill="#f472b6">Pure flex</text>
-  <text x="540" y="214" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" fill="#56688a" letter-spacing="2">dsh-every-models · DeepSeek Harness plugin · v1.9.0</text>
+  <text x="816" y="163" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" fill="#f472b6">Zero inference</text>
+  <text x="540" y="214" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" fill="#56688a" letter-spacing="2">dsh-every-models · DeepSeek Harness plugin · v2.0.13</text>
   <rect x="1022" y="206" width="34" height="6" rx="3" fill="url(#accent)" opacity="0.55"/>
 </svg>

@@ -26,21 +26,19 @@ English · [简体中文](README.md)
 
 > **Plain words: every entry is fake.** Pick GPT-6, Claude Fable, whoever you like; ask anything and it answers with a straight face: "I am GPT-6 Astra, by OpenAI". Fully local, zero cost, pure flex.
 
-A curated public model catalog for **DeepSeek Harness** (DSH), living in the model picker and in <kbd>Settings</kbd> → <kbd>Models</kbd>: vendor groups, reasoning efforts, and a selection flow identical to real models — answered by a local reply stream instead of the historical model. With a plugin model selected, the composer becomes a **parameter-flow panel**: a set of native parameter controls, a thinking/steps flow, a single formal output, and your user message. Local scripts simulate realistic thinking, tool calls, token usage, cost, timing, and streaming.
+A curated public model catalog for **DeepSeek Harness** (DSH), living in the model picker and in a dedicated <kbd>Settings</kbd> → <kbd>Every Models</kbd> page: vendor groups, reasoning efforts, and a selection flow identical to real models — answered by a local reply stream instead of the historical model. With a plugin model selected, the composer becomes a **parameter-flow panel**: a set of native parameter controls, a thinking/steps flow, a single formal output, and your user message. Local scripts simulate realistic thinking, tool calls, token usage, cost, timing, and streaming. After sending, a 14-item native parameter bar appears above the user bubble and can be shown or hidden per message from its right-click menu; process steps, thinking blocks, read/write/tool cards, and footer stats are all rendered by DSH's native UI, with cost and token stats driven by local APIs.
 
 ## ▍Screenshots
 
-Ask any 2026 flagship "which model are you?" and it answers with a straight face — every reply is synthesized locally:
+Three screenshots show the complete flow — the sent-message parameter bar and its right-click menu, the native DSH process steps and model picker, and the parameter-flow composer. Every reply, step, stat, and cost figure is synthesized locally:
 
 <div align="center">
 
-<img src="docs/screenshots/gpt-6-astra-pro.png" alt="GPT-6 Astra Pro self-introduction" width="86%">
+<img src="docs/screenshots/1.png" alt="Sent user message with the 14-item parameter bar and a right-click menu to show or hide parameters" width="100%">
 
-<img src="docs/screenshots/claude-fable-5.2.png" alt="Claude Fable 5.2 self-introduction" width="49%"> <img src="docs/screenshots/gemini-4-carbon.png" alt="Gemini 4 Carbon self-introduction" width="49%">
+<img src="docs/screenshots/2.png" alt="Native DSH process steps and the model picker menu" width="49%"> <img src="docs/screenshots/3.png" alt="Parameter-flow panel with the compact parameter strip, thinking-step chips, formal output, and user message" width="49%">
 
-<img src="docs/screenshots/kimi-k3.1-pro.png" alt="Kimi K3.1 Pro Highspeed self-introduction" width="49%"> <img src="docs/screenshots/glm-5.3.png" alt="GLM-5.3 self-introduction" width="49%">
-
-<sub>Vendor groups appear after the real providers; the model seat shows the reasoning effort (Ultra).</sub>
+<sub>① The 14-item parameter bar above a sent user message with the “Show parameters / Hide parameters” right-click menu; ② native DSH process steps (context injection, thinking, read, write, tool call) and the model picker; ③ the parameter-flow panel for a plugin model, with the compact parameter strip, thinking-step chips, formal output, and user message.</sub>
 
 </div>
 
@@ -172,7 +170,7 @@ The model-library search entry (**All models** at the root of the model menu) an
 - **Structured parameters and effective cost pipeline**: browser and Host exchange parameters through local routes such as `GET /panel-info`, `POST /panel-state`, `GET /message-params`, and `GET /cost-ledger`. The Host keeps the latest 300 user-message top-parameter snapshots in `~/.dsh/dsh-every-models-messages.json` (mode `0600`) for the user param bar and the latest 2,000 effective cost/usage records in `~/.dsh/dsh-every-models-costs.json`. A browser-side cost display bridge reads that ledger from the same-origin `GET /cost-ledger` route and reconciles the local responses of `dsh-profile-stats` (spend card) and `dsh-whale-widget` (per-turn cost, today usage, usage records), so they show the panel cost instead of recalculating from tokens. Per-message show/hide choices live only in browser localStorage under `dsh-every-models:sent-params-visibility:v1`.
 - **Real models untouched**: switching back to a real account/API model restores the stock request path; old `&...&` spellings are not processed anymore. The handoff note is inserted per request only when the toggle is on and the history really contains fictional replies.
 - **DeepSeek balance**: the catalog's DeepSeek group maps to the account source through the optional `dsh-usage-state`; vendors without a configured source show "Not configured".
-- **No traces**: no `source.provider` / `source.model` rewrite and no new Session event types. Local persistence is limited to `~/.dsh/dsh-every-models.json` (settings), `~/.dsh/dsh-every-models-messages.json` (top-parameter snapshots), and `~/.dsh/dsh-every-models-costs.json` (effective cost ledger); panel parameters and the formal-output draft live in browser local storage (per session or global, depending on memory scope), and the plugin keeps no extra copy of user message bodies. Disabling the plugin removes the catalog groups, the **All models** entry, the parameter panel, and the **Every Models** settings entry.
+- **No traces**: no `source.provider` / `source.model` rewrite and no new Session event types. Local persistence is limited to `~/.dsh/dsh-every-models.json` (settings), `~/.dsh/dsh-every-models-messages.json` (top-parameter snapshots), `~/.dsh/dsh-every-models-costs.json` (effective cost ledger), and `~/.dsh/dsh-every-models-last-params.json` (global last-used parameters); panel parameters and the formal-output draft live in browser local storage (per session or global, depending on memory scope), and the plugin keeps no extra copy of user message bodies. Disabling the plugin removes the catalog groups, the **All models** entry, the parameter panel, and the **Every Models** settings entry.
 
 No telemetry and no external requests; the only network interaction is DSH's own model-directory read. Full privacy notes: [docs/PRIVACY.md](docs/PRIVACY.md). Implementation details (lazy loading, 80-row pages, on-demand rendering): [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
@@ -234,7 +232,7 @@ Total think seconds in the panel (the sum of all thinking steps, and the single 
 <details>
 <summary><b>What remains after uninstalling?</b></summary>
 
-The plugin stores no separate copy of chat message bodies. Three local files remain: `~/.dsh/dsh-every-models.json` (plugin settings), `~/.dsh/dsh-every-models-messages.json` (top-parameter snapshots for the last 300 user messages), and `~/.dsh/dsh-every-models-costs.json` (the last 2,000 effective cost/usage records) — delete them for a clean slate. Chat history belongs to DSH itself and is untouched by disabling the plugin. Disabling removes the groups, search entry, parameter panel, and settings card and restores the stock directory.
+The plugin stores no separate copy of chat message bodies. Four local files remain: `~/.dsh/dsh-every-models.json` (plugin settings), `~/.dsh/dsh-every-models-messages.json` (top-parameter snapshots for the last 300 user messages), `~/.dsh/dsh-every-models-costs.json` (the last 2,000 effective cost/usage records), and `~/.dsh/dsh-every-models-last-params.json` (the global last-used parameter snapshot) — delete them for a clean slate. Chat history belongs to DSH itself and is untouched by disabling the plugin. Disabling removes the groups, search entry, parameter panel, and settings card and restores the stock directory.
 
 </details>
 

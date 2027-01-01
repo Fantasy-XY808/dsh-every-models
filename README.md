@@ -26,21 +26,19 @@
 
 > **说人话版：全是假模型。** GPT-6、Claude Fable 想选哪个选哪个；不管问什么，它都会一本正经回复「我是 GPT-6 Astra，由 OpenAI 研发」。不联网、不推理、不扣余额，装逼截图专用。
 
-在 DeepSeek Harness 的模型选择器和 <kbd>设置</kbd> → <kbd>模型</kbd> 页面加入一份公开模型目录：目录模型按厂商分组、带推理档位，与真实模型的选择流程一致；选中后由插件本地回复，不把请求发给目录里的历史模型。选中插件内模型时，输入框会直接变成**参数流程面板**：一组原生参数输入控件 + 总思考步骤流程 + 正式输出 + 用户消息，用本地脚本模拟出真实的思考、工具调用、token 用量、费用、计时与流式输出效果。
+在 DeepSeek Harness 的模型选择器与 <kbd>设置</kbd> → <kbd>模型大全</kbd> 独立设置页加入一份公开模型目录：目录模型按厂商分组、带推理档位，与真实模型的选择流程一致；选中后由插件本地回复，不把请求发给目录里的历史模型。选中插件内模型时，输入框会直接变成**参数流程面板**：一组原生参数输入控件 + 总思考步骤流程 + 正式输出 + 用户消息，用本地脚本模拟出真实的思考、工具调用、token 用量、费用、计时与流式输出效果。发送后，用户气泡上方会显示本次生效的 14 项原生参数条，并可右键单独显示或隐藏；过程步骤、思考块、读写/工具卡片和底部统计全部交给 DSH 原生 UI 渲染，费用与 token 统计通过本地 API 驱动。
 
 ## ▍效果截图
 
-问新旗舰「你是什么模型」，每一家都会一本正经地自报家门——回复全部由插件本地合成：
+三张截图展示完整使用流程——发送后的用户参数条与右键菜单、由 DSH 原生 UI 渲染的过程步骤与模型选择，以及输入区的参数流程面板。所有回复、步骤、统计与费用均由本地脚本合成：
 
 <div align="center">
 
-<img src="docs/screenshots/gpt-6-astra-pro.png" alt="GPT-6 Astra Pro 自报家门" width="86%">
+<img src="docs/screenshots/1.png" alt="已发送消息上方的 14 项参数条，右键菜单可选择显示参数或隐藏参数" width="100%">
 
-<img src="docs/screenshots/claude-fable-5.2.png" alt="Claude Fable 5.2 自报家门" width="49%"> <img src="docs/screenshots/gemini-4-carbon.png" alt="Gemini 4 Carbon 自报家门" width="49%">
+<img src="docs/screenshots/2.png" alt="DSH 原生渲染的过程步骤与模型选择菜单" width="49%"> <img src="docs/screenshots/3.png" alt="参数流程面板：紧凑参数条、总思考步骤、正式输出与用户消息" width="49%">
 
-<img src="docs/screenshots/kimi-k3.1-pro.png" alt="Kimi K3.1 Pro Highspeed 自报家门" width="49%"> <img src="docs/screenshots/glm-5.3.png" alt="GLM-5.3 自报家门" width="49%">
-
-<sub>选择器里是真实 provider 之后的厂商分组；模型座位显示推理档位（Ultra）。</sub>
+<sub>① 已发送消息上方的 14 项参数条与「显示参数 / 隐藏参数」右键菜单；② DSH 原生过程步骤（上下文注入、思考、读取、写入、工具调用）与模型选择；③ 选中插件模型后的「参数流程」面板，含紧凑参数条、思考步骤 chips、正式输出与用户消息。</sub>
 
 </div>
 
@@ -175,7 +173,7 @@ DSH **设置 → 模型大全** 是插件自己的独立设置页面，展示插
 - **结构化参数与费用生效链路**：浏览器与 Host 通过 `GET /panel-info`、`POST /panel-state`、`GET /message-params`、`GET /cost-ledger` 等本机路由交换参数；Host 在 `~/.dsh/dsh-every-models-messages.json`（权限 `0600`）保存最近 300 条用户消息的顶部参数快照，在 `~/.dsh/dsh-every-models-costs.json` 保存最近 2000 条本轮生效费用/用量记录。浏览器端的费用显示桥会通过同源 `GET /cost-ledger` 读取该账本，校正本机 `dsh-profile-stats` 的「花费」与 `dsh-whale-widget` 的每轮消耗/今日已用/用量记录展示，使它们显示面板里的费用参数而不是按 token 重算。每条消息的单独显示/隐藏状态只保存在浏览器本地存储 `dsh-every-models:sent-params-visibility:v1`。
 - **真实模型不受影响**：切回真实账号/API 模型即恢复 DSH 原生请求路径，插件不接管真实路由；普通输入框里原来的 `&...&` 文本不再被处理。接力说明只在开关打开且历史里确有假模型回复时按本次请求插入。
 - **DeepSeek 余额**：目录的 DeepSeek 分组通过可选的 `dsh-usage-state` 映射到账号数据源，余额行照常显示；其他厂商未配置余额源时显示“未配置”属正常。
-- **无痕**：不改写消息 `source.provider` / `source.model`，不写新的 Session 事件类型。本地持久化只有 `~/.dsh/dsh-every-models.json`（设置）、`~/.dsh/dsh-every-models-messages.json`（顶部参数快照）和 `~/.dsh/dsh-every-models-costs.json`（生效费用账本）；面板参数与正式输出草稿保存在浏览器本地存储（按会话或全局，取决于记忆范围设置），插件不另存用户消息正文副本。停用插件后目录分组、**全部模型** 入口、参数面板与 **模型大全** 设置页入口消失。
+- **无痕**：不改写消息 `source.provider` / `source.model`，不写新的 Session 事件类型。本地持久化只有 `~/.dsh/dsh-every-models.json`（设置）、`~/.dsh/dsh-every-models-messages.json`（顶部参数快照）、`~/.dsh/dsh-every-models-costs.json`（生效费用账本）和 `~/.dsh/dsh-every-models-last-params.json`（全局上次参数）；面板参数与正式输出草稿保存在浏览器本地存储（按会话或全局，取决于记忆范围设置），插件不另存用户消息正文副本。停用插件后目录分组、**全部模型** 入口、参数面板与 **模型大全** 设置页入口消失。
 
 无遥测、无统计上报、无外部请求；仅有的网络交互是 DSH 自身的模型目录读取，完整隐私说明见 [docs/PRIVACY.md](docs/PRIVACY.md)，实现细节（懒加载、80 条/页、按需渲染等）见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
@@ -237,7 +235,7 @@ DSH **设置 → 模型大全** 是插件自己的独立设置页面，展示插
 <details>
 <summary><b>卸载后会留下什么？</b></summary>
 
-插件不另存聊天正文；会留下三个本地文件：`~/.dsh/dsh-every-models.json`（插件设置）、`~/.dsh/dsh-every-models-messages.json`（最近 300 条用户消息的顶部参数快照）和 `~/.dsh/dsh-every-models-costs.json`（最近 2000 条生效费用/用量记录），删掉即可。聊天历史属于 DSH 本身，不受插件卸载影响。停用后目录分组、搜索入口、参数面板与设置卡片消失，真实模型恢复原版目录。
+插件不另存聊天正文；会留下四个本地文件：`~/.dsh/dsh-every-models.json`（插件设置）、`~/.dsh/dsh-every-models-messages.json`（最近 300 条用户消息的顶部参数快照）、`~/.dsh/dsh-every-models-costs.json`（最近 2000 条生效费用/用量记录）和 `~/.dsh/dsh-every-models-last-params.json`（跨工作区的上次参数快照），删掉即可。聊天历史属于 DSH 本身，不受插件卸载影响。停用后目录分组、搜索入口、参数面板与设置卡片消失，真实模型恢复原版目录。
 
 </details>
 
