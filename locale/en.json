@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Every Models",
-    "description": "All 1,775 public models from 84 vendors in your DSH picker — fake, but they chat back and own their codenames no matter what you ask. Hidden &instructions&, right-click reveal, a 13-field hidden protocol, and fictional-model handoff included; fully local replies, zero inference cost, pure flex.",
+    "description": "All 1,775 public models from 84 vendors in your DSH picker — fake, but they chat back and own their codenames no matter what you ask. Pick a model and the composer becomes a native DSH-styled parameter-flow panel with 14 parameters, thinking/file/tool/search steps, two timing modes, and over-threshold acceleration; native footer tok/s, cache/context stats, cost display plugins, and global last-used inheritance are driven by the local API and parameters. Right-click to switch to the normal input, with fictional-model handoff included. Fully local, zero inference cost.",
     "detail": "docs/DETAIL.md"
   }
 }

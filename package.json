@@ -1,8 +1,8 @@
 {
   "name": "dsh-every-models",
-  "version": "1.9.0",
+  "version": "2.0.13",
   "type": "module",
-  "description": "Every public model ever in one DSH picker: 1,775 entries from 84 vendors, all fake, all local. Ask GPT-6 anything and it proudly answers \u201cI am GPT-6 Astra, by OpenAI\u201d. Zero inference, zero cost, pure flex.",
+  "description": "Every public model ever in one DSH picker: 1,775 entries from 84 vendors, all fake, all local. Pick a model and get a local parameter-flow panel that simulates thinking, tool steps, tokens, cost, pacing, and one formal reply. Zero inference, zero cost.",
   "license": "MIT",
   "author": {
     "name": "Fantasy-XY808",
@@ -81,8 +81,10 @@
       "immediately": true,
       "inject": [
         "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-chat",
         "@deepseek-ai/dsh-client-ui-conversation",
         "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-client-ui-primitives",
         "@deepseek-ai/dsh-client-ui-settings-models"
       ]
     }

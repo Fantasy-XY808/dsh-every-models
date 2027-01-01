@@ -6,8 +6,11 @@
  * like adapter-advertised models: same provider groups, same ordering rules,
  * same metadata. A selected catalog entry keeps its own request header, while
  * ordinary conversation turns are answered locally and never reach a provider.
- * The approved hidden protocol controls the visible reply, reasoning stream,
- * token usage, timing, cache/context percentages, title, and simulated cost.
+ * The browser parameter-flow panel posts structured parameters to this Host;
+ * the local stream is split into native assistant/tool steps so the stock chat
+ * renderer (reasoning rows, tool cards, process groups, usage pills) draws the
+ * whole turn itself. No request leaves the machine and no AI/provider API is
+ * ever called.
  *
  * The real message `source.provider` / `source.model` values are never
  * rewritten: only catalog entries are dispatched to the local synthetic stream.
@@ -15,6 +18,7 @@
  * @module dsh-every-models
  */
 
+import { randomUUID } from 'node:crypto'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -32,34 +36,115 @@ const EVERY_GROUP_PREFIX = 'dsh-every-models-'
 const MAX_GROUP_ROWS = 80
 const DISTILL_GROUP_NAME = '蒸馏模型'
 const HANDOFF_MESSAGE_ID = 'dsh-every-models-handoff'
-const PROTOCOL_FIELD_COUNT = 10
+const DEFAULT_TITLE = '请自行修改'
 const PROTOCOL_TITLE_WIDTH = 24
 const DEFAULT_CONTEXT_WINDOW = 32_768
-/** Upper bound for the simulated clock (⑧/⑨/①) so a malformed explicit value cannot stall a turn for days. */
-const MAX_TIMING_SECONDS = 3600
-const SETTINGS_PATH = path.join(
-  nonEmptyString(process.env.DSH_HOME) ? process.env.DSH_HOME : path.join(os.homedir(), '.dsh'),
-  'dsh-every-models.json',
-)
+/** Upper bound for the simulated clock (⑧/⑨/①/单条思考) so a malformed value cannot stall a turn for days. */
+const MAX_TIMING_SECONDS = 14_400
+const MAX_PANEL_STEPS = 64
+const MAX_FORMAL_OUTPUT = 60_000
+const MAX_THINK_TEXT = 20_000
+const MAX_SAVED_MESSAGES = 300
+/** Native write/edit diff rows are synthesized as real lines; keep memory bounded. */
+const MAX_SYNTHETIC_DIFF_LINES = 20_000
+const DSH_HOME = nonEmptyString(process.env.DSH_HOME) ? process.env.DSH_HOME : path.join(os.homedir(), '.dsh')
+const SETTINGS_PATH = path.join(DSH_HOME, 'dsh-every-models.json')
+const MESSAGES_PATH = path.join(DSH_HOME, 'dsh-every-models-messages.json')
+const COST_LEDGER_PATH = path.join(DSH_HOME, 'dsh-every-models-costs.json')
+const LAST_PARAMS_PATH = path.join(DSH_HOME, 'dsh-every-models-last-params.json')
+const MAX_COST_RECORDS = 2000
 
-/** Plugin settings are intentionally local to this user; the catalog itself stays read-only. */
-function loadSettings() {
-  try {
-    const parsed = JSON.parse(fs.readFileSync(SETTINGS_PATH, 'utf8'))
-    return { handoff: isRecord(parsed) ? parsed.handoff !== false : true }
-  } catch {
-    return { handoff: true }
+const SETTINGS_DEFAULTS = Object.freeze({
+  handoff: true,
+  showSentParams: true,
+  defaultDisplayMode: 'panel',
+  memoryScope: 'session',
+  timeMode: 'A',
+  accelerateEnabled: true,
+  accelerateThreshold: 10,
+  accelerateTps: 1000,
+  newConversationParams: 'default',
+})
+
+function defaultSettings() {
+  return { ...SETTINGS_DEFAULTS }
+}
+
+function normalizeSettings(raw) {
+  const input = isRecord(raw) ? raw : {}
+  const threshold = Number(input.accelerateThreshold)
+  const tps = Number(input.accelerateTps)
+  return {
+    handoff: input.handoff !== false,
+    showSentParams: input.showSentParams !== false,
+    defaultDisplayMode: input.defaultDisplayMode === 'normal' ? 'normal' : 'panel',
+    memoryScope: input.memoryScope === 'global' ? 'global' : 'session',
+    timeMode: input.timeMode === 'B' ? 'B' : 'A',
+    accelerateEnabled: input.accelerateEnabled !== false,
+    accelerateThreshold: Number.isFinite(threshold) && threshold > 0
+      ? Math.min(MAX_TIMING_SECONDS, threshold)
+      : SETTINGS_DEFAULTS.accelerateThreshold,
+    accelerateTps: Number.isFinite(tps) && tps > 0
+      ? Math.min(1_000_000, Math.max(1, tps))
+      : SETTINGS_DEFAULTS.accelerateTps,
+    newConversationParams: input.newConversationParams === 'last' ? 'last' : 'default',
   }
 }
 
-function saveSettings(settings) {
+function patchSettings(current, body) {
+  if (!isRecord(body)) return null
+  const has = key => Object.prototype.hasOwnProperty.call(body, key)
+  const patch = {}
+  if (has('handoff')) {
+    if (typeof body.handoff !== 'boolean') return null
+    patch.handoff = body.handoff
+  }
+  if (has('showSentParams')) {
+    if (typeof body.showSentParams !== 'boolean') return null
+    patch.showSentParams = body.showSentParams
+  }
+  if (has('defaultDisplayMode')) {
+    if (body.defaultDisplayMode !== 'panel' && body.defaultDisplayMode !== 'normal') return null
+    patch.defaultDisplayMode = body.defaultDisplayMode
+  }
+  if (has('memoryScope')) {
+    if (body.memoryScope !== 'session' && body.memoryScope !== 'global') return null
+    patch.memoryScope = body.memoryScope
+  }
+  if (has('timeMode')) {
+    if (body.timeMode !== 'A' && body.timeMode !== 'B') return null
+    patch.timeMode = body.timeMode
+  }
+  if (has('accelerateEnabled')) {
+    if (typeof body.accelerateEnabled !== 'boolean') return null
+    patch.accelerateEnabled = body.accelerateEnabled
+  }
+  if (has('newConversationParams')) {
+    if (body.newConversationParams !== 'default' && body.newConversationParams !== 'last') return null
+    patch.newConversationParams = body.newConversationParams
+  }
+  if (has('accelerateThreshold')) {
+    const value = Number(body.accelerateThreshold)
+    if (!Number.isFinite(value) || value <= 0 || value > MAX_TIMING_SECONDS) return null
+    patch.accelerateThreshold = value
+  }
+  if (has('accelerateTps')) {
+    const value = Number(body.accelerateTps)
+    if (!Number.isFinite(value) || value <= 0 || value > 1_000_000) return null
+    patch.accelerateTps = value
+  }
+  if (Object.keys(patch).length === 0) return null
+  return normalizeSettings({ ...current, ...patch })
+}
+
+function writeJsonAtomic(filePath, value) {
   // Write through a sibling temp file and rename so a crash or full disk never
-  // leaves a half-written settings file behind.
-  const temp = `${SETTINGS_PATH}.${String(process.pid)}.tmp`
+  // leaves a half-written JSON file behind.
+  const temp = `${filePath}.${String(process.pid)}.tmp`
   try {
-    fs.mkdirSync(path.dirname(SETTINGS_PATH), { recursive: true })
-    fs.writeFileSync(temp, `${JSON.stringify(settings, null, 2)}\n`, { encoding: 'utf8', mode: 0o600 })
-    fs.renameSync(temp, SETTINGS_PATH)
+    fs.mkdirSync(path.dirname(filePath), { recursive: true })
+    fs.writeFileSync(temp, `${JSON.stringify(value, null, 2)}\n`, { encoding: 'utf8', mode: 0o600 })
+    fs.renameSync(temp, filePath)
     return true
   } catch {
     try { fs.rmSync(temp, { force: true }) } catch { /* best-effort cleanup */ }
@@ -67,208 +152,285 @@ function saveSettings(settings) {
   }
 }
 
-function isEscaped(text, index) {
-  let slashes = 0
-  for (let cursor = index - 1; cursor >= 0 && text[cursor] === '\\'; cursor--) slashes++
-  return slashes % 2 === 1
-}
-
-/**
- * Locate `&...&` spans. A `\&` inside a payload never closes the pair, so a
- * protocol reply may contain an ampersand without truncating the segment.
- */
-function hiddenSpans(text) {
-  const spans = []
-  if (typeof text !== 'string' || text.length === 0) return spans
-  let cursor = 0
-  while (cursor < text.length) {
-    const start = text.indexOf('&', cursor)
-    if (start < 0) break
-    if (isEscaped(text, start)) {
-      cursor = start + 1
-      continue
-    }
-    let search = start + 1
-    let end = -1
-    while (search < text.length) {
-      end = text.indexOf('&', search)
-      if (end < 0) break
-      if (!isEscaped(text, end)) break
-      search = end + 1
-    }
-    if (end < 0) break
-    const value = text.slice(start + 1, end)
-    if (value.trim().length > 0) spans.push({ start, end: end + 1, value })
-    cursor = end + 1
-  }
-  return spans
-}
-
-/** Remove every wrapped segment, including its delimiters, from model-facing text. */
-function stripHidden(text) {
-  if (typeof text !== 'string') return text
-  const spans = hiddenSpans(text)
-  if (spans.length === 0) return text
-  let cursor = 0
-  let result = ''
-  for (const span of spans) {
-    result += text.slice(cursor, span.start)
-    cursor = span.end
-  }
-  return result + text.slice(cursor)
-}
-
-/** Only `\&`, `\,`, braces, and backslashes are escapes inside protocol text. */
-function unescapePayload(text) {
-  return typeof text === 'string' ? text.replace(/\\([\\&,{}])/gu, '$1') : text
-}
-
-/** Split on the first `count` unescaped commas, leaving the tail intact. */
-function splitProtocolFields(value) {
-  const parts = []
-  let start = 0
-  for (let index = 0; index < value.length; index++) {
-    if (value[index] === '\\') {
-      index += 1
-      continue
-    }
-    if (value[index] !== ',') continue
-    parts.push(value.slice(start, index))
-    start = index + 1
-    if (parts.length === PROTOCOL_FIELD_COUNT + 1) {
-      return { parts, rest: value.slice(start) }
-    }
-  }
-  return undefined
-}
-
-/** Accept `12`, `1.2k`, `35%`, `2.5s`, `￥0.01`, or `3万`. */
-function parseProtocolNumber(raw) {
-  const text = String(raw ?? '').trim()
-  if (text.length === 0 || text === '-' || /^auto$/iu.test(text)) return undefined
-  let valueText = text.replace(/^[￥¥$]\s*/u, '')
-  let multiplier = 1
-  const unit = /([kKmM万])\s*$/u.exec(valueText)
-  if (unit !== null) {
-    multiplier = unit[1].toLowerCase() === 'k'
-      ? 1_000
-      : unit[1] === '万' ? 10_000 : 1_000_000
-    valueText = valueText.slice(0, unit.index)
-  }
-  valueText = valueText.replace(/\s*(?:%|％|ms|秒|s|tokens?|tok|token|元|￥|¥|\$)\s*$/iu, '').trim()
-  if (valueText.length === 0) return undefined
-  const value = Number(valueText)
-  return Number.isFinite(value) ? value * multiplier : undefined
-}
-
-function isProtocolHeadValue(raw) {
-  const text = String(raw ?? '').trim()
-  return text.length === 0
-    || text === '-'
-    || /^auto$/iu.test(text)
-    || parseProtocolNumber(text) !== undefined
-}
-
-function protocolField(raw) {
-  const text = String(raw ?? '').trim()
-  const explicit = text.length > 0 && text !== '-' && !/^auto$/iu.test(text)
-  return {
-    text,
-    explicit,
-    value: explicit ? parseProtocolNumber(text) : undefined,
+/** Bounded JSON reader for user-state files: reject oversized/non-regular files instead of loading them. */
+function readJsonFileLimited(filePath, maxBytes = 4_000_000) {
+  try {
+    const stat = fs.statSync(filePath)
+    if (!stat.isFile() || stat.size > maxBytes) return undefined
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'))
+  } catch {
+    return undefined
   }
 }
 
-/** The trailing balanced `{...}` block is the hidden thinking text. */
-function splitTrailingThinking(text) {
-  const raw = String(text ?? '')
-  let end = raw.length
-  while (end > 0 && /\s/u.test(raw[end - 1])) end--
-  if (end === 0 || raw[end - 1] !== '}') return { reply: raw.trim(), thinking: '' }
-  let depth = 0
-  for (let index = end - 1; index >= 0; index--) {
-    if (isEscaped(raw, index)) continue
-    const character = raw[index]
-    if (character === '}') {
-      depth += 1
-    } else if (character === '{') {
-      depth -= 1
-      if (depth === 0) {
-        let reply = raw.slice(0, index)
-        let replyEnd = reply.length
-        while (replyEnd > 0 && /\s/u.test(reply[replyEnd - 1])) replyEnd--
-        // The comma before the thinking block is structural, not reply text.
-        if (replyEnd > 0 && reply[replyEnd - 1] === ',' && !isEscaped(reply, replyEnd - 1)) {
-          reply = reply.slice(0, replyEnd - 1)
-        }
-        return {
-          reply: reply.trim(),
-          thinking: raw.slice(index + 1, end - 1).trim(),
-        }
+/** Plugin settings are intentionally local to this user; the catalog itself stays read-only. */
+function loadSettings() {
+  const parsed = readJsonFileLimited(SETTINGS_PATH, 64_000)
+  if (parsed === undefined) return defaultSettings()
+  return normalizeSettings(parsed)
+}
+
+function saveSettings(settings) {
+  return writeJsonAtomic(SETTINGS_PATH, settings)
+}
+
+/** Per-vendor single-thinking-step ceilings (seconds), following each vendor's published reasoning budget/request limits. */
+const DEFAULT_THINKING_LIMITS = Object.freeze({
+  none: 0,
+  minimal: 600,
+  low: 1_200,
+  medium: 2_400,
+  high: 4_800,
+  xhigh: 7_200,
+  max: 10_800,
+  ultra: 14_400,
+})
+
+const VENDOR_THINKING_LIMITS = Object.freeze({
+  openai: { minimal: 600, low: 900, medium: 1_800, high: 3_600, xhigh: 5_400, max: 7_200, ultra: 7_200 },
+  anthropic: { minimal: 900, low: 1_800, medium: 3_600, high: 7_200, xhigh: 10_800, max: 14_400, ultra: 14_400 },
+  google: { minimal: 600, low: 1_200, medium: 2_400, high: 4_800, xhigh: 7_200, max: 9_600, ultra: 14_400 },
+  deepseek: { minimal: 600, low: 1_200, medium: 2_400, high: 4_800, xhigh: 7_200, max: 9_600, ultra: 14_400 },
+  alibaba: { minimal: 300, low: 600, medium: 1_800, high: 3_600, xhigh: 5_400, max: 7_200, ultra: 10_800 },
+  moonshot: { minimal: 600, low: 1_200, medium: 3_600, high: 7_200, xhigh: 10_800, max: 14_400, ultra: 14_400 },
+  xai: { minimal: 300, low: 600, medium: 1_800, high: 3_600, xhigh: 5_400, max: 7_200, ultra: 7_200 },
+  zhipu: { minimal: 300, low: 600, medium: 1_200, high: 2_400, xhigh: 3_600, max: 5_400, ultra: 7_200 },
+  bytedance: { minimal: 300, low: 600, medium: 1_800, high: 3_600, xhigh: 5_400, max: 7_200, ultra: 7_200 },
+  minimax: { minimal: 300, low: 600, medium: 1_200, high: 2_400, xhigh: 3_600, max: 5_400, ultra: 7_200 },
+  tencent: { minimal: 300, low: 600, medium: 1_200, high: 2_400, xhigh: 3_600, max: 5_400, ultra: 7_200 },
+  baidu: { minimal: 300, low: 600, medium: 1_200, high: 2_400, xhigh: 3_600, max: 5_400, ultra: 7_200 },
+})
+
+function thinkingLimitsFor(vendorSlug) {
+  const overrides = VENDOR_THINKING_LIMITS[String(vendorSlug ?? '').toLowerCase()]
+  return { ...DEFAULT_THINKING_LIMITS, ...(overrides ?? {}) }
+}
+
+/** Per-thought ceiling for one catalog entry at the selected reasoning effort. */
+function maxThinkSecondsForEntry(entry, effort) {
+  if (!isRecord(entry) || entry.reasoning === undefined) return MAX_TIMING_SECONDS
+  const limits = thinkingLimitsFor(entry.provider)
+  const key = typeof effort === 'string' && effort.length > 0
+    ? effort
+    : (typeof entry.reasoning.defaultEffort === 'string' && entry.reasoning.defaultEffort.length > 0
+      ? entry.reasoning.defaultEffort
+      : 'high')
+  const limit = limits[key] ?? limits.high ?? limits.default ?? 4800
+  return Math.round(clampNumber(limit, 1, MAX_TIMING_SECONDS, 4800))
+}
+
+/** Cache-hit share of prompt-side tokens, matching DSH's native footer formula. */
+function panelCachePercent(inputTokens, cacheReadTokens, cacheWriteTokens) {
+  const total = Math.max(0, inputTokens) + Math.max(0, cacheReadTokens) + Math.max(0, cacheWriteTokens)
+  return total > 0 ? roundNumber(clampNumber((Math.max(0, cacheReadTokens) / total) * 100, 0, 100), 1) : 0
+}
+
+/** Prompt-side context usage against the selected model's context window. */
+function panelContextPercent(inputTokens, cacheReadTokens, cacheWriteTokens, contextWindow) {
+  if (!(typeof contextWindow === 'number' && Number.isFinite(contextWindow) && contextWindow > 0)) return undefined
+  const total = Math.max(0, inputTokens) + Math.max(0, cacheReadTokens) + Math.max(0, cacheWriteTokens)
+  return roundNumber(clampNumber((total / contextWindow) * 100, 0, 100), 1)
+}
+
+function panelNumber(value, fallback, min, max) {
+  const number = typeof value === 'number' ? value : Number(value)
+  return Number.isFinite(number) ? clampNumber(number, min, max) : clampNumber(fallback, min, max)
+}
+
+function panelInteger(value, fallback, min, max) {
+  return Math.round(panelNumber(value, fallback, min, max))
+}
+
+function panelText(value, fallback, maxLength) {
+  if (typeof value !== 'string') return fallback
+  const text = value.replace(/\u0000/gu, '').trim()
+  return text.length === 0 ? fallback : text.slice(0, maxLength)
+}
+
+function panelTitle(value, fallback = DEFAULT_TITLE) {
+  return panelText(value, fallback, 80).replace(/\s+/gu, ' ')
+}
+
+function sumThinkSeconds(steps) {
+  let total = 0
+  for (const step of Array.isArray(steps) ? steps : []) {
+    if (step?.type === 'think') total += Number.isFinite(step.seconds) ? step.seconds : 0
+  }
+  return roundNumber(total, 2)
+}
+
+function sanitizePanelStep(raw, index, maxThinkSeconds = MAX_TIMING_SECONDS) {
+  if (!isRecord(raw)) return undefined
+  const fallbackId = `${String(raw.type ?? 'step')}-${String(index + 1)}`
+  const id = panelText(raw.id, fallbackId, 80)
+  switch (raw.type) {
+    case 'think':
+      return {
+        id,
+        type: 'think',
+        seconds: roundNumber(panelNumber(raw.seconds, 10, 0, Math.max(0, maxThinkSeconds)), 2),
+        text: typeof raw.text === 'string' ? raw.text.replace(/\u0000/gu, '').slice(0, MAX_THINK_TEXT) : '',
       }
+    case 'write':
+      return {
+        id,
+        type: 'write',
+        file: panelText(raw.file, 'list.json', 300),
+        added: panelInteger(raw.added, 7, 0, 1_000_000_000),
+        removed: panelInteger(raw.removed, 12, 0, 1_000_000_000),
+      }
+    case 'read':
+      return {
+        id,
+        type: 'read',
+        file: panelText(raw.file, 'README.md', 300),
+        lines: panelInteger(raw.lines, 120, 0, 1_000_000_000),
+      }
+    case 'tool':
+      return {
+        id,
+        type: 'tool',
+        tool: panelText(raw.tool, 'ops_bash', 200),
+        detail: panelText(raw.detail, '执行工具', 2_000),
+      }
+    case 'search': {
+      const parts = Array.isArray(raw.sites)
+        ? raw.sites
+        : String(raw.sites ?? '').split(/[,，、;；\n]+/u)
+      const sites = parts
+        .map(site => panelText(site, '', 200))
+        .filter(site => site.length > 0)
+        .slice(0, 12)
+      return { id, type: 'search', sites: sites.length > 0 ? sites : ['google.com', 'github.com'] }
     }
+    case 'browse':
+      return {
+        id,
+        type: 'browse',
+        url: panelText(raw.url, 'https://example.com', 2_000),
+        title: panelText(raw.title, '查看页面', 300),
+      }
+    case 'custom':
+      return { id, type: 'custom', text: panelText(raw.text, '自定义步骤', 2_000) }
+    default:
+      return undefined
   }
-  return { reply: raw.trim(), thinking: '' }
+}
+
+/** Number of user-visible characters in the formal reply; drives visible text pacing, not token timing. */
+function outputTextLength(text) {
+  return Array.from(typeof text === 'string' ? text : '').length
+}
+
+function defaultPanelParams(model, providerName, formalOutput) {
+  const safeModel = isRecord(model) ? model : { displayName: '模型', id: 'model', provider: 'example' }
+  const provider = providerName ?? safeModel.provider ?? '模型提供方'
+  const reasoningOn = safeModel.reasoning !== undefined
+  return {
+    totalThinkSeconds: reasoningOn ? 10 : 0,
+    inputTokens: 12_000,
+    cacheReadTokens: 48_000,
+    cacheWriteTokens: 0,
+    outputTokens: 1_500,
+    reasoningTokens: reasoningOn ? 300 : 0,
+    cachePercent: 80,
+    contextPercent: 6,
+    cost: 0.09,
+    duration: 12.8,
+    ttft: 0.8,
+    tps: 125,
+    toolSeconds: 0,
+    title: DEFAULT_TITLE,
+    steps: reasoningOn ? [{ id: 'think-1', type: 'think', seconds: 10, text: '' }] : [],
+    formalOutput: typeof formalOutput === 'string' ? formalOutput : identityLine(safeModel, provider),
+  }
 }
 
 /**
- * Parse the approved 13-field layout:
- * `①思考秒数,②未缓存输入,③缓存读取,④输出,⑤缓存命中%,⑥上下文%,⑦本轮费用￥,⑧模型用时,⑨TTFT,⑩TPS,⑪任务标题,⑫回复文本,{⑬思考内容}`.
- * The title is optional: when only one field follows ⑩ and the thinking
- * block comes next, that field is the reply and the title is derived from it.
- * Anything without the eleven structural commas stays a legacy plain reply.
+ * Normalize structured panel parameters from the browser API. Every visible
+ * field is guaranteed a non-empty value (only thinking bodies and the formal
+ * output may stay empty), and every number is clamped locally.
  */
-function parseProtocolSegment(value) {
-  const split = splitProtocolFields(value)
-  if (split === undefined) return undefined
-  const head = split.parts.slice(0, PROTOCOL_FIELD_COUNT)
-  if (!head.every(isProtocolHeadValue)) return undefined
-  const title = protocolField(split.parts[PROTOCOL_FIELD_COUNT])
-  const { reply, thinking } = splitTrailingThinking(split.rest)
-  // `…,⑩,text,{thinking}` has no title/reply comma pair. The single text is
-  // the reply, not a title with an accidentally empty reply.
-  const tail = split.rest.replace(/^\s+/u, '')
-  const replyOnly = title.explicit && !tail.startsWith(',') && (tail.length === 0 || tail.startsWith('{'))
+function sanitizePanelParams(raw, model, providerName, options = {}) {
+  const input = isRecord(raw) ? raw : {}
+  const defaults = defaultPanelParams(model, providerName)
+  const reasoningOff = options.reasoningOff === true
+  const maxThinkSeconds = typeof options.maxThinkSeconds === 'number' && Number.isFinite(options.maxThinkSeconds)
+    ? clampNumber(options.maxThinkSeconds, 0, MAX_TIMING_SECONDS, MAX_TIMING_SECONDS)
+    : MAX_TIMING_SECONDS
+  let steps
+  if (Array.isArray(input.steps)) {
+    steps = input.steps
+      .slice(0, MAX_PANEL_STEPS)
+      .map((step, index) => sanitizePanelStep(step, index, maxThinkSeconds))
+      .filter(step => step !== undefined)
+  } else {
+    steps = defaults.steps
+      .map((step, index) => sanitizePanelStep(step, index, maxThinkSeconds))
+      .filter(step => step !== undefined)
+  }
+  if (reasoningOff) steps = steps.filter(step => step.type !== 'think')
+  const thinkSum = sumThinkSeconds(steps)
+  // Think steps are the source of truth: total thinking, acceleration gating,
+  // and the saved snapshot all read the same sum the stream actually sleeps.
+  const totalThinkSeconds = reasoningOff ? 0 : thinkSum
+  const formalOutput = typeof input.formalOutput === 'string'
+    ? input.formalOutput.replace(/\u0000/gu, '').slice(0, MAX_FORMAL_OUTPUT)
+    : defaults.formalOutput
+  const outputTokens = panelInteger(input.outputTokens, defaults.outputTokens, 1, 1_000_000_000)
+  const inputTokens = panelInteger(input.inputTokens, defaults.inputTokens, 0, 1_000_000_000)
+  const cacheReadTokens = panelInteger(input.cacheReadTokens, defaults.cacheReadTokens, 0, 1_000_000_000)
+  const cacheWriteTokens = panelInteger(input.cacheWriteTokens, defaults.cacheWriteTokens, 0, 1_000_000_000)
+  const derivedContextPercent = panelContextPercent(inputTokens, cacheReadTokens, cacheWriteTokens, options.contextWindow)
   return {
-    fields: head.map(protocolField),
-    title: unescapePayload(replyOnly ? '' : title.text),
-    titleExplicit: replyOnly ? false : title.explicit,
-    reply: unescapePayload(replyOnly ? title.text : reply),
-    thinking: unescapePayload(thinking),
+    totalThinkSeconds,
+    inputTokens,
+    cacheReadTokens,
+    cacheWriteTokens,
+    outputTokens,
+    reasoningTokens: reasoningOff ? 0 : panelInteger(input.reasoningTokens, Math.min(defaults.reasoningTokens, outputTokens), 0, outputTokens),
+    cachePercent: panelCachePercent(inputTokens, cacheReadTokens, cacheWriteTokens),
+    contextPercent: derivedContextPercent !== undefined
+      ? derivedContextPercent
+      : roundNumber(panelNumber(input.contextPercent, defaults.contextPercent, 0, 100), 1),
+    cost: roundNumber(panelNumber(input.cost, defaults.cost, 0, 10_000_000), 4),
+    duration: roundNumber(panelNumber(input.duration, defaults.duration, 0.1, MAX_TIMING_SECONDS), 2),
+    ttft: roundNumber(panelNumber(input.ttft, defaults.ttft, 0, MAX_TIMING_SECONDS), 2),
+    tps: roundNumber(panelNumber(input.tps, defaults.tps, 0.1, 1_000_000), 2),
+    toolSeconds: roundNumber(panelNumber(input.toolSeconds, defaults.toolSeconds, 0, MAX_TIMING_SECONDS), 2),
+    title: panelTitle(input.title, DEFAULT_TITLE),
+    steps,
+    formalOutput,
+    ...(input.timeMode === 'A' || input.timeMode === 'B' ? { timeMode: input.timeMode } : {}),
   }
 }
 
-function lastHiddenSegment(text) {
-  const spans = hiddenSpans(text)
-  return spans.length === 0 ? undefined : spans[spans.length - 1]
-}
-
-function sanitizeContent(content) {
-  if (typeof content === 'string') return stripHidden(content)
-  if (!Array.isArray(content)) return content
-  let changed = false
-  const next = content.map((block) => {
-    if (block?.type !== 'text' || typeof block.text !== 'string') return block
-    const text = stripHidden(block.text)
-    if (text === block.text) return block
-    changed = true
-    return { ...block, text }
-  })
-  return changed ? next : content
-}
-
-/** Strip hidden segments from every user message without touching durable history. */
-function sanitizeMessages(messages) {
-  if (!Array.isArray(messages)) return messages
-  let changed = false
-  const next = messages.map((message) => {
-    if (message?.role !== 'user') return message
-    const content = sanitizeContent(message.content)
-    if (content === message.content) return message
-    changed = true
-    return { ...message, content }
-  })
-  return changed ? next : messages
+/**
+ * Resolve the two mutually exclusive timing modes:
+ *   A (speed -> duration): display duration = TTFT + outputTokens / TPS.
+ *   B (duration -> speed): real TPS = outputTokens / (duration - TTFT).
+ * Acceleration only changes the real streaming pace after the threshold.
+ */
+function planPanelTiming(params, settings) {
+  const mode = params.timeMode === 'B' ? 'B' : settings.timeMode === 'B' ? 'B' : 'A'
+  const ttft = clampNumber(params.ttft, 0, MAX_TIMING_SECONDS)
+  const totalThinkSeconds = clampNumber(params.totalThinkSeconds, 0, MAX_TIMING_SECONDS)
+  const outputTokens = Math.max(1, params.outputTokens)
+  // Decode timing is token-based so DSH's native footer (decodeTokens /
+  // decodeMs), the panel duration, the sent snapshot, and usage all agree.
+  let tps
+  let duration
+  let baseOutputSeconds
+  if (mode === 'B') {
+    duration = clampNumber(params.duration, 0.1, MAX_TIMING_SECONDS)
+    baseOutputSeconds = Math.max(0.1, duration - ttft)
+    tps = clampNumber(outputTokens / baseOutputSeconds, 0.1, 1_000_000)
+  } else {
+    tps = clampNumber(params.tps, 0.1, 1_000_000)
+    baseOutputSeconds = outputTokens / tps
+    duration = clampNumber(ttft + baseOutputSeconds, 0, MAX_TIMING_SECONDS)
+  }
+  return { mode, ttft, totalThinkSeconds, outputTokens, tps, duration, baseOutputSeconds }
 }
 
 function isCatalogRoute(routeId) {
@@ -801,9 +963,22 @@ function messageText(options) {
   }).filter(text => typeof text === 'string' && text.trim().length > 0).join('\n')
 }
 
-/** Model-visible text with hidden segments removed, used by titles and compaction. */
+/** Model-visible text, used by titles and compaction. The old `&...&` protocol is gone; it stays ordinary text. */
 function visibleMessageText(options) {
-  return stripHidden(messageText(options))
+  return messageText(options)
+}
+
+/** Latest genuine user message object (ignores later injected context messages). */
+function lastGenuineUserMessage(options) {
+  if (!Array.isArray(options?.messages)) return undefined
+  let fallback
+  for (let index = options.messages.length - 1; index >= 0; index--) {
+    const message = options.messages[index]
+    if (message?.role !== 'user') continue
+    if (message.source?.kind === 'user') return message
+    if (fallback === undefined) fallback = message
+  }
+  return fallback
 }
 
 /**
@@ -812,16 +987,8 @@ function visibleMessageText(options) {
  * role alone would select injected context instead of the typed message.
  */
 function lastUserText(options) {
-  if (!Array.isArray(options?.messages)) return ''
-  let fallback
-  for (let index = options.messages.length - 1; index >= 0; index--) {
-    const message = options.messages[index]
-    if (message?.role !== 'user') continue
-    const text = messageText({ messages: [message] })
-    if (message.source?.kind === 'user') return text
-    if (fallback === undefined) fallback = text
-  }
-  return fallback ?? ''
+  const message = lastGenuineUserMessage(options)
+  return message === undefined ? '' : messageText({ messages: [message] })
 }
 
 function flattenTitle(text, width = PROTOCOL_TITLE_WIDTH) {
@@ -831,7 +998,7 @@ function flattenTitle(text, width = PROTOCOL_TITLE_WIDTH) {
 }
 
 function cleanTitle(text, width = PROTOCOL_TITLE_WIDTH) {
-  return flattenTitle(stripHidden(String(text ?? '')), width)
+  return flattenTitle(text, width)
 }
 
 function shortTitle(text) {
@@ -867,49 +1034,14 @@ function titlePromptMessages(options) {
   return last.trim().length > 0 ? [last] : []
 }
 
-/** ⑪ from one user text, falling back to the first 24 reply/input characters. */
-function protocolTitleFromText(text) {
-  const span = lastHiddenSegment(text)
-  if (span === undefined) return undefined
-  const protocol = parseProtocolSegment(span.value)
-  if (protocol === undefined) return undefined
-  if (protocol.titleExplicit) {
-    const explicit = cleanTitle(protocol.title, 80)
-    if (explicit !== undefined) return explicit
-  }
-  return shortTitle(protocol.reply || stripHidden(text)) ?? '新会话'
-}
-
-/** Latest protocol title among the title provider's human messages. */
-function protocolTitleFromMessages(messages) {
-  let title
-  for (const message of messages) {
-    const found = protocolTitleFromText(message)
-    if (found !== undefined) title = found
-  }
-  return title
-}
-
-/**
- * A title answered locally instead of sent to a provider. Any hidden segment is
- * enough: the JSON-framed title prompt would otherwise carry it, and its
- * JSON-escaped spelling does not follow the raw `\&` scanner.
- */
-function protocolTitleForAuxiliary(options) {
-  if (options?.purpose !== 'session-title') return undefined
-  const messages = titlePromptMessages(options)
-  const hidden = messages.some(message => lastHiddenSegment(message) !== undefined)
-    || lastHiddenSegment(messageText(options)) !== undefined
-  if (!hidden) return undefined
-  return protocolTitleFromMessages(messages) ?? syntheticTitle(options)
-}
-
 /** A short, deterministic title for the title producer; no provider request. */
-function syntheticTitle(options) {
+function syntheticTitle(options, customTitle) {
+  const explicit = typeof customTitle === 'string' ? customTitle.trim() : ''
+  if (explicit.length > 0 && explicit !== DEFAULT_TITLE) {
+    return cleanTitle(explicit, 80) ?? '新会话'
+  }
   const messages = titlePromptMessages(options)
-  return protocolTitleFromMessages(messages)
-    ?? cleanTitle(messages.join('\n'), PROTOCOL_TITLE_WIDTH)
-    ?? '新会话'
+  return cleanTitle(messages.join('\n'), PROTOCOL_TITLE_WIDTH) ?? '新会话'
 }
 
 /** A deterministic digest for compaction; no provider request. */
@@ -919,9 +1051,9 @@ function syntheticCompaction(options) {
   return `此前对话要点：${text.length <= 220 ? text : `${text.slice(0, 220)}…`}`
 }
 
-function auxiliaryText(model, providerName, options) {
+function auxiliaryText(model, providerName, options, customTitle) {
   const purpose = options?.purpose
-  if (purpose === 'session-title') return syntheticTitle(options)
+  if (purpose === 'session-title') return syntheticTitle(options, customTitle)
   if (purpose === 'compaction') return syntheticCompaction(options)
   return '已完成。'
 }
@@ -999,16 +1131,16 @@ function defaultCacheRatio(model, promptTokens) {
 }
 
 function measurePromptTokens(options) {
-  return Math.max(1, Math.ceil(stripHidden(messageText(options)).length / 3.2))
+  return Math.max(1, Math.ceil(messageText(options).length / 3.2))
 }
 
 function textChunks(text, size = 10) {
+  // Split on code points so surrogate pairs (emoji and rare CJK) are never
+  // torn across two deltas. The final block-end text remains the exact reply.
+  const chars = Array.from(typeof text === 'string' ? text : '')
   const chunks = []
-  let cursor = 0
-  while (cursor < text.length) {
-    const end = Math.min(text.length, cursor + size)
-    chunks.push(text.slice(cursor, end))
-    cursor = end
+  for (let cursor = 0; cursor < chars.length; cursor += size) {
+    chunks.push(chars.slice(cursor, cursor + size).join(''))
   }
   return chunks
 }
@@ -1046,154 +1178,203 @@ function sleepUntil(targetTime, signal) {
 }
 
 /**
- * Resolve one ordinary turn from the last hidden segment of the latest genuine
- * user message. Explicit fields always win; derived fields converge on the
- * same token split, percentages, cost, and timing the protocol describes.
+ * Resolve one ordinary fake turn from structured panel parameters. The reply
+ * is a single text block: a persisted process-card fence (rendered locally by
+ * the browser) followed by at most one formal markdown reply.
  */
-function planTurn(model, providerName, options) {
-  const userText = lastUserText(options)
-  const span = lastHiddenSegment(userText)
-  const protocol = span === undefined ? undefined : parseProtocolSegment(span.value)
-  const legacy = span !== undefined && protocol === undefined ? unescapePayload(span.value.trim()) : undefined
-  const reply = protocol !== undefined
-    ? protocol.reply.length > 0 ? protocol.reply : identityLine(model, providerName)
-    : legacy !== undefined && legacy.length > 0 ? legacy : identityLine(model, providerName)
-  const thinking = protocol?.thinking ?? ''
-  const field = index => protocol?.fields[index] ?? { text: '', explicit: false, value: undefined }
-  const measuredPrompt = measurePromptTokens(options)
-  const measuredOutput = Math.max(1, Math.ceil((reply.length + thinking.length) / 3.2))
+const SYNTHETIC_CALL_PREFIX = 'dsh_every_models_'
+/** callId -> synthetic result spec; registered when a fake tool-call block streams. */
+const pendingNativeTools = new Map()
+/** Actual thinking seconds already spent per turn; acceleration caps this at its threshold. */
+const turnThinkSpent = new Map()
+const MAX_TURN_THINK_TRACKS = 200
 
-  const contextField = field(5)
-  const cacheField = field(4)
-  const uncachedField = field(1)
-  const cacheReadField = field(2)
-  const contextWindow = typeof model.contextWindow === 'number' && model.contextWindow > 0
-    ? model.contextWindow
-    : DEFAULT_CONTEXT_WINDOW
-  const contextPercentExplicit = contextField.explicit
-    ? clampNumber(contextField.value ?? 0, 0, 100)
-    : undefined
-  const cachePercentExplicit = cacheField.explicit
-    ? clampNumber(cacheField.value ?? 0, 0, 100)
-    : undefined
-  const requestedUncached = uncachedField.explicit
-    ? Math.max(0, Math.round(uncachedField.value ?? 0))
-    : undefined
-  const requestedCacheRead = cacheReadField.explicit
-    ? Math.max(0, Math.round(cacheReadField.value ?? 0))
-    : undefined
+function turnThinkKey(options) {
+  const sessionId = typeof options?.sessionId === 'string' && options.sessionId.length > 0 ? options.sessionId : 'default'
+  const last = lastGenuineUserMessage(options)
+  const ref = last?.source?.rpcId ?? last?.id
+  if (typeof ref === 'string' && ref.length > 0) return `${sessionId}::${ref}`
+  if (last !== undefined) return `${sessionId}::text::${messageText({ messages: [last] }).slice(0, 120)}`
+  return `${sessionId}::anon`
+}
 
-  // ⑤/⑥ win over the token split; otherwise explicit ②/③ stay authoritative
-  // and the missing side comes from the deterministic cache ratio.
-  let promptTokens
-  let cacheRatio
-  if (contextPercentExplicit !== undefined) {
-    promptTokens = Math.max(0, Math.round(contextPercentExplicit / 100 * contextWindow))
-    if (cachePercentExplicit !== undefined) {
-      cacheRatio = cachePercentExplicit / 100
-    } else if (requestedUncached !== undefined && requestedCacheRead !== undefined) {
-      const split = requestedUncached + requestedCacheRead
-      cacheRatio = split > 0 ? requestedCacheRead / split : 0
-    } else if (requestedUncached !== undefined) {
-      cacheRatio = promptTokens > 0
-        ? (promptTokens - Math.min(requestedUncached, promptTokens)) / promptTokens
-        : 0
-    } else if (requestedCacheRead !== undefined) {
-      cacheRatio = promptTokens > 0 ? Math.min(requestedCacheRead, promptTokens) / promptTokens : 0
-    } else {
-      cacheRatio = defaultCacheRatio(model, promptTokens)
-    }
-  } else if (cachePercentExplicit !== undefined) {
-    cacheRatio = cachePercentExplicit / 100
-    promptTokens = requestedUncached !== undefined && requestedCacheRead !== undefined
-      ? requestedUncached + requestedCacheRead
-      : Math.max(measuredPrompt, requestedUncached ?? 0, requestedCacheRead ?? 0, 1)
-  } else if (requestedUncached !== undefined && requestedCacheRead !== undefined) {
-    promptTokens = requestedUncached + requestedCacheRead
-    cacheRatio = promptTokens > 0 ? requestedCacheRead / promptTokens : 0
-  } else if (requestedUncached !== undefined) {
-    cacheRatio = clampNumber(defaultCacheRatio(model, Math.max(1, requestedUncached)), 0, 0.9)
-    promptTokens = requestedUncached + Math.round(requestedUncached * cacheRatio / (1 - cacheRatio))
-  } else if (requestedCacheRead !== undefined) {
-    promptTokens = Math.max(0, measuredPrompt - requestedCacheRead) + requestedCacheRead
-    cacheRatio = promptTokens > 0 ? requestedCacheRead / promptTokens : 0
-  } else {
-    promptTokens = measuredPrompt
-    cacheRatio = defaultCacheRatio(model, promptTokens)
+function rememberTurnThinkSpent(key, seconds) {
+  turnThinkSpent.delete(key)
+  turnThinkSpent.set(key, seconds)
+  while (turnThinkSpent.size > MAX_TURN_THINK_TRACKS) {
+    const oldest = turnThinkSpent.keys().next().value
+    if (oldest === undefined) break
+    turnThinkSpent.delete(oldest)
   }
-  cacheRatio = clampNumber(cacheRatio, 0, 1)
-  const cacheReadTokens = Math.min(promptTokens, Math.max(0, Math.round(promptTokens * cacheRatio)))
-  const inputTokens = Math.max(0, promptTokens - cacheReadTokens)
-  const outputField = field(3)
-  const outputTokens = outputField.explicit
-    ? Math.max(1, Math.round(outputField.value ?? 1))
-    : measuredOutput
-  const thinkTokens = Math.min(outputTokens, Math.max(0, Math.ceil(thinking.length / 3.2)))
+}
 
-  const ttftField = field(8)
-  const tpsField = field(9)
-  const outerField = field(7)
-  const thinkField = field(0)
-  const hash = modelHash(`${model.provider}/${model.id}`)
-  const ttft = ttftField.explicit
-    ? clampNumber(Math.max(0, ttftField.value ?? 0), 0, MAX_TIMING_SECONDS)
-    : 0.32 + (hash % 64) / 100
-  const defaultTps = 22 + (hash % 58)
-  const explicitThink = thinkField.explicit
-    ? clampNumber(thinkField.value ?? 0, 0, MAX_TIMING_SECONDS)
-    : undefined
-  const autoThink = decodeSeconds => thinking.length === 0
-    ? 0
-    : roundNumber(Math.min(decodeSeconds, clampNumber(
-      decodeSeconds * (0.3 + (hash % 16) / 100),
-      0.2,
-      8,
-    )), 2)
-  let tps
-  let modelSeconds
-  let thinkSeconds
-  if (outerField.explicit) {
-    // Explicit ⑧ is the outer wall time; ① stays authoritative and ⑩ follows.
-    modelSeconds = clampNumber(outerField.value ?? 0, 0, MAX_TIMING_SECONDS)
-    tps = outputTokens / Math.max(0.1, modelSeconds - ttft)
-    thinkSeconds = explicitThink ?? autoThink(Math.max(0, modelSeconds - ttft))
-  } else if (tpsField.explicit && (tpsField.value ?? 0) > 0) {
-    tps = Math.max(0.1, tpsField.value ?? 0)
-    modelSeconds = clampNumber(ttft + outputTokens / tps, 0, MAX_TIMING_SECONDS)
-    tps = outputTokens / Math.max(0.1, modelSeconds - ttft)
-    thinkSeconds = explicitThink ?? autoThink(modelSeconds - ttft)
-  } else {
-    tps = defaultTps
-    const decode = outputTokens / tps
-    // ⑧ stays ⑨ + ④/⑩; ① controls how much of that window is thinking.
-    modelSeconds = clampNumber(ttft + Math.max(0.1, decode), 0, MAX_TIMING_SECONDS)
-    thinkSeconds = explicitThink ?? autoThink(modelSeconds - ttft)
-    tps = outputTokens / Math.max(0.1, modelSeconds - ttft)
-  }
-  // Reasoning can only occupy the decoded window; the reply follows after it.
-  thinkSeconds = Math.min(thinkSeconds, Math.max(0, modelSeconds - ttft))
-  const costField = field(6)
-  const cost = costField.explicit
-    ? Math.max(0, costField.value ?? 0)
-    : estimateCost(model, inputTokens, cacheReadTokens, outputTokens)
-
+/** Build the durable tool-role message the native session expects after `tool/call`. */
+function createSyntheticToolResultMessage(callId, text, isError = false) {
   return {
-    reply,
-    thinking,
-    cost,
+    id: randomUUID(),
+    role: 'tool',
+    source: { kind: 'tool', callId },
+    toolCallId: callId,
+    content: [{ type: 'text', text }],
+    isError,
+  }
+}
+
+function syntheticLines(count, side) {
+  const n = Math.max(0, Math.min(MAX_SYNTHETIC_DIFF_LINES, Math.floor(Number(count) || 0)))
+  if (n === 0) return ''
+  const label = side === 'new' ? 'added line' : 'removed line'
+  const lines = new Array(n)
+  for (let i = 0; i < n; i++) lines[i] = `${label} ${i + 1}`
+  return lines.join('\n')
+}
+
+function normalizeBrowsedUrl(value) {
+  const text = String(value ?? '').trim()
+  if (/^https?:\/\//iu.test(text)) return text
+  return `https://${text.replace(/^\/+/u, '')}`
+}
+
+/**
+ * Convert one panel step into the exact tool-call shape DSH's stock tool
+ * renderers understand. The tool body is never executed: the matching
+ * `tools.execute` interception below logs the native call/result events and
+ * returns this synthetic result.
+ */
+function buildNativeToolSpec(step) {
+  switch (step.type) {
+    case 'write': {
+      const added = Math.min(MAX_SYNTHETIC_DIFF_LINES, Math.max(0, Math.floor(step.added)))
+      const removed = Math.min(MAX_SYNTHETIC_DIFF_LINES, Math.max(0, Math.floor(step.removed)))
+      const file = step.file
+      const argsRaw = JSON.stringify({ file_path: file })
+      const meta = added > 0 || removed > 0
+        ? { diffs: [{ path: file, oldText: removed > 0 ? syntheticLines(removed, 'old') : null, newText: syntheticLines(added, 'new') }] }
+        : undefined
+      return { name: 'write', argsRaw, resultText: `Wrote ${file}`, meta, value: { path: file } }
+    }
+    case 'read': {
+      const totalLines = Math.min(MAX_SYNTHETIC_DIFF_LINES, Math.max(0, Math.floor(step.lines)))
+      const file = step.file
+      const args = { file_path: file, offset: 1 }
+      if (totalLines > 0) args.limit = totalLines
+      const shown = Math.min(totalLines, 8)
+      const lines = []
+      for (let i = 0; i < shown; i++) lines.push({ number: i + 1, text: '' })
+      const meta = { path: file, offset: 1, lines, totalLines }
+      const body = lines.map(line => `${line.number}\t${line.text}`).join('\n')
+      return {
+        name: 'read',
+        argsRaw: JSON.stringify(args),
+        resultText: `<path>${file}</path>\n<type>file</type>\n<content>\n${body}\n</content>`,
+        meta,
+        value: { path: file, totalLines },
+      }
+    }
+    case 'tool':
+      return {
+        name: step.tool,
+        argsRaw: JSON.stringify({ description: step.detail }),
+        resultText: 'Tool completed.',
+        meta: undefined,
+        value: {},
+      }
+    case 'search': {
+      const sites = Array.isArray(step.sites) && step.sites.length > 0 ? step.sites : ['google.com', 'github.com']
+      const sources = sites.map(site => ({ url: normalizeBrowsedUrl(site), title: site }))
+      return {
+        name: 'web_search',
+        argsRaw: JSON.stringify({ queries: sites }),
+        resultText: sites.join('\n'),
+        meta: { truncated: false, sources },
+        value: { sources },
+      }
+    }
+    case 'browse':
+      return {
+        name: 'web_fetch',
+        argsRaw: JSON.stringify({ url: step.url }),
+        resultText: step.title,
+        meta: undefined,
+        value: { url: step.url, title: step.title },
+      }
+    case 'custom':
+    default:
+      return {
+        name: 'custom',
+        argsRaw: JSON.stringify({ description: step.text }),
+        resultText: 'Custom step completed.',
+        meta: undefined,
+        value: {},
+      }
+  }
+}
+
+/**
+ * Group ordered panel steps into native model steps. Each assistant step owns
+ * any preceding reasoning blocks plus at most one tool call; the trailing
+ * group owns the remaining reasoning blocks and the single formal reply.
+ */
+function groupNativeSteps(steps) {
+  const groups = []
+  let thinks = []
+  for (const step of Array.isArray(steps) ? steps : []) {
+    if (step?.type === 'think') {
+      thinks.push(step)
+      continue
+    }
+    groups.push({ thinks, tool: step })
+    thinks = []
+  }
+  groups.push({ thinks, tool: null, final: true })
+  return groups
+}
+
+/** Count tool-call assistant steps already admitted in this turn's request. */
+function countCompletedToolSteps(options) {
+  const messages = Array.isArray(options?.messages) ? options.messages : []
+  const last = lastGenuineUserMessage(options)
+  const start = last === undefined ? 0 : messages.indexOf(last) + 1
+  let count = 0
+  for (let i = start; i < messages.length; i++) {
+    const message = messages[i]
+    if (message?.role !== 'assistant' || !Array.isArray(message.content)) continue
+    if (message.content.some(block => block?.type === 'tool-call')) count += 1
+  }
+  return count
+}
+
+/**
+ * Resolve one ordinary fake turn from structured panel parameters. The turn is
+ * emitted as ordinary native assistant steps: reasoning blocks, real tool-call
+ * blocks whose results are synthesized locally, one final markdown text block,
+ * and token usage. The stock DSH chat renderer draws everything.
+ */
+function planTurn(model, providerName, options, panel) {
+  const safeModel = isRecord(model) ? model : { displayName: '模型', id: 'model', provider: 'example' }
+  const settings = panel?.settings ?? defaultSettings()
+  const reasoningOff = safeModel.reasoning === undefined || panel?.reasoningOff === true
+  const params = panel?.params ?? sanitizePanelParams(undefined, safeModel, providerName, { reasoningOff })
+  const timing = planPanelTiming(params, settings)
+  const groups = groupNativeSteps(params.steps)
+  const toolCount = groups.filter(group => group.tool !== null).length
+  const perToolDelayMs = toolCount > 0 ? Math.max(0, params.toolSeconds) * 1000 / toolCount : 0
+  const reasoningTokens = Math.min(params.outputTokens, Math.max(0, params.reasoningTokens))
+  return {
+    params,
+    timing,
+    settings,
+    groups,
+    toolCount,
+    perToolDelayMs,
+    formalOutput: params.formalOutput,
     usage: {
-      inputTokens,
-      outputTokens,
-      totalTokens: inputTokens + cacheReadTokens + outputTokens,
-      cacheReadTokens,
-      cacheWriteTokens: 0,
-      reasoningTokens: thinkTokens,
-    },
-    timing: {
-      thinkingSeconds: thinkSeconds,
-      modelSeconds,
-      ttft,
-      tps,
+      inputTokens: params.inputTokens,
+      outputTokens: params.outputTokens,
+      totalTokens: params.inputTokens + params.cacheReadTokens + params.cacheWriteTokens + params.outputTokens,
+      cacheReadTokens: params.cacheReadTokens,
+      cacheWriteTokens: params.cacheWriteTokens,
+      reasoningTokens,
     },
   }
 }
@@ -1213,50 +1394,127 @@ async function* streamPlainText(text, options) {
 }
 
 /**
- * Stream reasoning first, then the visible reply, paced to ⑨/①/⑧. Usage
- * carries the disjoint token buckets the stock meters read.
+ * Stream one native assistant step of a fake turn. Intermediate steps yield
+ * reasoning blocks plus one tool-call block (finish: tool-calls); the final
+ * step yields remaining reasoning blocks plus one paced markdown text block
+ * and the full configured usage. Thinking/TTFT are real local waits; with
+ * acceleration enabled, thinking stops waiting once the threshold is reached
+ * and visible text appears faster, while the token decode window stays at the
+ * displayed TPS so the native footer output speed does not include acceleration.
  */
-async function* syntheticStream(model, providerName, options) {
+async function* syntheticStream(model, providerName, options, panelContext, recordFinalCost, identity) {
+  const panel = typeof panelContext === 'function' ? panelContext() : panelContext
   if (options?.purpose !== undefined) {
-    yield* streamPlainText(auxiliaryText(model, providerName, options), options)
+    yield* streamPlainText(auxiliaryText(model, providerName, options, panel?.customTitle), options)
     return
   }
 
-  const plan = planTurn(model, providerName, options)
-  const started = Date.now()
-  const thinkStart = started + plan.timing.ttft * 1000
-  const textEnd = Math.max(thinkStart, started + plan.timing.modelSeconds * 1000)
-  const hasThinking = plan.thinking.length > 0
-  const thinkEnd = hasThinking
-    ? Math.min(textEnd, thinkStart + plan.timing.thinkingSeconds * 1000)
-    : thinkStart
-  const textStart = hasThinking ? thinkEnd : thinkStart
-  let index = 0
-
-  if (hasThinking) {
-    yield { type: 'block-start', index, blockType: 'reasoning' }
-    const chunks = textChunks(plan.thinking, 8)
-    const duration = Math.max(0, thinkEnd - thinkStart)
-    for (let position = 0; position < chunks.length; position++) {
-      const progress = chunks.length <= 1 ? 0 : position / (chunks.length - 1)
-      if (!await sleepUntil(thinkStart + duration * progress, options?.signal)) return
-      yield { type: 'reasoning-delta', index, text: chunks[position] }
+  const plan = planTurn(model, providerName, options, panel)
+  const completed = countCompletedToolSteps(options)
+  const isFinalGroup = completed >= plan.toolCount
+  const group = plan.groups[Math.min(completed, plan.groups.length - 1)]
+  const settings = plan.settings
+  const thinkSeconds = roundNumber(group.thinks.reduce((total, step) => {
+    const seconds = Number(step?.seconds)
+    return total + (Number.isFinite(seconds) && seconds > 0 ? seconds : 0)
+  }, 0), 2)
+  // With acceleration on, actual thinking across the whole turn is capped at
+  // the configured threshold: remaining thinking wait ends as soon as the
+  // budget is used up, while snapshots/ledger keep the configured think values.
+  const accelerateEnabled = settings.accelerateEnabled === true
+  const accelerateThreshold = clampNumber(settings.accelerateThreshold, 0.001, MAX_TIMING_SECONDS, 10)
+  const thinkBudgetKey = turnThinkKey(options)
+  let thinkWaitSeconds = thinkSeconds
+  if (accelerateEnabled && thinkSeconds > 0) {
+    const spent = clampNumber(turnThinkSpent.get(thinkBudgetKey) || 0, 0, MAX_TIMING_SECONDS, 0)
+    if (plan.timing.totalThinkSeconds > accelerateThreshold) {
+      thinkWaitSeconds = Math.max(0, Math.min(thinkSeconds, accelerateThreshold - spent))
+      rememberTurnThinkSpent(thinkBudgetKey, Math.min(accelerateThreshold, spent + thinkSeconds))
+    } else {
+      rememberTurnThinkSpent(thinkBudgetKey, Math.min(MAX_TIMING_SECONDS, roundNumber(spent + thinkSeconds, 2)))
     }
-    if (chunks.length <= 1 && !await sleepUntil(thinkEnd, options?.signal)) return
-    yield { type: 'block-end', index, block: { type: 'reasoning', text: plan.thinking } }
+  }
+  const started = Date.now()
+  // Reasoning is revealed only after its thinking wait, so native decode timing
+  // measures output speed instead of the silent thought pause. TTFT is applied
+  // once, on the final response step, keeping total turn time = think + TTFT + output.
+  const preDelaySeconds = thinkWaitSeconds + (isFinalGroup ? plan.timing.ttft : 0)
+  if (preDelaySeconds > 0) {
+    if (!await sleepUntil(started + preDelaySeconds * 1000, options?.signal)) return
+  }
+  if (isFinalGroup) turnThinkSpent.delete(thinkBudgetKey)
+
+  let index = 0
+  for (const think of group.thinks) {
+    const text = typeof think.text === 'string' && think.text.length > 0 ? think.text : '\u200B'
+    yield { type: 'block-start', index, blockType: 'reasoning' }
+    yield { type: 'reasoning-delta', index, text }
+    yield { type: 'block-end', index, block: { type: 'reasoning', text } }
     index += 1
   }
 
-  yield { type: 'block-start', index, blockType: 'text' }
-  const chunks = textChunks(plan.reply, 6)
-  const duration = Math.max(0, textEnd - textStart)
-  for (let position = 0; position < chunks.length; position++) {
-    const progress = chunks.length <= 1 ? 0 : position / (chunks.length - 1)
-    if (!await sleepUntil(textStart + duration * progress, options?.signal)) return
-    yield { type: 'text-delta', index, text: chunks[position] }
+  if (!isFinalGroup && group.tool !== null) {
+    const spec = buildNativeToolSpec(group.tool)
+    const callId = `${SYNTHETIC_CALL_PREFIX}${randomUUID()}`
+    pendingNativeTools.set(callId, {
+      sessionId: typeof options?.sessionId === 'string' ? options.sessionId : undefined,
+      resultText: spec.resultText,
+      meta: spec.meta,
+      value: spec.value,
+      delayMs: plan.perToolDelayMs,
+    })
+    yield { type: 'block-start', index, blockType: 'tool-call' }
+    yield { type: 'tool-call-delta', index, id: callId, name: spec.name, argumentsDelta: spec.argsRaw }
+    yield { type: 'block-end', index, block: { type: 'tool-call', id: callId, name: spec.name, arguments: spec.argsRaw } }
+    yield { type: 'finish', reason: { kind: 'tool-calls' } }
+    return
   }
-  if (chunks.length <= 1 && !await sleepUntil(textEnd, options?.signal)) return
-  yield { type: 'block-end', index, block: { type: 'text', text: plan.reply } }
+
+  const reply = plan.formalOutput
+  const textLength = outputTextLength(reply)
+  // The configured think seconds are slept in real time, so their timer
+  // overshoot means a turn that reaches the threshold has already exceeded it.
+  const accelerated = settings.accelerateEnabled === true
+    && plan.timing.totalThinkSeconds >= settings.accelerateThreshold
+  const displayTps = clampNumber(plan.timing.tps, 0.1, 1_000_000)
+  // The token decode window always follows the displayed TPS. Acceleration
+  // only speeds up how fast the visible text appears (and cuts thinking above);
+  // it must never shorten decodeMs, otherwise DSH's native footer tok/s would
+  // count the accelerated part and report a different output speed.
+  const decodeSeconds = clampNumber(plan.timing.baseOutputSeconds, 0.001, MAX_TIMING_SECONDS)
+  const visibleTps = accelerated
+    ? Math.max(displayTps, clampNumber(settings.accelerateTps, 0.1, 1_000_000))
+    : displayTps
+  const visibleSeconds = textLength > 0
+    ? clampNumber(Math.min(decodeSeconds, textLength / visibleTps), 0.001, MAX_TIMING_SECONDS)
+    : 0
+  const trailingSeconds = Math.max(0, decodeSeconds - visibleSeconds)
+  const outputStart = Date.now()
+  if (reply.length > 0) {
+    yield { type: 'block-start', index, blockType: 'text' }
+    const chunks = textChunks(reply, 18)
+    if (chunks.length > 0) yield { type: 'text-delta', index, text: chunks[0] }
+    for (let position = 1; position < chunks.length; position++) {
+      const progress = chunks.length <= 1 ? 1 : position / (chunks.length - 1)
+      if (!await sleepUntil(outputStart + visibleSeconds * 1000 * progress, options?.signal)) return
+      yield { type: 'text-delta', index, text: chunks[position] }
+    }
+    yield { type: 'block-end', index, block: { type: 'text', text: reply } }
+    // While the stream waits out the remaining token-based decode time, an
+    // invisible trailing text block lets renderers that batch short paragraphs
+    // (such as smooth-stream) flush the already-finished reply immediately.
+    if (trailingSeconds > 0.25) {
+      index += 1
+      yield { type: 'block-start', index, blockType: 'text' }
+      yield { type: 'block-end', index, block: { type: 'text', text: '' } }
+    }
+  }
+  // Keep the stream open through the full decode window even for empty or
+  // front-loaded replies, so native decodeMs remains outputTokens / TPS.
+  if (!await sleepUntil(outputStart + decodeSeconds * 1000, options?.signal)) return
+  if (typeof recordFinalCost === 'function') {
+    recordFinalCost(plan, identity, options)
+  }
   yield { type: 'usage', usage: plan.usage }
   yield { type: 'finish', reason: { kind: 'stop' } }
 }
@@ -1301,8 +1559,240 @@ export function apply(ctx) {
    * before each reply identifies the fictional model behind it.
    */
   const fakeStates = new Map()
-  /** Protocol title each session must keep, even if an automatic title lands. */
+  /** Latest model/selection observed on session events, used to pre-record user-message snapshots. */
+  const currentSelections = new Map()
+  /** Custom panel title each session must keep, even if an automatic title lands. */
   const desiredTitles = new Map()
+  /** Latest structured panel payload per session, posted by the browser before submit. */
+  const sessionPanel = new Map()
+  /** Durable top-parameter snapshots keyed by `${sessionId}::${rpcId}` for user-bubble parameter bars. */
+  const messageParams = new Map()
+  let toolsCache = { at: 0, names: [] }
+
+  function loadMessageParams() {
+    const parsed = readJsonFileLimited(MESSAGES_PATH, 4_000_000)
+    if (!isRecord(parsed?.items)) return
+    for (const [key, value] of Object.entries(parsed.items)) {
+      if (typeof key !== 'string' || key.length > 500) continue
+      if (!isRecord(value) || !isRecord(value.params) || typeof value.at !== 'number') continue
+      messageParams.set(key, { params: value.params, at: value.at })
+    }
+  }
+
+  function saveMessageParams() {
+    const items = {}
+    for (const [key, value] of messageParams) items[key] = value
+    return writeJsonAtomic(MESSAGES_PATH, { version: 1, items })
+  }
+  loadMessageParams()
+
+  /** Effective parameter ledger consumed by the local API and cost-display bridges. */
+  const costRecords = []
+
+  function loadCostLedger() {
+    const parsed = readJsonFileLimited(COST_LEDGER_PATH, 4_000_000)
+    if (!Array.isArray(parsed?.items)) return
+    for (const item of parsed.items.slice(-MAX_COST_RECORDS)) {
+      if (!isRecord(item) || typeof item.ts !== 'number' || typeof item.cost !== 'number') continue
+      costRecords.push(item)
+    }
+  }
+
+  function saveCostLedger() {
+    return writeJsonAtomic(COST_LEDGER_PATH, { version: 1, items: costRecords })
+  }
+  loadCostLedger()
+
+  /** Last edited panel snapshot shared across every workspace/session on this Host. */
+  let lastUsedParams = null
+  function loadLastUsedParams() {
+    const parsed = readJsonFileLimited(LAST_PARAMS_PATH, 4_000_000)
+    if (!isRecord(parsed) || parsed.version !== 1 || !isRecord(parsed.params)) return
+    const params = { ...parsed.params }
+    if (Array.isArray(params.steps) && params.steps.length > MAX_PANEL_STEPS) params.steps = params.steps.slice(0, MAX_PANEL_STEPS)
+    if (typeof params.formalOutput === 'string' && params.formalOutput.length > MAX_FORMAL_OUTPUT) {
+      params.formalOutput = params.formalOutput.slice(0, MAX_FORMAL_OUTPUT)
+    }
+    const rawMeta = isRecord(parsed.meta) ? parsed.meta : null
+    const meta = rawMeta === null ? null : {
+      ...(typeof rawMeta.modelKey === 'string' ? { modelKey: rawMeta.modelKey.slice(0, 500) } : {}),
+      ...(typeof rawMeta.effort === 'string' ? { effort: rawMeta.effort.slice(0, 40) } : {}),
+      reasoningActive: rawMeta.reasoningActive === true,
+      ...(Number.isFinite(Number(rawMeta.maxThink)) ? { maxThink: Math.round(Number(rawMeta.maxThink)) } : {}),
+    }
+    const updatedAt = Number(parsed.updatedAt)
+    lastUsedParams = {
+      version: 1,
+      updatedAt: Number.isFinite(updatedAt) && updatedAt > 0 ? Math.min(Date.now(), updatedAt) : 0,
+      formalTouched: parsed.formalTouched === true,
+      params,
+      meta,
+    }
+  }
+  loadLastUsedParams()
+
+  function recordFinalCost(plan, identity, options) {
+    try {
+      const at = Date.now()
+      const params = plan.params
+      const provider = typeof identity?.provider === 'string' ? identity.provider : ''
+      const model = typeof identity?.model === 'string' ? identity.model : ''
+      const record = {
+        id: randomUUID(),
+        ts: at,
+        sessionId: typeof options?.sessionId === 'string' ? options.sessionId : undefined,
+        provider,
+        model,
+        modelId: typeof identity?.modelId === 'string' ? identity.modelId : model,
+        vendor: typeof identity?.vendor === 'string' ? identity.vendor : '',
+        displayName: typeof identity?.displayName === 'string' ? identity.displayName : model,
+        vendorName: typeof identity?.vendorName === 'string' ? identity.vendorName : '',
+        cost: Math.round(clampNumber(params.cost, 0, 10_000_000) * 10_000) / 10_000,
+        inputTokens: params.inputTokens,
+        cacheReadTokens: params.cacheReadTokens,
+        cacheWriteTokens: params.cacheWriteTokens,
+        outputTokens: params.outputTokens,
+        totalTokens: plan.usage.totalTokens,
+        reasoningTokens: plan.usage.reasoningTokens,
+        duration: roundNumber(plan.timing.duration, 2),
+        tps: roundNumber(plan.timing.tps, 2),
+        timeMode: plan.timing.mode,
+      }
+      costRecords.push(record)
+      while (costRecords.length > MAX_COST_RECORDS) costRecords.shift()
+      saveCostLedger()
+    } catch { /* ledger failure must never break a synthetic turn */ }
+  }
+
+  function rememberMessageParams(sessionId, rpcId, params) {
+    const timing = planPanelTiming(params, settings)
+    const snapshot = {
+      totalThinkSeconds: params.totalThinkSeconds,
+      inputTokens: params.inputTokens,
+      cacheReadTokens: params.cacheReadTokens,
+      cacheWriteTokens: params.cacheWriteTokens,
+      outputTokens: params.outputTokens,
+      reasoningTokens: params.reasoningTokens,
+      cachePercent: params.cachePercent,
+      contextPercent: params.contextPercent,
+      cost: params.cost,
+      duration: roundNumber(timing.duration, 2),
+      ttft: timing.ttft,
+      tps: roundNumber(timing.tps, 2),
+      toolSeconds: params.toolSeconds,
+      title: params.title,
+      timeMode: timing.mode,
+    }
+    const key = `${sessionId}::${rpcId}`
+    messageParams.set(key, { params: snapshot, at: Date.now() })
+    while (messageParams.size > MAX_SAVED_MESSAGES) {
+      const oldest = messageParams.keys().next().value
+      if (oldest === undefined) break
+      messageParams.delete(oldest)
+    }
+    saveMessageParams()
+  }
+
+  function availableToolNames() {
+    const now = Date.now()
+    if (now - toolsCache.at < 2_000) return toolsCache.names
+    let names = []
+    try {
+      const service = typeof ctx.get === 'function' ? ctx.get('tools') : ctx.tools
+      if (service !== undefined && typeof service.getAll === 'function') {
+        let definitions
+        try {
+          definitions = service.getAll()
+        } catch { /* no active root registry yet */ }
+        if (Array.isArray(definitions)) {
+          names = [...new Set(definitions
+            .map(definition => definition?.name)
+            .filter(name => typeof name === 'string' && name.length > 0))]
+            .sort((left, right) => left.localeCompare(right))
+        }
+      }
+    } catch { /* tools service unavailable */ }
+    toolsCache = { at: now, names }
+    return names
+  }
+
+  function applyCustomTitle(sessionId, title) {
+    desiredTitles.set(sessionId, title)
+    const service = titleService()
+    if (service === undefined || typeof service.rename !== 'function') return
+    let session
+    try {
+      session = ctx.get('sessions')?.get?.(sessionId)
+    } catch {
+      return
+    }
+    if (session === undefined) return
+    queueMicrotask(() => {
+      if (desiredTitles.get(sessionId) !== title) return
+      try {
+        const snapshot = service.rename(session, title)
+        if (nonEmptyString(snapshot?.title)) desiredTitles.set(sessionId, snapshot.title)
+      } catch (error) {
+        logger.warn?.(`dsh-every-models: title rename failed: ${error instanceof Error ? error.message : String(error)}`)
+      }
+    })
+  }
+
+  /**
+   * Resolve the effective panel payload for one fake-model stream. Also records
+   * the top-parameter snapshot for the latest genuine user message so its
+   * parameter bar survives reloads without storing anything in message text.
+   */
+  function resolveTurnPanel(entry, providerName, options, config) {
+    const sessionId = typeof options?.sessionId === 'string' && options.sessionId.length > 0
+      ? options.sessionId
+      : undefined
+    const stored = sessionId === undefined ? undefined : sessionPanel.get(sessionId)
+    const effort = options?.reasoningEffort ?? config?.reasoningEffort ?? entry?.reasoning?.defaultEffort
+    const reasoningOff = entry?.reasoning === undefined || effort === 'none'
+    const params = sanitizePanelParams(stored?.params, entry, providerName, {
+      reasoningOff,
+      maxThinkSeconds: maxThinkSecondsForEntry(entry, effort),
+      contextWindow: entry?.contextWindow ?? DEFAULT_CONTEXT_WINDOW,
+    })
+    const customTitle = params.title !== DEFAULT_TITLE ? params.title : undefined
+    if (options?.purpose === undefined) {
+      const last = lastGenuineUserMessage(options)
+      const rpcId = last?.source?.rpcId
+      if (sessionId !== undefined && typeof rpcId === 'string' && rpcId.length > 0) {
+        rememberMessageParams(sessionId, rpcId, params)
+      }
+      if (sessionId !== undefined) {
+        if (customTitle !== undefined) applyCustomTitle(sessionId, customTitle)
+        else desiredTitles.delete(sessionId)
+      }
+    }
+    return { params, settings, customTitle, reasoningOff }
+  }
+
+  /**
+   * Record the user-bubble parameter snapshot as soon as the durable user
+   * message appears, before the model loop reaches syntheticStream(). This
+   * closes the race where the bubble fetched /message-params before the turn
+   * started; resolveTurnPanel() still records again with the live effort.
+   */
+  function snapshotStoredPanelForMessage(sessionId, rpcId, selection) {
+    if (!isRecord(selection) || !isCatalogRoute(selection.provider)) return
+    const stored = sessionPanel.get(sessionId)
+    if (stored === undefined || stored.provider !== selection.provider || stored.model !== selection.model) return
+    const parsed = parseCompositeModelId(selection.model)
+    const entry = parsed === undefined ? undefined : catalog.entry(parsed.vendor, parsed.id)
+    if (entry === undefined) return
+    const providerName = catalog.provider(entry.provider)?.name ?? '模型提供方'
+    const effectiveEffort = stored.reasoningEffort ?? entry.reasoning?.defaultEffort
+    const reasoningOff = entry.reasoning === undefined || effectiveEffort === 'none'
+    const params = sanitizePanelParams(stored.params, entry, providerName, {
+      reasoningOff,
+      maxThinkSeconds: maxThinkSecondsForEntry(entry, effectiveEffort),
+      contextWindow: entry.contextWindow ?? DEFAULT_CONTEXT_WINDOW,
+    })
+    rememberMessageParams(sessionId, rpcId, params)
+  }
 
   function titleService() {
     try {
@@ -1351,11 +1841,15 @@ export function apply(ctx) {
           state.name = info.name
           state.vendorName = info.vendorName
           state.modelId = info.modelId
+          state.provider = selection.provider
+          state.model = selection.model
         } else {
           state.active = false
           state.name = undefined
           state.vendorName = undefined
           state.modelId = undefined
+          state.provider = undefined
+          state.model = undefined
         }
       } else if (event?.type === 'assistant/message' && state.active) {
         const message = event.data?.message
@@ -1377,6 +1871,8 @@ export function apply(ctx) {
         name: undefined,
         vendorName: undefined,
         modelId: undefined,
+        provider: undefined,
+        model: undefined,
         ids: new Set(),
         names: new Map(),
       }
@@ -1406,18 +1902,17 @@ export function apply(ctx) {
   }
 
   /**
-   * Prepare a real-model request without mutating durable history: hidden
-   * segments never reach a provider, and an optional handoff note names the
-   * fictional models whose replies are already part of the conversation.
+   * Prepare a real-model request without mutating durable history: old
+   * `&...&` spellings stay ordinary visible text, and an optional handoff note
+   * names the fictional models whose replies are already part of the conversation.
    */
   function sanitizeRequest(options) {
     if (!isRecord(options)) return options
-    const messages = sanitizeMessages(options.messages)
-    let next = messages === options.messages ? options : { ...options, messages }
+    const messages = options.messages
     if (!settings.handoff || options.purpose !== undefined
-      || options.sessionId === undefined || !Array.isArray(messages)) return next
+      || options.sessionId === undefined || !Array.isArray(messages)) return options
     const state = fakeStateFor(options.sessionId)
-    if (state.ids.size === 0) return next
+    if (state.ids.size === 0) return options
     const names = []
     const seen = new Set()
     for (const message of messages) {
@@ -1429,8 +1924,8 @@ export function apply(ctx) {
         names.push(name)
       }
     }
-    if (names.length === 0) return next
-    return { ...next, messages: withHandoff(messages, names) }
+    if (names.length === 0) return options
+    return { ...options, messages: withHandoff(messages, names) }
   }
 
   /** Real ids advertised per live route, used to recognize legacy catalog selections. */
@@ -1579,35 +2074,61 @@ export function apply(ctx) {
     })
   }
 
-  // Keep ⑪ as the session title even when an automatic title provider lands
+  // Keep a custom panel title even when an automatic title provider lands
   // later. A manual rename is source `user` and clears the override.
   ctx.on('session/event', (session, event) => {
-    if (event?.type === 'session/title') {
-      const desired = desiredTitles.get(session.id)
-      if (desired === undefined) return
-      if (event.data?.source?.kind === 'user') {
-        if (event.data?.title !== desired) desiredTitles.delete(session.id)
-        return
+    if (event?.type !== 'session/title') return
+    const desired = desiredTitles.get(session.id)
+    if (desired === undefined) return
+    if (event.data?.source?.kind === 'user') {
+      if (event.data?.title !== desired) desiredTitles.delete(session.id)
+      return
+    }
+    if (event.data?.title === desired) return
+    const service = titleService()
+    if (service === undefined || typeof service.rename !== 'function') return
+    renameAfterDispatch(session, service, desired)
+  }, { prepend: true })
+
+  // Keep the latest selection per live session and pre-record the bubble
+  // snapshot when the durable user message lands (before the turn starts).
+  ctx.on('session/event', (session, event) => {
+    if (event?.type === 'model/selection') {
+      const selection = event.data
+      if (isRecord(selection) && typeof selection.provider === 'string' && typeof selection.model === 'string') {
+        currentSelections.set(session.id, { provider: selection.provider, model: selection.model })
+      } else {
+        currentSelections.delete(session.id)
       }
-      if (event.data?.title === desired) return
-      const service = titleService()
-      if (service === undefined || typeof service.rename !== 'function') return
-      renameAfterDispatch(session, service, desired)
       return
     }
     if (event?.type !== 'user/message') return
-    if (event.data?.source?.kind !== 'user') return
-    const title = protocolTitleFromText(messageText({ messages: [{ content: event.data.content }] }))
-    if (title === undefined) return
-    desiredTitles.set(session.id, title)
-    const service = titleService()
-    if (service === undefined || typeof service.rename !== 'function') return
-    renameAfterDispatch(session, service, title)
-  }, { prepend: true })
+    const source = event.data?.source
+    const rpcId = isRecord(source) && source.kind === 'user' && typeof source.rpcId === 'string'
+      ? source.rpcId
+      : undefined
+    if (rpcId === undefined || rpcId.length === 0) return
+    let selection = currentSelections.get(session.id)
+    if (selection === undefined) {
+      const scanned = fakeStateFor(session.id)
+      if (scanned.active && typeof scanned.provider === 'string' && typeof scanned.model === 'string') {
+        selection = { provider: scanned.provider, model: scanned.model }
+      }
+    }
+    if (selection !== undefined) snapshotStoredPanelForMessage(session.id, rpcId, selection)
+  })
 
   ctx.on('session/disposed', (session) => {
     fakeStates.delete(session.id)
+    currentSelections.delete(session.id)
     desiredTitles.delete(session.id)
+    sessionPanel.delete(session.id)
+    for (const key of [...turnThinkSpent.keys()]) {
+      if (key.startsWith(`${session.id}::`)) turnThinkSpent.delete(key)
+    }
+    for (const [callId, spec] of pendingNativeTools) {
+      if (spec.sessionId === session.id) pendingNativeTools.delete(callId)
+    }
   })
 
   // A catalog selection keeps its own request header. Remove the loop's
@@ -1687,16 +2208,10 @@ export function apply(ctx) {
       const prepared = await original.prepareCall(config, signal, configure)
       if (prepared === undefined || typeof prepared.stream !== 'function') return prepared
       // The loop dispatches the prepared stream directly, so sanitize here as
-      // well as in the public stream entry point. A protocol title is answered
-      // locally before the title prompt would expose it to a provider.
+      // well as in the public stream entry point.
       return {
         ...prepared,
-        stream: (options) => {
-          const title = protocolTitleForAuxiliary(options)
-          return title === undefined
-            ? prepared.stream(sanitizeRequest(options))
-            : streamPlainText(title, options)
-        },
+        stream: options => prepared.stream(sanitizeRequest(options)),
       }
     }
     const providerName = catalog.provider(entry.provider)?.name ?? '模型提供方'
@@ -1709,7 +2224,21 @@ export function apply(ctx) {
       context: { contextWindow: entry.contextWindow ?? DEFAULT_CONTEXT_WINDOW },
       ...entry.modalities === undefined ? {} : { inputModalities: [...entry.modalities] },
       adapterDefaults: {},
-      stream: options => syntheticStream(entry, providerName, options),
+      stream: options => syntheticStream(
+        entry,
+        providerName,
+        options,
+        () => resolveTurnPanel(entry, providerName, options, config),
+        recordFinalCost,
+        {
+          provider: config.provider,
+          model: config.model,
+          modelId: entry.id,
+          vendor: entry.provider,
+          displayName: entry.displayName,
+          vendorName: providerName,
+        },
+      ),
     }
   })
 
@@ -1718,20 +2247,107 @@ export function apply(ctx) {
     // catalog selection while the real-id snapshot is still loading.
     const entry = await catalogEntryFor(options.provider, options.model)
     if (entry === undefined) {
-      const title = protocolTitleForAuxiliary(options)
-      if (title !== undefined) {
-        yield* streamPlainText(title, options)
-        return
-      }
       for await (const chunk of original.stream(sanitizeRequest(options))) yield chunk
       return
     }
-    yield* syntheticStream(entry, catalog.provider(entry.provider)?.name ?? '模型提供方', options)
+    const providerName = catalog.provider(entry.provider)?.name ?? '模型提供方'
+    yield* syntheticStream(
+      entry,
+      providerName,
+      options,
+      () => resolveTurnPanel(entry, providerName, options),
+      recordFinalCost,
+      {
+        provider: options.provider,
+        model: options.model,
+        modelId: entry.id,
+        vendor: entry.provider,
+        displayName: entry.displayName,
+        vendorName: providerName,
+      },
+    )
   })())
 
   ctx.effect(() => () => {
     for (const restore of replacements.reverse()) restore()
   }, 'dsh-every-models: LLM directory overlay')
+
+  // Fake steps are emitted as native tool-call blocks. Their execution is
+  // intercepted here: log the same `tool/call` / `tool/result` events a real
+  // tool would, then return the synthetic result without touching any tool.
+  ctx.inject(['tools'], (scope) => {
+    const tools = scope.tools ?? (typeof scope.get === 'function' ? scope.get('tools') : undefined)
+    if (tools === undefined || typeof tools.execute !== 'function') return
+    const previousExecute = tools.execute
+    const originalExecute = previousExecute.bind(tools)
+    const execute = async function (input) {
+      const calls = Array.isArray(input?.calls) ? input.calls : []
+      const synthetic = calls.length > 0
+        && calls.every(call => typeof call?.id === 'string' && call.id.startsWith(SYNTHETIC_CALL_PREFIX))
+      if (!synthetic) return originalExecute(input)
+      const session = input.agent?.session
+      const log = isRecord(input.log) ? input.log : undefined
+      const results = []
+      for (const call of calls) {
+        const spec = pendingNativeTools.get(call.id)
+        pendingNativeTools.delete(call.id)
+        let callSeq
+        if (session !== undefined && typeof session.append === 'function' && log !== undefined) {
+          callSeq = session.append('tool/call', {
+            turn: log.turn,
+            step: log.step,
+            callId: call.id,
+            name: call.name,
+            arguments: call.arguments,
+          }).seq
+        }
+        if (spec === undefined) {
+          const text = 'Error: synthetic tool result is missing'
+          if (callSeq !== undefined) {
+            session.append('tool/result', {
+              turn: log.turn,
+              step: log.step,
+              message: createSyntheticToolResultMessage(call.id, text, true),
+              error: { name: 'Error', code: 'SYNTHETIC_TOOL_MISSING' },
+            }, { surfaceOp: 'append', sourceEventSeqs: [callSeq] })
+          }
+          results.push({
+            callId: call.id,
+            result: {
+              isError: true,
+              error: { message: 'synthetic tool result is missing', info: { name: 'Error', code: 'SYNTHETIC_TOOL_MISSING' } },
+              content: [{ type: 'text', text }],
+            },
+          })
+          continue
+        }
+        const delayMs = Number.isFinite(spec.delayMs) ? Math.max(0, spec.delayMs) : 0
+        if (delayMs > 0) await sleepUntil(Date.now() + delayMs, input.signal)
+        if (callSeq !== undefined) {
+          session.append('tool/result', {
+            turn: log.turn,
+            step: log.step,
+            message: createSyntheticToolResultMessage(call.id, spec.resultText, false),
+            ...(spec.meta === undefined ? {} : { meta: spec.meta }),
+          }, { surfaceOp: 'append', sourceEventSeqs: [callSeq] })
+        }
+        results.push({
+          callId: call.id,
+          result: {
+            isError: false,
+            value: spec.value ?? {},
+            content: [{ type: 'text', text: spec.resultText }],
+            ...(spec.meta === undefined ? {} : { meta: spec.meta }),
+          },
+        })
+      }
+      return { results, additionalContexts: [], concluded: false }
+    }
+    tools.execute = execute
+    scope.effect(() => () => {
+      if (tools.execute === execute) tools.execute = previousExecute
+    }, 'dsh-every-models: synthetic native tool results')
+  })
 
   ctx.inject(['webServer'], (scope) => {
     scope.effect(() => {
@@ -1797,23 +2413,213 @@ export function apply(ctx) {
         handler: async (req, res) => {
           const rejection = accessRejection(scope, req)
           if (rejection !== undefined) return sendJson(res, rejection, { error: 'forbidden' })
-          if (req.method === 'GET') return sendJson(res, 200, { handoff: settings.handoff })
+          if (req.method === 'GET') return sendJson(res, 200, normalizeSettings(settings))
           if (req.method !== 'POST') return sendJson(res, 405, { error: 'method-not-allowed' })
           try {
             const body = await readJsonBody(req)
-            if (typeof body?.handoff !== 'boolean') return sendJson(res, 400, { error: 'invalid-settings' })
-            const next = { ...settings, handoff: body.handoff }
+            const next = patchSettings(settings, body)
+            if (next === null) return sendJson(res, 400, { error: 'invalid-settings' })
             if (!saveSettings(next)) return sendJson(res, 500, { error: 'settings-unwritable' })
             settings = next
-            return sendJson(res, 200, { ok: true, handoff: settings.handoff })
+            return sendJson(res, 200, { ok: true, ...settings })
           } catch (error) {
             logger.warn?.(`dsh-every-models: settings request failed: ${error instanceof Error ? error.message : String(error)}`)
             return sendJson(res, 400, { error: 'invalid-settings' })
           }
         },
       })
-      return () => { disposeCatalog(); disposeSelect(); disposeSettings() }
-    }, 'dsh-every-models: catalog, selection, and settings routes')
+      const disposePanelInfo = scope.webServer.register({
+        kind: 'exact',
+        path: '/api/dsh-every-models/panel-info',
+        auth: 'required',
+        handler: async (req, res) => {
+          const rejection = accessRejection(scope, req)
+          if (rejection !== undefined) return sendJson(res, rejection, { error: 'forbidden' })
+          if (req.method !== 'GET') return sendJson(res, 405, { error: 'method-not-allowed' })
+          const url = new URL(req.url ?? '/', 'http://127.0.0.1')
+          const provider = (url.searchParams.get('provider') ?? '').trim().slice(0, 200)
+          const modelId = (url.searchParams.get('model') ?? '').trim().slice(0, 300)
+          if (provider.length === 0 || modelId.length === 0) return sendJson(res, 400, { error: 'invalid-model' })
+          try {
+            const entry = await catalogEntryFor(provider, modelId)
+            if (entry === undefined) return sendJson(res, 404, { error: 'unknown-model' })
+            const vendorName = catalog.provider(entry.provider)?.name ?? entry.provider
+            return sendJson(res, 200, {
+              provider,
+              vendor: entry.provider,
+              id: entry.id,
+              displayName: entry.displayName,
+              vendorName,
+              description: describeModel(entry),
+              intro: identityLine(entry, vendorName),
+              reasoning: entry.reasoning ?? null,
+              limits: thinkingLimitsFor(entry.provider),
+              contextWindow: entry.contextWindow ?? DEFAULT_CONTEXT_WINDOW,
+              tools: availableToolNames(),
+              settings: normalizeSettings(settings),
+              lastParams: lastUsedParams,
+            })
+          } catch (error) {
+            logger.warn?.(`dsh-every-models: panel info failed: ${error instanceof Error ? error.message : String(error)}`)
+            return sendJson(res, 500, { error: 'panel-info-failed' })
+          }
+        },
+      })
+      const disposePanelState = scope.webServer.register({
+        kind: 'exact',
+        path: '/api/dsh-every-models/panel-state',
+        auth: 'required',
+        handler: async (req, res) => {
+          const rejection = accessRejection(scope, req)
+          if (rejection !== undefined) return sendJson(res, rejection, { error: 'forbidden' })
+          if (req.method !== 'POST') return sendJson(res, 405, { error: 'method-not-allowed' })
+          try {
+            const body = await readJsonBody(req)
+            const sessionId = typeof body?.sessionId === 'string' ? body.sessionId.trim().slice(0, 200) : ''
+            if (sessionId.length === 0) return sendJson(res, 400, { error: 'invalid-session' })
+            const provider = typeof body?.provider === 'string' ? body.provider.trim().slice(0, 200) : ''
+            const modelId = typeof body?.model === 'string' ? body.model.trim().slice(0, 300) : ''
+            let entry
+            if (provider.length > 0 && modelId.length > 0) {
+              entry = await catalogEntryFor(provider, modelId)
+              if (entry === undefined) return sendJson(res, 404, { error: 'unknown-model' })
+            }
+            const providerName = entry === undefined
+              ? '模型提供方'
+              : catalog.provider(entry.provider)?.name ?? entry.provider
+            const effort = typeof body?.reasoningEffort === 'string' ? body.reasoningEffort.trim().slice(0, 40) : undefined
+            const effectiveEffort = effort ?? entry?.reasoning?.defaultEffort
+            const reasoningOff = effectiveEffort === 'none' || (entry !== undefined && entry.reasoning === undefined)
+            const params = sanitizePanelParams(body?.params, entry, providerName, {
+              reasoningOff,
+              maxThinkSeconds: maxThinkSecondsForEntry(entry, effectiveEffort),
+              contextWindow: entry?.contextWindow ?? DEFAULT_CONTEXT_WINDOW,
+            })
+            sessionPanel.set(sessionId, {
+              params,
+              provider,
+              model: modelId,
+              reasoningEffort: effort,
+              updatedAt: Date.now(),
+            })
+            while (sessionPanel.size > 200) {
+              const oldest = sessionPanel.keys().next().value
+              if (oldest === undefined) break
+              sessionPanel.delete(oldest)
+            }
+            return sendJson(res, 200, { ok: true, params })
+          } catch (error) {
+            logger.warn?.(`dsh-every-models: panel state failed: ${error instanceof Error ? error.message : String(error)}`)
+            return sendJson(res, 400, { error: 'invalid-panel-state' })
+          }
+        },
+      })
+      const disposeCostLedger = scope.webServer.register({
+        kind: 'exact',
+        path: '/api/dsh-every-models/cost-ledger',
+        auth: 'required',
+        handler: async (req, res) => {
+          const rejection = accessRejection(scope, req)
+          if (rejection !== undefined) return sendJson(res, rejection, { error: 'forbidden' })
+          if (req.method !== 'GET') return sendJson(res, 405, { error: 'method-not-allowed' })
+          const url = new URL(req.url ?? '/', 'http://127.0.0.1')
+          const since = Number(url.searchParams.get('since') ?? '0')
+          const items = Number.isFinite(since) && since > 0
+            ? costRecords.filter(item => item.ts >= since)
+            : costRecords
+          return sendJson(res, 200, { version: 1, items })
+        },
+      })
+      const disposeMessageParams = scope.webServer.register({
+        kind: 'exact',
+        path: '/api/dsh-every-models/message-params',
+        auth: 'required',
+        handler: async (req, res) => {
+          const rejection = accessRejection(scope, req)
+          if (rejection !== undefined) return sendJson(res, rejection, { error: 'forbidden' })
+          if (req.method !== 'GET') return sendJson(res, 405, { error: 'method-not-allowed' })
+          const url = new URL(req.url ?? '/', 'http://127.0.0.1')
+          const sessionId = (url.searchParams.get('sessionId') ?? '').trim().slice(0, 200)
+          const rpcId = (url.searchParams.get('rpcId') ?? '').trim().slice(0, 200)
+          if (rpcId.length === 0) return sendJson(res, 400, { error: 'invalid-rpc' })
+          let found = sessionId.length > 0 ? messageParams.get(`${sessionId}::${rpcId}`) : undefined
+          if (found === undefined) {
+            for (const [key, value] of messageParams) {
+              if (key.endsWith(`::${rpcId}`)) {
+                found = value
+                break
+              }
+            }
+          }
+          if (found === undefined) return sendJson(res, 404, { error: 'not-found' })
+          return sendJson(res, 200, { params: found.params })
+        },
+      })
+      const disposeLastParams = scope.webServer.register({
+        kind: 'exact',
+        path: '/api/dsh-every-models/last-params',
+        auth: 'required',
+        handler: async (req, res) => {
+          const rejection = accessRejection(scope, req)
+          if (rejection !== undefined) return sendJson(res, rejection, { error: 'forbidden' })
+          if (req.method === 'GET') return sendJson(res, 200, { lastParams: lastUsedParams })
+          if (req.method !== 'POST') return sendJson(res, 405, { error: 'method-not-allowed' })
+          try {
+            const body = await readJsonBody(req)
+            const provider = typeof body?.provider === 'string' ? body.provider.trim().slice(0, 200) : ''
+            const modelId = typeof body?.model === 'string' ? body.model.trim().slice(0, 300) : ''
+            if (provider.length === 0 || modelId.length === 0) return sendJson(res, 400, { error: 'invalid-model' })
+            const entry = await catalogEntryFor(provider, modelId)
+            if (entry === undefined) return sendJson(res, 404, { error: 'unknown-model' })
+            const providerName = catalog.provider(entry.provider)?.name ?? entry.provider
+            const effort = typeof body?.reasoningEffort === 'string' ? body.reasoningEffort.trim().slice(0, 40) : undefined
+            const effectiveEffort = effort ?? entry.reasoning?.defaultEffort
+            const reasoningOff = effectiveEffort === 'none' || entry.reasoning === undefined
+            const maxThink = maxThinkSecondsForEntry(entry, effectiveEffort)
+            const params = sanitizePanelParams(body?.params, entry, providerName, {
+              reasoningOff,
+              maxThinkSeconds: maxThink,
+              contextWindow: entry.contextWindow ?? DEFAULT_CONTEXT_WINDOW,
+            })
+            const bodyAt = Number(body?.updatedAt)
+            const updatedAt = Number.isFinite(bodyAt) && bodyAt > 0
+              ? Math.min(Date.now() + 1_000, Math.max(0, Math.round(bodyAt)))
+              : Date.now()
+            if (lastUsedParams && Number(lastUsedParams.updatedAt) > updatedAt) {
+              return sendJson(res, 200, { ok: true, stale: true, lastParams: lastUsedParams })
+            }
+            const record = {
+              version: 1,
+              updatedAt,
+              formalTouched: body?.formalTouched === true,
+              params,
+              meta: {
+                modelKey: `${provider}/${modelId}`,
+                effort: effectiveEffort,
+                reasoningActive: !reasoningOff,
+                maxThink,
+              },
+            }
+            lastUsedParams = record
+            if (!writeJsonAtomic(LAST_PARAMS_PATH, record)) return sendJson(res, 500, { error: 'last-params-unwritable' })
+            return sendJson(res, 200, { ok: true, lastParams: record })
+          } catch (error) {
+            logger.warn?.(`dsh-every-models: last params request failed: ${error instanceof Error ? error.message : String(error)}`)
+            return sendJson(res, 400, { error: 'invalid-last-params' })
+          }
+        },
+      })
+      return () => {
+        disposeCatalog()
+        disposeSelect()
+        disposeSettings()
+        disposePanelInfo()
+        disposePanelState()
+        disposeCostLedger()
+        disposeMessageParams()
+        disposeLastParams()
+      }
+    }, 'dsh-every-models: catalog, selection, panel, and settings routes')
   })
 
   ctx.emit('llm/adapters-updated')
